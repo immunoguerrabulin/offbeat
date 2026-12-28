@@ -1,0 +1,13 @@
+# Title: Unit 10: Weather and Natural Hazards
+What is a large body of air with fairly uniform temperature and moisture called? | air mass | airmass
+What weather boundary separates air masses with different properties? | front | weather front | frontal boundary
+Which front forms where advancing cold air replaces warmer air? | cold front | !warm front
+Which front forms where advancing warm air replaces retreating cooler air? | warm front | !cold front
+Which front forms when a cold front overtakes a warm front and lifts warm air off the ground? | occluded front | occlusion
+Which instrument measures atmospheric pressure? | barometer
+What is a line joining places with equal air pressure on a weather map called? | isobar
+At constant pressure and unchanged moisture content, what temperature marks saturation as air cools? | dew point | dewpoint | dew point temperature
+What rotating column of air extends from a thunderstorm to the ground? | tornado
+What is the storm-driven rise in coastal water level above the expected tide called? | storm surge | !storm tide
+What hazard is a long-lasting shortage of precipitation compared with a region's usual conditions? | drought
+Which weather instrument locates precipitation by sending radio pulses and detecting their echoes? | weather radar | radar | Doppler radar | !weather radio | !radio

@@ -1,0 +1,13 @@
+# Title: Unit 2: Solar System and Motions
+According to Kepler's first law, what shape describes a planet's orbit around the Sun? | ellipse | an ellipse | elliptical
+Which orbital measurement describes how much an ellipse differs from a circle? | eccentricity | orbital eccentricity
+What attractive force keeps planets in orbit around the Sun? | gravity | gravitation | gravitational force
+In an elliptical orbit, does a planet move faster or slower when closer to the Sun? | faster | faster speed | speeds up
+For planets orbiting the Sun, does a larger orbital distance generally mean a longer or shorter orbital period? | longer | longer period | a longer period
+What feature of Earth's axis, combined with its yearly orbit, causes the seasons? | axial tilt | tilt | Earth's axial tilt | tilted axis | tilt of Earth's axis
+What seasonal event occurs when the Sun is directly above Earth's equator? | equinox | an equinox
+Which Moon phase shows its Earth-facing side fully lit by the Sun? | full moon | full
+During a solar eclipse, which object passes between Earth and the Sun? | Moon | the Moon
+During a lunar eclipse, which object's shadow falls on the Moon? | Earth | the Earth
+What tides have an especially large tidal range near new and full moons? | spring tides | spring tide | spring
+What tides have a smaller tidal range near first-quarter and third-quarter moons? | neap tides | neap tide | neap

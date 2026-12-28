@@ -1,0 +1,13 @@
+# Title: Unit 11: Human Sustainability
+What kind of natural resource can be replenished on human time scales? | renewable | renewable resource | !nonrenewable | !non renewable | !not renewable | !nonrenewable resource
+Are coal and petroleum renewable or nonrenewable on human time scales? | nonrenewable | nonrenewable resources | non renewable | not renewable | !renewable | !renewable resource | !renewable resources
+What term describes meeting today's needs while preserving future generations' ability to meet theirs? | sustainability | sustainable development
+Which form of electricity generation uses flowing water to turn turbines? | hydroelectric power | hydroelectricity | hydropower | hydroelectric
+What kind of analysis weighs a resource project's benefits against its costs? | cost-benefit analysis
+Using a glass jar again without processing it into new material is which of the three Rs? | reuse | reusing | !reduce | !recycle | !recycling
+Processing discarded materials into new products is which of the three Rs? | recycle | recycling | !reuse | !reusing | !reduce
+A town of 100 people uses 20000 liters of water each day. What is its daily use per person, in liters? | 200 | two hundred | 200 liters | 200 litres
+What term describes the variety of living organisms in an ecosystem? | biodiversity | biological diversity | species diversity
+What is the farming practice of growing just one crop species over a large area called? | monoculture | !polyculture
+Which measure estimates the productive land and water area needed to support a population's resource use and waste absorption? | ecological footprint
+With a constant doubling time of 20 years, how many years would a population take to grow from 1000 to 4000? | 40 | forty | 40 years | forty years

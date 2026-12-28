@@ -1,0 +1,13 @@
+# Title: Unit 9: Evidence-Based Climate Forecasts
+Climate evidence gathered through observations and measurements is called what kind of evidence? | empirical | empirical evidence | empirical data
+Is a measured sea-level rise of 4 millimeters quantitative or qualitative evidence? | quantitative | quantitative evidence | quantitative data | !qualitative | !qualitative evidence | !qualitative data
+Is a written description of exposed rock beside a retreating glacier quantitative or qualitative evidence? | qualitative | qualitative evidence | qualitative data | !quantitative | !quantitative evidence | !quantitative data
+Tree rings and ice cores used to infer past climate are what kind of records? | proxy records | proxies | proxy data | climate proxies
+What annual features inside a tree trunk preserve clues about past growing conditions? | tree rings | growth rings | annual rings | rings
+What drilled cylinders of old ice can preserve samples of past air? | ice cores | ice core
+What term names the reference conditions against which later climate changes are compared? | baseline | climate baseline | reference baseline
+Three yearly temperature anomalies are 1, 2 and 3 degrees Celsius. What is their mean, in degrees? | 2 | two | 2 degrees | two degrees | 2 degrees Celsius | 2 C
+What type of computer model simulates long-term interactions across Earth's climate system? | climate model | global climate model | climate system model | GCM | !weather model
+In a climate report, what is an interval estimate paired with a stated confidence level called? | confidence interval
+What acronym names the international project that compares coupled climate models? | CMIP | Coupled Model Intercomparison Project
+When human-caused carbon dioxide emissions are balanced by removals, what emissions goal has been reached? | net zero | net zero emissions | net zero carbon dioxide emissions | net zero CO2 emissions | carbon neutrality | carbon neutral | !zero emissions

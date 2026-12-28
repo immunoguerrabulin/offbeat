@@ -1,0 +1,13 @@
+# Title: Unit 8: Energy and Climate
+What is the main external energy source driving Earth's climate? | the Sun | Sun | solar energy | solar radiation
+What term means incoming solar radiation? | insolation | !insulation
+What is the name for the fraction of incoming sunlight a surface reflects? | albedo
+When bright sea ice becomes dark ocean water, does sunlight absorption increase or decrease? | increase | increases | !decrease | !decreases
+What type of radiation does Earth mainly emit to space? | infrared radiation | infrared | longwave radiation | long-wave radiation | thermal infrared radiation | thermal radiation | IR
+What atmospheric effect warms the surface by absorbing and re-emitting infrared radiation? | greenhouse effect | the greenhouse effect
+If Earth absorbs more energy than it emits, does its average temperature tend to rise or fall? | rise | increase | rises | increases | warm | warming | !fall | !falls | !decrease | !decreases | !cool | !cooling
+Which has a higher specific heat: liquid water or typical dry rock? | water | liquid water | !rock | !dry rock | !typical dry rock
+What is energy absorbed or released during a change of state called? | latent heat | !sensible heat
+An eruption adds reflective particles to the stratosphere. Do these tend to warm or cool Earth's surface? | cool | cooling | !warm | !warming
+Slow changes in Earth's orbit and axial tilt alter the distribution of what incoming energy? | sunlight | solar radiation | solar energy | insolation | !insulation
+What are the large-scale flows of ocean water that redistribute heat called? | ocean currents | ocean current | currents | current | ocean circulation

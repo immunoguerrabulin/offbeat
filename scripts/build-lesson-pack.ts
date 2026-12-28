@@ -130,7 +130,7 @@ h2{font-size:1.05rem;margin:26px 0 10px;color:#3c4e66}footer{margin-top:28px;col
 a.game{background:#13213a;border-color:#2b3d5c;color:#eef2f7}a.game span{color:#b8c4d6}
 a.review{background:#ffd166;color:#0b1424;border-color:#ffd166}a.review span{color:#3a2c00}}`
 
-function studentIndex(pack: Pack): string {
+export function studentIndex(pack: Pack): string {
   const count = (n: number) => countOf(n, 'question')
   const items = pack.lessons.map(l =>
     `<li><a class="game" href="${encodeURIComponent(l.slug)}.html">${escapeHtml(l.title)}<span>${count(l.questions.length)}</span></a></li>`)

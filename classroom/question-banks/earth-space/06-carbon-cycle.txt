@@ -1,0 +1,13 @@
+# Title: Unit 6: The Carbon Cycle
+A forest absorbs more carbon than it releases. Is it a carbon sink or a carbon source? | carbon sink | sink | !carbon source | !source
+A region releases more carbon than it absorbs. Is it a carbon sink or a carbon source? | carbon source | source | !carbon sink | !sink
+Which process uses sunlight to turn carbon dioxide into sugars in plants? | photosynthesis
+Which oxygen-using cellular process releases carbon dioxide as cells break down sugars for energy? | cellular respiration | respiration | aerobic respiration | !perspiration
+What process releases stored carbon into the atmosphere when wood burns? | combustion | burning
+Carbon stored in coal and oil belongs mainly to which Earth sphere? | geosphere | lithosphere
+Dissolved carbon in seawater is stored in which Earth sphere? | hydrosphere
+Carbon in living tree trunks is part of which Earth sphere? | biosphere
+When more carbon dioxide dissolves in seawater, does its pH generally rise or fall? | fall | decrease | decreases | falls | goes down | !rise | !rises | !increase | !increases | !goes up
+What is the long-term capture and storage of carbon called? | carbon sequestration | sequestration
+What technology captures carbon dioxide directly from ambient air? | direct air capture | DAC
+A carbon reservoir gains 8 units and loses 5. How many units does it gain overall? | 3 | three | 3 units | three units

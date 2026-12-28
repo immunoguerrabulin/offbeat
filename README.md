@@ -95,6 +95,19 @@ for how to change the example lesson and package it for a teacher.
 
 ## Build a lesson pack
 
+### Earth and Space Science
+
+The separate [Earth and Space Science games](https://immunoguerrabulin.github.io/offbeat/earth-space/)
+offer eleven unit question banks and a cumulative review. They use short practice
+questions aligned with the course's unit topics. The public question banks are in
+`classroom/question-banks/earth-space/`; source lesson-plan PDFs and teaching
+activities are not included. The main practice game and the online and downloadable
+Teacher Kit retain their general-purpose content.
+
+Run `npm run build:earth-space` after the site build to generate this section.
+
+### Your own lesson pack
+
 A lesson pack turns a folder of saved lessons into a set of offline files for one
 subject. Keep that folder outside this project, and never under `src/`, whose
 question files are bundled into the public game.
@@ -200,6 +213,7 @@ desktop.
 | `npm run build` | Type-check and build the production site into `dist/` |
 | `npm run build:teacher` | Create the offline teacher kit, editable example, sample game and HTML guide in `teacher-kit/` |
 | `npm run build:teacher-site` | After the site build, add the public Teacher Kit, generic sample, guide and audited offline ZIP under `dist/teacher-kit/` |
+| `npm run build:earth-space` | After the site build, add the Earth and Space Science unit games and cumulative review under `dist/earth-space/` |
 | `npm run build:pack -- <dir> --out <dir>` | Build a lesson pack (student index, games, cumulative review, teacher kit with the question banks, answer key page and spreadsheet) from a folder of lessons |
 | `npm run test:teacher` | Rebuild the kit, import, rate, export and play a class game offline in Playwright Chromium, then build, audit and play the sample lesson pack |
 | `npm run audit:release -- <dir>` | Scan an unpacked release for local paths, e-mail addresses and private markers |
@@ -330,12 +344,12 @@ in [docs/DEVELOPER_NOTES.md](docs/DEVELOPER_NOTES.md).
 ## Deploy
 
 On GitHub, open **Settings > Pages** once and set **Source** to **GitHub
-Actions**. Every push to `main` then checks, builds and deploys the game and public Teacher Kit through
+Actions**. Every push to `main` then checks, builds and deploys the game, public Teacher Kit and Earth and Space Science section through
 `.github/workflows/pages.yml`. If the first push came before that setting, change
 it and run the workflow again.
 
 For any other host, run `npm run build -- --base=./`, then
-`npm run build:teacher-site`, and publish the contents of
+`npm run build:teacher-site` and `npm run build:earth-space`, and publish the contents of
 `dist/`. The build copies `LICENSE.txt` and `THIRD_PARTY_NOTICES.txt` from
 `public/` into the site. The Teacher Kit build uses only the public generic
 example and never copies saved lessons or existing `teacher-kit/` exports.

@@ -1,0 +1,18 @@
+{
+  "title": "Earth and Space Science",
+  "date": "2026-12-28",
+  "lessons": [
+    "01-universe-and-stars.txt",
+    "02-solar-system-and-motions.txt",
+    "03-earth-history.txt",
+    "04-internal-processes.txt",
+    "05-surface-processes.txt",
+    "06-carbon-cycle.txt",
+    "07-life-and-earth-systems.txt",
+    "08-energy-and-climate.txt",
+    "09-climate-forecasts.txt",
+    "10-weather-and-hazards.txt",
+    "11-human-sustainability.txt"
+  ],
+  "review": { "title": "Earth and Space Science Review" }
+}

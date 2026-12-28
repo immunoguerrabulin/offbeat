@@ -1,8 +1,10 @@
 # Releasing Offbeat Community
 
-Offbeat Community is the subject-neutral release: the practice game with its 21
-categories, the offline teacher kit and the lesson-pack builder. Class lessons and
-curriculum never enter this project, so they cannot reach a release.
+Offbeat includes the practice game with its 21 categories, the generic offline
+teacher kit and the lesson-pack builder. The public repository also contains
+curated Earth and Space Science question-and-answer banks for a separate student
+site. Source lesson-plan PDFs, teaching activities and private curriculum files
+are not part of the repository or its releases.
 
 ## What a release contains
 
@@ -90,8 +92,7 @@ Left out of every public artifact:
 - the design-process archive (`docs/design/`), which holds design-panel
   proposals, mocks and measurement scripts with local paths;
 - git history;
-- class lessons, answer keys and curriculum sources, which live outside the
-  project;
+- source lesson plans, private teacher notes and curriculum documents;
 - scratch test output.
 
 `npm run audit:release` checks unpacked artifacts for these files, for local user
