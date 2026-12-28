@@ -368,9 +368,6 @@ pass and the rules for question data and lessons.
 
 ## AI acknowledgment
 
-This acknowledgment uses the [AI Attribution Toolkit](https://aiattribution.github.io/)
-framework developed by IBM Research.
-
 **AIA Stylistic edits, Content edits, New content, Human-initiated, Reviewed v1.0**
 
 AI assistance supported development, testing, documentation and the drafting of
@@ -379,6 +376,8 @@ reviewed all published code and content, and is responsible for the published
 project.
 
 **Reviewed by Jose Guerra, 2026.**
+
+<sub>This acknowledgment uses the [AI Attribution Toolkit](https://aiattribution.github.io/) framework developed by IBM Research.</sub>
 
 ## Attribution and license
 
