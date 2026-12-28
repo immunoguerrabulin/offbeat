@@ -1,0 +1,222 @@
+{
+  "id": "birthstones",
+  "version": 2,
+  "prompt": "Name a modern U.S. birthstone.",
+  "scope": "A gemstone on the modern US monthly birthstone list from Jewelers of America or the Gemological Institute of America. Include alternate stones for the same month. Exclude zodiac and historic lists.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Use gem names. Exclude months, formulas and initials.",
+  "ambiguityPolicy": "Zircon and Blue Zircon mean the same December gem. Cubic zirconia is a different material.",
+  "expectedAnswerCount": 21,
+  "sources": [
+    {
+      "title": "Jewelers of America birthstones",
+      "url": "https://www.jewelers.org/find-a-jeweler/buying-guides/birthstones/",
+      "accessed": "2026-12-11",
+      "note": "US list for all twelve months."
+    },
+    {
+      "title": "GIA March birthstones",
+      "url": "https://www.gia.edu/birthstones/march-birthstones",
+      "accessed": "2026-12-11",
+      "note": "Adds bloodstone."
+    },
+    {
+      "title": "GIA August birthstones",
+      "url": "https://www.gia.edu/birthstones/august-birthstones",
+      "accessed": "2026-12-11",
+      "note": "Adds sardonyx."
+    },
+    {
+      "title": "GIA zircon",
+      "url": "https://www.gia.edu/zircon",
+      "accessed": "2026-12-11",
+      "note": "Uses the general name zircon for December."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Checked the 19 Jewelers of America entries plus bloodstone and sardonyx from GIA. Check the alternative stone names."
+  },
+  "typoAliases": [
+    "amythest",
+    "amethist",
+    "saphire",
+    "saphirre",
+    "turqoise"
+  ],
+  "answers": [
+    {
+      "id": "garnet",
+      "displayName": "Garnet",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "January"
+    },
+    {
+      "id": "amethyst",
+      "displayName": "Amethyst",
+      "aliases": ["amythest", "amethist"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "February"
+    },
+    {
+      "id": "aquamarine",
+      "displayName": "Aquamarine",
+      "aliases": ["aqua marine"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "March"
+    },
+    {
+      "id": "bloodstone",
+      "displayName": "Bloodstone",
+      "aliases": ["blood stone", "heliotrope"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "March"
+    },
+    {
+      "id": "diamond",
+      "displayName": "Diamond",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "April"
+    },
+    {
+      "id": "emerald",
+      "displayName": "Emerald",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "May"
+    },
+    {
+      "id": "pearl",
+      "displayName": "Pearl",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "June"
+    },
+    {
+      "id": "moonstone",
+      "displayName": "Moonstone",
+      "aliases": ["moon stone"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "June"
+    },
+    {
+      "id": "alexandrite",
+      "displayName": "Alexandrite",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "June"
+    },
+    {
+      "id": "ruby",
+      "displayName": "Ruby",
+      "aliases": ["rubies"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "July"
+    },
+    {
+      "id": "peridot",
+      "displayName": "Peridot",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "August"
+    },
+    {
+      "id": "spinel",
+      "displayName": "Spinel",
+      "aliases": [],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "August"
+    },
+    {
+      "id": "sardonyx",
+      "displayName": "Sardonyx",
+      "aliases": ["sard onyx"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "August"
+    },
+    {
+      "id": "sapphire",
+      "displayName": "Sapphire",
+      "aliases": ["saphire", "saphirre", "blue sapphire"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "September"
+    },
+    {
+      "id": "opal",
+      "displayName": "Opal",
+      "aliases": ["opals"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "October"
+    },
+    {
+      "id": "tourmaline",
+      "displayName": "Tourmaline",
+      "aliases": ["pink tourmaline"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "October"
+    },
+    {
+      "id": "citrine",
+      "displayName": "Citrine",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "November"
+    },
+    {
+      "id": "topaz",
+      "displayName": "Topaz",
+      "aliases": ["blue topaz", "yellow topaz"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "November"
+    },
+    {
+      "id": "turquoise",
+      "displayName": "Turquoise",
+      "aliases": ["turqoise"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "December"
+    },
+    {
+      "id": "zircon",
+      "displayName": "Zircon",
+      "aliases": ["blue zircon"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "December"
+    },
+    {
+      "id": "tanzanite",
+      "displayName": "Tanzanite",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "December"
+    }
+  ],
+  "ambiguousAliases": [],
+  "notes": "Players can give a stone from any month. Multiple accepted gems for one month have separate scores."
+}

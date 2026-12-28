@@ -1,0 +1,10 @@
+# Title: Measurement Words
+Difficulty | Question | Answer
+easy | What unit do we use to measure angles? | degree | degrees | !decree
+medium | How many centimeters are in a meter? | 100 | one hundred | hundred
+easy | How many minutes are in an hour? | 60 | sixty
+medium | What is the distance across a circle through its center? | diameter
+# Some students confuse this with the diameter.
+| What is half of a circle's diameter called? | radius
+hard | How many days are in a leap year? | 366 | three hundred sixty six
+hard | What is the amount of space inside a solid shape? | volume

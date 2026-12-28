@@ -1,0 +1,141 @@
+{
+  "id": "taylor-swift-albums",
+  "version": 1,
+  "prompt": "Name a Taylor Swift studio album.",
+  "scope": "Taylor Swift's 12 original studio albums through December 11, 2026. Taylor's Versions and expanded editions count toward the original album, while EPs, live albums and singles are excluded.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Accept Rep, SN, TTPD, TLOAS and TLOASG. TV can follow a rerecorded title. FTV and SNTV also count. Exclude album numbers.",
+  "ambiguityPolicy": "Clarify Taylor's Version or TV alone. Debut and self-titled mean Taylor Swift (2006).",
+  "expectedAnswerCount": 12,
+  "sources": [
+    {
+      "title": "Every Taylor Swift Album in Order of Release — Forbes",
+      "url": "https://www.forbes.com/sites/entertainment/article/taylor-swift-albums/",
+      "accessed": "2026-12-11",
+      "note": "The chronological list distinguishes 12 original studio albums and four rerecordings."
+    },
+    {
+      "title": "Albums by Taylor Swift — Apple Music",
+      "url": "https://music.apple.com/us/artist/taylor-swift/159260351/full-albums",
+      "accessed": "2026-12-11",
+      "note": "Cross-check for the discography, Taylor's Versions and expanded editions including The Anthology and The Encore."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Confirmed 12 original albums and mapped the four rerecordings to their originals. Spot-check shorthand and edition names."
+  },
+  "answers": [
+    {
+      "id": "taylor-swift",
+      "displayName": "Taylor Swift",
+      "aliases": ["TaylorSwift", "Debut", "Debut Album", "Self-Titled", "Selftitled", "Self-Titled Album", "Taylor Swift Debut", "Taylor Swift (Self-Titled)", "Taylor Swift Deluxe", "Taylor Swift Deluxe Edition"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2006"
+    },
+    {
+      "id": "fearless",
+      "displayName": "Fearless",
+      "aliases": ["Fearless (Taylor's Version)", "Fearless (Taylor Version)", "Fearless TV", "FearlessTV", "FTV", "Fearless Platinum Edition", "Fearless Platinum"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2008"
+    },
+    {
+      "id": "speak-now",
+      "displayName": "Speak Now",
+      "aliases": ["SpeakNow", "SN", "Speak Now (Taylor's Version)", "Speak Now (Taylor Version)", "Speak Now TV", "Speak NowTV", "SNTV", "SN TV", "Speak Now Deluxe", "Speak Now Deluxe Edition"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2010"
+    },
+    {
+      "id": "red",
+      "displayName": "Red",
+      "aliases": ["Red (Taylor's Version)", "Red (Taylor Version)", "Red TV", "RedTV", "Red Deluxe", "Red Deluxe Edition"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "2012"
+    },
+    {
+      "id": "1989",
+      "displayName": "1989",
+      "aliases": ["Nineteen Eighty Nine", "Nineteen EightyNine", "1989 (Taylor's Version)", "1989 (Taylor Version)", "1989 TV", "1989TV", "Nineteen Eighty Nine (Taylor's Version)", "1989 Deluxe", "1989 Deluxe Edition", "1989 (Taylor's Version) Deluxe", "1989 TV Deluxe"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "2014"
+    },
+    {
+      "id": "reputation",
+      "displayName": "Reputation",
+      "aliases": ["Rep"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2017"
+    },
+    {
+      "id": "lover",
+      "displayName": "Lover",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2019"
+    },
+    {
+      "id": "folklore",
+      "displayName": "Folklore",
+      "aliases": ["Folk Lore", "Folklore Deluxe", "Folklore Deluxe Version", "Folklore Deluxe Edition"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2020"
+    },
+    {
+      "id": "evermore",
+      "displayName": "Evermore",
+      "aliases": ["Ever More", "Evermore Deluxe", "Evermore Deluxe Version", "Evermore Deluxe Edition"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "2020"
+    },
+    {
+      "id": "midnights",
+      "displayName": "Midnights",
+      "aliases": ["Midnights 3am", "Midnights 3am Edition", "Midnights 3 am Edition", "Midnights The Til Dawn Edition", "Midnights Til Dawn Edition", "Midnights Til Dawn"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2022"
+    },
+    {
+      "id": "tortured-poets-department",
+      "displayName": "The Tortured Poets Department",
+      "aliases": ["TTPD", "T T P D", "Tortured Poets", "Tortured Poets Dept", "Tortured Poet Department", "The Anthology", "The Tortured Poets Department: The Anthology", "The Tortured Poets Department Anthology", "TTPD The Anthology", "TTPD Anthology"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "2024"
+    },
+    {
+      "id": "life-of-a-showgirl",
+      "displayName": "The Life of a Showgirl",
+      "aliases": ["TLOAS", "TLOASG", "Life of a Show Girl", "Life of Showgirl", "Showgirl", "Show Girl", "The Encore", "The Life of a Showgirl: The Encore", "Life of a Showgirl Encore", "The Life of a Showgirl + Acoustic Collection", "TLOAS The Encore", "TLOAS Encore"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2025"
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Taylor's Version",
+      "answerIds": ["fearless", "speak-now", "red", "1989"],
+      "hint": "Which Taylor's Version? Give the album title."
+    },
+    {
+      "alias": "TV",
+      "answerIds": ["fearless", "speak-now", "red", "1989"],
+      "hint": "Which Taylor's Version? Give the album title."
+    }
+  ]
+}

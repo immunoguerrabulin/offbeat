@@ -1,0 +1,3669 @@
+/* Offbeat interface styles: the dive (docs/UI_BRIEF.md v3.3). Dark is a night dive and the designed-for scheme;
+   light is a day dive whose water still goes dark. The page (--bg) never changes with
+   depth: the water lives only inside the dive window. Tokens first, then base elements,
+   then one block per component, then the viewport blocks, then reduced motion, last. */
+
+:root {
+  color-scheme: dark light;
+
+  --bg: #0b1424;
+  --surface: #13213a;
+  --surface-2: #1c2e4c;
+  --text: #f3f5f8;
+  --muted: #a8b5c8;
+  --accent: #ffd166;
+  --accent-ink: #ffd166;
+  --btn-primary-bg: #ffd166;
+  --btn-primary-text: #0b1424;
+  --btn-primary-edge: #a8781a;
+  --btn-secondary-border: #a8b5c8;
+  --focus: #ffd166;
+  /* The focus ring on the gold primary pill would otherwise match its face. */
+  --focus-primary: #f3f5f8;
+  --warn: #ffb547;
+  --urgent: #ff7a59;
+  --line: #2a3b58;
+  --line-strong: #7083a3;
+
+  --tier-familiar: #9fb3c8;
+  --tier-less-obvious: #6cc6ff;
+  --tier-uncommon: #b388ff;
+  --tier-obscure: #ffb547;
+  --tier-exceptional: #ff8fab;
+  --tier-zero: #7d889c;
+
+  /* The window's sonar and arrival rings (decorative). They play on the water, which is navy from
+     about 500 m down in both schemes, so they keep the bright hues in both; the light scheme swaps
+     in its darker tier hues only on pale water (.dive--pale, below). */
+  --ring-familiar: #9fb3c8;
+  --ring-less-obvious: #6cc6ff;
+  --ring-uncommon: #b388ff;
+  --ring-obscure: #ffb547;
+  --ring-exceptional: #ff8fab;
+  --ring-gold: #ffd166;
+
+  /* The share ticket is a paper slip in both schemes, so the engine's glyphs read as pasted. */
+  --paper: #fbf5e6;
+  --paper-ink: #1d1a14;
+  --paper-muted: #5b5240;
+  --paper-rule: #a8781a;
+
+  /* The dive window (decorative unless stated): brass frame, zone lines, cable, bubbles, snow, the clock shade. */
+  --frame: #b8913f;
+  --zone-line: #e6edf5;
+  --zone-line-deep: #e6edf5;
+  --cable-dark: #2b3e50;
+  --cable-pale: #c9d3dc;
+  --bubble: #f6fbfb;
+  --snow: rgba(230, 240, 250, 0.28);
+  --snow-deep: rgba(230, 240, 250, 0.28);
+  --shade: #000;
+  --sky-top: #0d1a31;
+  --sky-horizon: #1d3a5e;
+  /* Water at the zone boundaries: 0, 200, 1,000, 2,500, 5,000 and 7,000 m. */
+  --w0: #1f7092;
+  --w200: #175d7e;
+  --w1000: #0e3b5c;
+  --w2500: #072039;
+  --w5000: #041428;
+  --w7000: #020b18;
+
+  /* The one card shadow. */
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 16px 40px -20px rgba(0, 0, 0, 0.7);
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-pop: cubic-bezier(0.34, 1.3, 0.5, 1);
+  --ease-flare: cubic-bezier(0.1, 0.7, 0.3, 1);
+  /* The CSS form of ease-out cubic: the water, the cable and the depth count-up agree frame by frame. */
+  --ease-dive: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-swing: cubic-bezier(0.45, 0, 0.55, 1);
+
+  /* System stacks only; no font file. Mono at 700 is for instrument readouts. */
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+  --emoji: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+
+  --radius: 12px;
+  --radius-lg: 16px;
+  /* One size for every small uppercase label (round counter, eyebrows, summary headings). */
+  --label-size: 0.8125rem;
+
+  /* The round's stage grid (4.3): timer row, hint track, the row the form and the result share. */
+  --timer-h: 4rem;
+  --hint-h: 1.5rem;
+  --stage-h: 118px;
+
+  /* Bobbin in the window (3.4, 3.7, 3.8). */
+  --bobbin-size: 72px;
+  --bobbin-drop: 12px;
+  --ring-size: 80px;
+  /* Landmarks never enter Bobbin's lane. */
+  --lane-half: calc(var(--bobbin-size) / 2 + 4px);
+  /* His propeller tips below the camera line. */
+  --bobbin-keel: calc(var(--bobbin-drop) + var(--bobbin-size) * 0.465);
+
+  font-family: var(--sans);
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f3f0e8;
+    --surface: #fffdf8;
+    --surface-2: #e8e3d6;
+    --text: #141b2b;
+    --muted: #4b5567;
+    --accent: #ffd166;
+    --accent-ink: #7a4e00;
+    --btn-primary-bg: #1b2a44;
+    --btn-primary-text: #f3f5f8;
+    --btn-primary-edge: #0a1220;
+    --btn-secondary-border: #4b5567;
+    --focus: #7a4e00;
+    --focus-primary: #7a4e00;
+    --warn: #8a4600;
+    --urgent: #b0380f;
+    --line: #d5cfc1;
+    /* 4.1:1 against the page: the answer field's border is its only visible boundary (WCAG 1.4.11). */
+    --line-strong: #6b7488;
+
+    --tier-familiar: #4a6479;
+    --tier-less-obvious: #0b6ea6;
+    --tier-uncommon: #6a3fbf;
+    --tier-obscure: #9a5500;
+    --tier-exceptional: #b5305a;
+    --tier-zero: #6b7280;
+
+    --paper: #fffaf0;
+    --paper-ink: #1d1a14;
+    --paper-muted: #5b5240;
+    --paper-rule: #7a4e00;
+
+    --frame: #a7802c;
+    --zone-line: #14202e;
+    --zone-line-deep: #e6edf5;
+    --bubble: #ffffff;
+    --snow: rgba(20, 40, 60, 0.16);
+    --snow-deep: rgba(230, 240, 250, 0.28);
+    --sky-top: #f6e7c8;
+    --sky-horizon: #e6f4f5;
+    /* A day dive that still goes dark: pale aqua at the surface, navy by Lantern Dark. */
+    --w0: #bfe7f1;
+    --w200: #74b4cf;
+    --w1000: #1e4f70;
+    --w2500: #0c2b47;
+    --w5000: #071d34;
+    --w7000: #04121f;
+
+    --shadow-card: 0 1px 2px rgba(20, 27, 43, 0.06), 0 12px 32px -18px rgba(20, 27, 43, 0.35);
+  }
+
+  /* Shallower than 500 m the day water is pale: there the rings take the darker tier hues and the
+     darker gold, which hold 1.8 to 5.5:1 on it where the bright ones fall to 1.0 to 2.1:1. */
+  .dive--pale {
+    --ring-familiar: var(--tier-familiar);
+    --ring-less-obvious: var(--tier-less-obvious);
+    --ring-uncommon: var(--tier-uncommon);
+    --ring-obscure: var(--tier-obscure);
+    --ring-exceptional: var(--tier-exceptional);
+    --ring-gold: var(--accent-ink);
+  }
+}
+
+@media (min-width: 900px) {
+  :root {
+    --bobbin-size: 96px;
+    --bobbin-drop: 16px;
+    --ring-size: 104px;
+  }
+}
+
+/* ---------------------------------------------------------------- base */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+p {
+  margin: 0;
+}
+
+h1,
+h2 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* Headings that take focus programmatically (tabIndex=-1) so a screen reader announces
+   the new screen: the prompt and "Game complete". They are not interactive, so the ring
+   would read as a bug. Buttons and the input keep their rings. */
+.no-ring:focus,
+.no-ring:focus-visible {
+  outline: none;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ----------------------------------------------------------------- app */
+
+/* The page column: full dynamic height, safe-area aware, no fixed bars. overflow-x: clip
+   keeps anything the scene or a ring does from widening the document. */
+.app {
+  position: relative;
+  overflow-x: clip;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) calc(16px + env(safe-area-inset-right, 0px))
+    calc(20px + env(safe-area-inset-bottom, 0px)) calc(16px + env(safe-area-inset-left, 0px));
+}
+
+@media (min-width: 640px) {
+  .app {
+    padding-top: 36px;
+  }
+}
+
+/* From 900 px the stage column is always 568 px (every stage measurement holds from 900 px
+   up) and the dive window is a fixed panel beside it, which absorbs the shortfall to 952 px. */
+@media (min-width: 900px) {
+  .app {
+    max-width: 952px;
+  }
+
+  .app > header,
+  .app > main {
+    width: 568px;
+    max-width: 100%;
+  }
+}
+
+/* ------------------------------------------------------------- buttons */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+  background: var(--surface-2);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 120ms ease, background-color 160ms ease, opacity 160ms ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+}
+
+/* The pressable pill: its edge is a static box-shadow under the face, so the face renders
+   in its own colour. The press is a 90 ms transform; the shadow switches between 3 px and
+   1 px with no transition (box-shadow is never animated or transitioned). */
+.btn--primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  box-shadow: 0 3px 0 var(--btn-primary-edge);
+  transition: transform 90ms var(--ease-out), background-color 160ms ease;
+}
+
+.btn--primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--btn-primary-edge);
+}
+
+/* Windows High Contrast drops the fill and the shadow edge: a border keeps the button's shape. */
+@media (forced-colors: active) {
+  .btn--primary {
+    border: 2px solid ButtonText;
+  }
+}
+
+/* 5 px out, so a strip of page colour separates the ring from the 3 px edge under the face
+   (in light the ring touched the navy edge at 2.6:1). */
+.btn--primary:focus-visible {
+  outline-color: var(--focus-primary);
+  outline-offset: 5px;
+}
+
+/* Disabled (empty input, or a submission in flight), the primary button is plainly
+   inactive in both schemes: no fill, no edge, a thin border, muted text. Same 44 px box. */
+.btn--primary:disabled {
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  color: var(--muted);
+  opacity: 1;
+  box-shadow: none;
+}
+
+.btn--secondary {
+  background: transparent;
+  border: 1.5px solid var(--btn-secondary-border);
+  color: var(--text);
+}
+
+.btn--text {
+  padding: 10px 12px;
+  background: transparent;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.btn--text:hover {
+  color: var(--text);
+}
+
+.btn--large {
+  min-height: 52px;
+  padding: 12px 30px;
+  font-size: 1.125rem;
+}
+
+/* -------------------------------------------------------------- topbar */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+}
+
+.round-counter,
+.wordmark {
+  font-size: var(--label-size);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* An instrument readout. A large root font on a 320 px screen wraps it in two balanced
+   halves ("ROUND 1" / "OF 7") rather than pushing the page sideways. */
+.round-counter {
+  min-width: 0;
+  font-family: var(--mono);
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.topbar__sub {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+/* ----------------------------------------------------------------- hud */
+
+/* The round's instrument row (4.2): a 2 x 2 grid 56 px tall (48 px compact) at the
+   default text size. Enlarged text makes it taller instead of spilling over the prompt. Left: the counter over the score and the dive log. Right: the depth
+   over the zone word. At 320 px the second row needs 46 + 10 + 108 + 12 + 88 = 264 of 288 px. */
+.hud {
+  display: grid;
+  /* Enlarged text: the dive log drops under the score and the zone name wraps, never one over the other. */
+  grid-template-columns: minmax(min-content, 1fr) auto;
+  grid-template-rows: auto auto;
+  column-gap: 12px;
+  row-gap: 4px;
+  align-content: center;
+  min-height: 56px;
+}
+
+.hud .round-counter {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.hud__log {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 10px;
+  min-width: 0;
+}
+
+/* Score and depth: gold mono readouts with a small sans unit. Tabular digits keep a counting
+   twin and the final text the same width. */
+.score,
+.depth {
+  font: 700 1.0625rem/1.2 var(--mono);
+  letter-spacing: 0.02em;
+  color: var(--accent-ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.score__unit,
+.depth__unit {
+  font: 600 0.75rem var(--sans);
+  letter-spacing: 0;
+  color: var(--muted);
+}
+
+/* While a readout counts up, its twin keeps the ones digit where the final value's is. */
+.score .count__twin,
+.depth .count__twin {
+  text-align: right;
+}
+
+.depth {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: end;
+}
+
+.depth__zone {
+  grid-column: 2;
+  grid-row: 2;
+  justify-self: end;
+  font: 700 0.6875rem/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-align: right;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------ readouts */
+
+/* CountUp: the test-id element always holds the final text; while counting it is held
+   transparent under an aria-hidden twin that shows the eased value. */
+.count {
+  position: relative;
+  display: inline-block;
+}
+
+.count--counting > :first-child {
+  opacity: 0;
+}
+
+.count__twin {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------- tier marks */
+
+.mark {
+  display: block;
+  flex: none;
+  overflow: visible;
+}
+
+.mark__box {
+  fill: none;
+  stroke: var(--mark);
+  stroke-width: 3;
+}
+
+.mark__fill,
+.mark__star {
+  fill: var(--mark);
+}
+
+.mark__star {
+  stroke: var(--mark);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.mark--familiar {
+  --mark: var(--tier-familiar);
+}
+
+.mark--less-obvious {
+  --mark: var(--tier-less-obvious);
+}
+
+.mark--uncommon {
+  --mark: var(--tier-uncommon);
+}
+
+.mark--obscure {
+  --mark: var(--tier-obscure);
+}
+
+.mark--exceptional {
+  --mark: var(--tier-exceptional);
+}
+
+.mark--zero {
+  --mark: var(--tier-zero);
+}
+
+.mark--pending {
+  --mark: var(--line-strong);
+}
+
+.mark--current {
+  --mark: var(--accent-ink);
+}
+
+/* The dive log: seven 12 px tanks in the header, the round screen's one image. */
+.divelog {
+  display: block;
+  flex: none;
+  width: 108px;
+  height: 18px;
+  overflow: visible;
+}
+
+.divelog__caret {
+  fill: var(--accent-ink);
+}
+
+/* --------------------------------------------------------------- start */
+
+/* The fold (4.1): title, tagline, one line of rules, Play, the closed details; the window
+   fills the rest of the column (on desktop it is the fixed panel). At 390 x 844: title 12..56,
+   tagline 60, one-liner 97, Play 155..207, summary 219..263, window from 280. */
+.start__head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: clamp(2.75rem, 11vw, 3.75rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.tagline {
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* Teacher-written titles and prompts can include long words or formulas. */
+.app--classroom :is(.tagline, .topbar__sub, .prompt, .recap__prompt, .hint) {
+  overflow-wrap: anywhere;
+}
+
+.app--classroom .tagline {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.app--classroom .topbar__sub {
+  text-align: end;
+  line-height: 1.25;
+}
+
+.start {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding-top: 12px;
+}
+
+.start__line {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.start__play {
+  width: 100%;
+  margin-top: 16px;
+}
+
+/* "How scoring works": a native disclosure, closed on every visit. display: list-item keeps the
+   native marker; the padding makes the 44 px target real. */
+.rules {
+  margin-top: 12px;
+}
+
+.rules > summary {
+  display: list-item;
+  min-height: 44px;
+  padding-block: 12px;
+  cursor: pointer;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.rules__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px 0 8px;
+}
+
+.rules__label {
+  margin-top: 8px;
+  font: 700 var(--label-size) / 1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.rules__label:first-child {
+  margin-top: 0;
+}
+
+.rules__steps {
+  margin: 0;
+  padding-left: 1.4em;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.rules__steps li + li {
+  margin-top: 2px;
+}
+
+/* The metre ladder: one row per tier, mark, name, points and metres, then the points as a bar
+   (.badge--bar). A class game's single row has a dotted leader and no bar. */
+.ladder {
+  max-width: 360px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.scoring__note,
+.rules__sub {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.rules__sub {
+  margin-top: 4px;
+}
+
+.saved {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+
+.saved__title {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.saved__detail {
+  color: var(--muted);
+}
+
+/* The saved game's score with its depth ("80 pts · 800 m"), so a resumed game continues where it stopped. */
+.saved__score {
+  margin: 2px 0 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.saved__actions,
+.confirm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.confirm {
+  width: 100%;
+  padding-top: 6px;
+}
+
+.confirm__text {
+  flex-basis: 100%;
+}
+
+/* --------------------------------------------------------------- round */
+
+.round {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.prompt {
+  margin: 18px 0 16px;
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+@media (min-width: 640px) {
+  .prompt {
+    margin-top: 28px;
+  }
+}
+
+/* --------------------------------------------------------------- stage */
+
+/* The round's stage (4.3): two rows shared by the form and the result. Row 1 holds the timer
+   row and the hint track while the round runs, and the result card once it is finalized; row 2
+   holds Submit and Skip, then Next. Row 1 is at least as tall as the tallest card of the bank
+   (--stage-h), so Next lands exactly in Submit's box and nothing jumps. */
+.stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(var(--stage-h), auto) auto;
+  row-gap: 10px;
+}
+
+/* The live region stays in the tree while empty (it has no footprint), so the result is
+   announced as a change. It never takes the pointer; the card inside it does. */
+.result-region {
+  grid-row: 1;
+  grid-column: 1;
+  align-self: start;
+  pointer-events: none;
+}
+
+.result-region > * {
+  pointer-events: auto;
+}
+
+.result-actions {
+  grid-row: 2;
+  grid-column: 1;
+  display: flex;
+}
+
+.result-actions .btn {
+  flex: 1;
+}
+
+/* Phones: most content hints wrap to two lines; their track is reserved so Submit and Skip
+   never jump under the player's thumb, and the row fits the tallest phone card (159.6 px). */
+@media (max-width: 639px) {
+  :root {
+    --hint-h: 2.75rem;
+    --stage-h: 164px;
+  }
+}
+
+/* --------------------------------------------------------- form, fuse */
+
+/* The form stays a real <form> (Enter submits) but is transparent to the stage grid. */
+form.answer {
+  display: contents;
+}
+
+.answer__top {
+  grid-row: 1;
+  grid-column: 1;
+  display: grid;
+  grid-template-rows: var(--timer-h) minmax(var(--hint-h), 1fr);
+  row-gap: 10px;
+}
+
+.answer__row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.answer__input-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.answer__input {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--radius);
+  font: inherit;
+  font-size: 1.125rem;
+  color: var(--text);
+  background: var(--surface);
+}
+
+.answer__input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.answer__input:focus-visible {
+  outline-offset: 2px;
+}
+
+/* The fuse: a 2 px line inside the box, under the caret, that shortens with the time left
+   (--t = remainingMs / ROUND_MS, set per tick). The band colours it and the box's border;
+   the border switches with no transition. */
+.answer__input-wrap::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 5px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--accent-ink);
+  transform-origin: left;
+  transform: scaleX(var(--t, 1));
+  transition: transform 250ms linear;
+  pointer-events: none;
+}
+
+.answer__input-wrap[data-band='warn']::after {
+  background: var(--warn);
+}
+
+.answer__input-wrap[data-band='urgent']::after {
+  background: var(--urgent);
+}
+
+.answer__input-wrap[data-band='warn'] .answer__input {
+  border-color: var(--warn);
+  transition: none;
+}
+
+.answer__input-wrap[data-band='urgent'] .answer__input {
+  border-color: var(--urgent);
+  transition: none;
+}
+
+/* In the warn and urgent bands the focus ring takes the band's colour too, so the box reads as
+   one coloured ring rather than gold around amber or red (both pass 3:1 on the page). */
+.answer__input-wrap[data-band='warn'] .answer__input:focus-visible {
+  outline-color: var(--warn);
+}
+
+.answer__input-wrap[data-band='urgent'] .answer__input:focus-visible {
+  outline-color: var(--urgent);
+}
+
+.hint-region {
+  min-width: 0;
+}
+
+.hint {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--accent-ink);
+}
+
+.answer__actions {
+  grid-row: 2;
+  grid-column: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.answer__actions .btn--primary {
+  flex: 1;
+}
+
+/* --------------------------------------------------------------- timer */
+
+/* Sized by the stage's timer row (4rem, 3.5rem compact), so the ring, and the stroke drawn in
+   its viewBox units, grow with the digits for players who enlarge their font. The dial face is
+   a --surface disc inside the ring: the digits always sit on it. */
+.timer {
+  position: relative;
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--timer-h);
+  height: var(--timer-h);
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.timer__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  overflow: visible;
+}
+
+.timer__face {
+  fill: var(--surface);
+}
+
+.timer__track {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 4;
+}
+
+/* Two of the three approved paint transitions: the arc's dashoffset and its stroke colour. */
+.timer__progress {
+  fill: none;
+  stroke: var(--accent-ink);
+  stroke-width: 4;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 250ms linear, stroke 200ms ease;
+}
+
+.timer__halo {
+  fill: none;
+  stroke: var(--urgent);
+  stroke-width: 1;
+  opacity: 0;
+}
+
+.timer__digits {
+  position: relative;
+  font: 600 0.75rem/1 var(--mono);
+}
+
+.timer__number {
+  font: 700 1.375rem/1 var(--mono);
+}
+
+/* 10 to 6 s: the ring widens to 5 and the ring, digits, fuse and border turn --warn. */
+.timer--warn {
+  color: var(--warn);
+}
+
+.timer--warn .timer__progress {
+  stroke: var(--warn);
+  stroke-width: 5;
+}
+
+/* 5 to 0 s: stroke 6, --urgent, and the halo pulses (a static halo under reduced motion). */
+.timer--urgent {
+  color: var(--urgent);
+}
+
+.timer--urgent .timer__progress {
+  stroke: var(--urgent);
+  stroke-width: 6;
+}
+
+.timer--urgent .timer__halo {
+  opacity: 0.4;
+  animation: halo-pulse 1s ease-in-out infinite;
+}
+
+@keyframes halo-pulse {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* -------------------------------------------------------------- result */
+
+/* The result card (4.3, 6.8). Phones: four rows (eyebrow and badge; the outcome; the numeral
+   and the verdict; the dive line). From 640 px: four columns, the dive line in the eyebrow row
+   and the verdict under the numeral, so the card gains no row. The tier is an inset top rule,
+   a mark, a numeral that grows with rarity, a badge and a verdict word. */
+.result {
+  --result-colour: var(--tier-zero);
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 12px;
+  row-gap: 4px;
+  grid-template-areas:
+    'eyebrow badge'
+    'outcome outcome'
+    'score verdict'
+    'dive dive';
+  padding: 12px 16px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  animation: result-in 280ms var(--ease-out) both;
+}
+
+.result--quoted {
+  grid-template-areas:
+    'eyebrow badge'
+    'outcome outcome'
+    'quote quote'
+    'score verdict'
+    'dive dive';
+}
+
+.result--familiar {
+  --result-colour: var(--tier-familiar);
+}
+
+.result--less-obvious {
+  --result-colour: var(--tier-less-obvious);
+}
+
+.result--uncommon {
+  --result-colour: var(--tier-uncommon);
+}
+
+.result--obscure {
+  --result-colour: var(--tier-obscure);
+}
+
+.result--exceptional {
+  --result-colour: var(--tier-exceptional);
+}
+
+/* The tier's rule, drawn left to right 120 ms after the card lands. */
+.result__rule {
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: var(--result-colour);
+  transform-origin: left;
+  animation: rule-in 260ms var(--ease-out) 120ms both;
+}
+
+.result--exceptional .result__rule {
+  height: 4px;
+}
+
+/* Obscure and Exceptional glow. The glow is static; only its opacity fades in. */
+.result--obscure::after,
+.result--exceptional::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: 0 0 32px -6px var(--result-colour);
+  box-shadow:
+    0 0 32px -6px var(--result-colour),
+    0 0 0 1px color-mix(in srgb, var(--result-colour) 35%, transparent);
+  animation: glow-in 400ms ease both;
+}
+
+.result__eyebrow {
+  grid-area: eyebrow;
+  align-self: center;
+  font: 700 var(--label-size)/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.correction {
+  font-size: 0.875rem;
+  line-height: 1.25;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.correction strong {
+  color: var(--accent-ink);
+}
+
+.recap__body .correction {
+  margin-top: 4px;
+}
+
+.result__outcome {
+  grid-area: outcome;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.result__quote {
+  grid-area: quote;
+  color: var(--muted);
+  line-height: 20px;
+  overflow-wrap: anywhere;
+}
+
+.result__score {
+  grid-area: score;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* The numeral ladder (5.2): phones 1.75 / 1.875 / 2 / 2.25 / 2.5rem, zero 1.5rem. Tier colour
+   is text in exactly two places, both on --surface: this numeral and the verdict. */
+.result__points {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--result-colour);
+  font-variant-numeric: tabular-nums;
+}
+
+.result--familiar .result__points {
+  font-size: 1.75rem;
+}
+
+.result--less-obvious .result__points {
+  font-size: 1.875rem;
+}
+
+.result--uncommon .result__points {
+  font-size: 2rem;
+}
+
+.result--obscure .result__points {
+  font-size: 2.25rem;
+}
+
+/* Likewise the card's small label beside the badge. */
+.result__eyebrow {
+  font-size: min(var(--label-size), 5vw);
+}
+
+/* 14vw changes nothing until text is enlarged: then the largest numeral stays beside its verdict. */
+.result--exceptional .result__points {
+  font-size: min(2.5rem, 14vw);
+}
+
+.result--zero .result__points {
+  font-size: 1.5rem;
+  color: var(--muted);
+}
+
+.result__points-unit {
+  font-size: 0.5em;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.result .badge {
+  grid-area: badge;
+  justify-self: end;
+  align-self: center;
+  padding: 2px 8px 2px 5px;
+  font-size: 0.8125rem;
+}
+
+.result__verdict {
+  grid-area: verdict;
+  align-self: end;
+  justify-self: end;
+  text-align: right;
+  font: 700 min(var(--label-size), 5vw)/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--result-colour);
+}
+
+/* "Down 500 m to 1,400 m · now in Lantern Dark", or "Holding at 900 m". */
+.result__dive {
+  grid-area: dive;
+  font-size: 0.8125rem;
+  line-height: 1rem;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.result__dive b {
+  font-weight: 700;
+  color: var(--text);
+}
+
+@media (min-width: 640px) {
+  .result {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    padding: 8px 16px 6px;
+    /* The dive line shares its row with the verdict, never with the badge: "Down 1,000 m from the
+       surface · now in Lantern Dark" is wider than the room beside "Exceptional". */
+    grid-template-areas:
+      'eyebrow eyebrow eyebrow badge'
+      'outcome outcome score score'
+      'dive dive dive verdict';
+  }
+
+  .result--quoted {
+    grid-template-areas:
+      'eyebrow dive dive badge'
+      'outcome outcome score score'
+      'outcome outcome verdict verdict'
+      'quote quote quote quote';
+  }
+
+  .result__outcome {
+    font-size: 1.5rem;
+    align-self: center;
+  }
+
+  .result__dive {
+    align-self: center;
+  }
+
+  .result__score {
+    justify-self: end;
+  }
+
+  .result__verdict {
+    align-self: start;
+  }
+
+  .result--familiar .result__points {
+    font-size: 2rem;
+  }
+
+  .result--less-obvious .result__points {
+    font-size: 2.125rem;
+  }
+
+  .result--uncommon .result__points {
+    font-size: 2.25rem;
+  }
+
+  .result--obscure .result__points {
+    font-size: 2.5rem;
+  }
+
+  .result--exceptional .result__points {
+    font-size: 2.75rem;
+  }
+}
+
+/* The card lands (opacity 0.6 to 1, rising 10 px): never from invisible, so it reads at once. */
+@keyframes result-in {
+  from {
+    opacity: 0.6;
+    transform: translateY(10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes rule-in {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: none;
+  }
+}
+
+@keyframes glow-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------------------- badge */
+
+/* A tier badge: the tier's mark (a tank level or a star) beside its name, never colour alone. */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px 5px 7px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.badge__points {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* A ladder line: mark, name, a dotted leader, then the points (and metres). */
+.badge--row {
+  display: grid;
+  grid-template-columns: 16px auto minmax(12px, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.badge__leader {
+  align-self: end;
+  margin-bottom: 0.3em;
+  border-bottom: 1px dotted var(--line-strong);
+}
+
+.badge--row .badge__points {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The start ladder's bars: the points on a line of their own, on one linear scale from zero. Every
+   row has the same track (100 pts is all of it), so the five lengths are the scoring curve. With
+   enlarged text the name keeps its longest word and the points wrap, so they never overlap. */
+.badge--bar {
+  grid-template-columns: 16px minmax(min-content, 1fr) auto;
+  row-gap: 4px;
+  padding: 5px 0;
+}
+
+/* A border, not a background, so forced colours keep it. */
+.badge__bar {
+  grid-column: 2 / -1;
+  border-top: 6px solid var(--mark);
+}
+
+/* ------------------------------------------------------------- summary */
+
+/* The summary (4.4). */
+.summary {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.summary__title {
+  margin-top: 22px;
+  font: 700 var(--label-size)/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* The dive card: the depth is the hero, then the zone reached, the title badge, the goal line
+   and the points total. */
+.divecard {
+  margin-top: 6px;
+}
+
+.divecard__depth {
+  font-size: clamp(3rem, 14vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--accent-ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Segoe UI (Windows) has no tabular figures at weight 800, so a counting value can be wider than
+   the final one. The hero's twin shares a grid cell with the final text, so the unit follows the
+   wider of the two and is never overlapped. Where the digits are tabular this changes nothing. */
+.divecard__depth .count {
+  display: inline-grid;
+}
+
+.divecard__depth .count > * {
+  grid-area: 1 / 1;
+}
+
+.divecard__depth .count__twin {
+  position: static;
+}
+
+.divecard__unit {
+  font-size: 0.34em;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+
+.divecard__zone {
+  margin-top: 8px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* The title badge: a pill with TITLE over the title. A block-level flex box sized to its
+   content, so no line-box strut sits under it. It stamps in when the cable arrives. */
+.divecard__title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: max-content;
+  max-width: 100%;
+  margin-top: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.divecard__title small {
+  font: 700 0.625rem/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.divecard--reveal .divecard__title {
+  animation: title-stamp 300ms var(--ease-pop) 1200ms both;
+}
+
+.divecard__next {
+  margin-top: 6px;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.total {
+  margin-top: 8px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--accent-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.total__unit {
+  font-size: 0.6em;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* The ticket (6.11): the engine's share text on paper, its three lines verbatim, then the
+   buttons. A paper slip in both schemes, so the glyphs read as they will when pasted. */
+.ticket__slip {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border-left: 3px solid var(--paper-rule);
+  background: var(--paper);
+  color: var(--paper-ink);
+}
+
+.ticket__title {
+  font: 700 0.75rem/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--paper-muted);
+}
+
+.ticket__points {
+  margin-top: 2px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.ticket__glyphs {
+  margin-top: 2px;
+  font-family: var(--emoji);
+  font-size: 1.375rem;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+}
+
+.ticket__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* On short phones keep the full 240 px profile and both actions in the first screen.
+   The points sit beside the depth when they fit. Both can wrap onto their own row. The same
+   phones as the 240 px profile below: with a two-line goal the full layout needs up to 793 px. */
+@media (max-width: 899px) and (max-height: 799px) {
+  .summary {
+    --summary-gap: clamp(8px, 10dvh - 49px, 16px);
+  }
+
+  .topbar {
+    min-height: 1.25rem;
+  }
+
+  .summary__title {
+    margin-top: var(--summary-gap);
+  }
+
+  .divecard {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 8px;
+    margin-top: 2px;
+  }
+
+  .divecard__depth {
+    order: -1;
+    font-size: clamp(2.5rem, 7dvh, 3rem);
+  }
+
+  .total {
+    order: -1;
+    margin: 0 0 0 auto;
+    font-size: 1.25rem;
+  }
+
+  .divecard__zone {
+    width: 100%;
+    margin-top: 2px;
+    font-size: 1.125rem;
+  }
+
+  .divecard__title {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    padding: 2px 10px;
+    margin-top: 4px;
+    font-size: 0.9375rem;
+  }
+
+  .divecard__next {
+    width: 100%;
+    margin-top: 4px;
+    line-height: 1.25;
+  }
+
+  .summary .dive-wrap,
+  .ticket__slip,
+  .ticket__actions {
+    margin-top: var(--summary-gap);
+  }
+
+  .ticket__actions .btn {
+    padding-inline: 16px;
+  }
+
+  .ticket__slip {
+    padding-block: calc(var(--summary-gap) / 2);
+  }
+}
+
+/* 320 x 568: a two-line goal still leaves both actions in the first screen. */
+@media (max-width: 899px) and (max-height: 599px) {
+  .divecard__zone {
+    margin-top: 0;
+    line-height: 1.2;
+  }
+
+  .divecard__title,
+  .divecard__next {
+    margin-top: 2px;
+  }
+}
+
+.recap-section {
+  margin-top: 20px;
+}
+
+.recap-title {
+  margin-bottom: 4px;
+  font: 700 var(--label-size)/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.recap {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recap__row {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.recap__index {
+  padding-top: 3px;
+  font-weight: 700;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.recap__body {
+  min-width: 0;
+}
+
+.recap__prompt {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.recap__outcome {
+  margin: 2px 0 4px;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* Wider rows carry the tier badge on the outcome's line. */
+@media (min-width: 480px) {
+  .recap__outcome {
+    display: inline;
+  }
+
+  .recap__body .badge {
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+}
+
+.recap__quote {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* The right column: the points, then the round's depth change ("+500 m" or "Stayed put"). */
+.recap__score {
+  text-align: right;
+}
+
+.recap__points {
+  padding-top: 2px;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.45;
+  white-space: nowrap;
+  color: var(--accent-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.recap__points--zero {
+  color: var(--muted);
+}
+
+.recap__depth {
+  font: 700 0.75rem/1.45 var(--mono);
+  white-space: nowrap;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.share {
+  display: grid;
+  flex: 1 1 auto;
+  gap: 10px;
+}
+
+.share__fallback {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.share__text {
+  width: 100%;
+  min-width: 0;
+  scroll-margin-block: 8px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--radius);
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  resize: vertical;
+}
+
+/* -------------------------------------------------------------- notice */
+
+.notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 12px;
+  padding: 6px 6px 6px 14px;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  font-size: 0.9375rem;
+}
+
+/* On the round screen the notice follows the answer form / result, never pushing them down. */
+.round .notice {
+  margin: 16px 0 0;
+}
+
+.notice__dismiss {
+  flex: none;
+}
+
+/* --------------------------------------------------------------- error */
+
+.error {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  padding-top: 32px;
+}
+
+/* --------------------------------------------------------- dive window */
+
+/* .dive-wrap is the layout box: the last child of <main> on the start and round screens.
+   .dive is the framed, aria-hidden window filling it; it never takes a margin or a
+   min-height. Nothing in it is focusable and nothing in it takes pointer events. */
+.dive-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 180px;
+  max-height: 760px;
+  margin-top: 16px;
+}
+
+.dive {
+  --t0: calc(var(--elapsed, 0ms) * -1);
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--frame);
+  border-radius: 16px;
+  overflow: hidden;
+  isolation: isolate;
+  contain: paint;
+  /* A size container, so the sky body can be held inside a short window (30cqh is the camera's 30 %). */
+  container-type: size;
+  background: var(--w0);
+  pointer-events: none;
+}
+
+/* Four brass rivets and the static inner shade. */
+.dive::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25), inset 0 10px 24px -12px rgba(0, 0, 0, 0.45);
+  background:
+    radial-gradient(circle at 8px 8px, var(--frame) 2px, transparent 2.5px),
+    radial-gradient(circle at calc(100% - 8px) 8px, var(--frame) 2px, transparent 2.5px),
+    radial-gradient(circle at 8px calc(100% - 8px), var(--frame) 2px, transparent 2.5px),
+    radial-gradient(circle at calc(100% - 8px) calc(100% - 8px), var(--frame) 2px, transparent 2.5px);
+}
+
+/* From 900 px: a panel fixed in the right-hand column, 268 px wide at 900 (also with a
+   classic scrollbar), 320 px from 952, always beside the 568 px stage column. */
+@media (min-width: 900px) {
+  .dive-wrap {
+    position: fixed;
+    top: 36px;
+    right: max(16px, calc(50% - 460px));
+    /* A fixed box's % is the viewport, scrollbar excluded. */
+    width: clamp(268px, calc(100% - 632px), 320px);
+    height: min(calc(100dvh - 56px), 760px);
+    min-height: 0;
+    max-height: none;
+    margin-top: 0;
+  }
+}
+
+/* The camera: a zero-height line at the anchor; Bobbin's rig hangs on it. */
+.dive__camera {
+  /* Use the same inner height for the camera, sky and plate calculations. */
+  --dive-anchor: clamp(100px, 30cqh, 240px);
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--dive-anchor);
+  height: 0;
+}
+
+/* Above the zone plates (z-index 4), so the arrival tag, the rings and the wake are never under a plate. */
+.dive__rig {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 0;
+  height: 0;
+  z-index: 5;
+}
+
+/* Three wrappers, three transforms: .dive__bobbin bobs, .dive__pose hops, svg.bobbin swings. */
+.dive__bobbin {
+  position: absolute;
+  width: var(--bobbin-size);
+  height: var(--bobbin-size);
+  left: calc(var(--bobbin-size) / -2);
+  top: calc(var(--bobbin-drop) - var(--bobbin-size) / 2);
+  animation: bob 3.2s ease-in-out infinite;
+}
+
+.dive__pose {
+  width: 100%;
+  height: 100%;
+}
+
+.dive__pose--cheer {
+  animation: hop 600ms var(--ease-pop) calc(var(--dive-ms) - var(--elapsed, 0ms)) both;
+}
+
+/* The shrug's slump: he sinks 4 px as his fins droop and comes back with them. */
+.dive__pose--shrug {
+  animation: slump 800ms ease both;
+}
+
+/* The warn band startles him: a small hop with the widening eyes (never during a carried cheer's hop). */
+.dive--warn .dive__pose:not(.dive__pose--carry-cheer) {
+  animation: startle-hop 300ms ease both;
+}
+
+/* The idle bubbles from his hatch: their own composited element, outside the svg. */
+.dive__bubbles {
+  position: absolute;
+  left: calc(var(--bobbin-size) * 0.08);
+  top: calc(var(--bobbin-drop) - var(--bobbin-size) * 0.62);
+  width: calc(var(--bobbin-size) * 0.25);
+  height: calc(var(--bobbin-size) * 0.25);
+  overflow: visible;
+  fill: none;
+  stroke: var(--bubble);
+  stroke-width: 2;
+  animation: bubbles 2.8s ease-in infinite;
+}
+
+/* Landing children of the rig (motion only): sonar rings, wake bubbles, the shrug's sigh. */
+.dive__ring {
+  position: absolute;
+  left: calc(var(--ring-size) / -2);
+  top: calc(var(--bobbin-drop) - var(--ring-size) / 2);
+  width: var(--ring-size);
+  height: var(--ring-size);
+  border-radius: 50%;
+  border: 2px solid var(--ring-colour);
+  opacity: 0;
+  animation: sonar 900ms var(--ease-flare) both;
+  animation-delay: calc(var(--dive-ms) - 150ms + var(--i) * 110ms - var(--elapsed, 0ms));
+}
+
+/* Shallower than 500 m (.dive--pale) the water is bright teal (dark) or pale aqua (light), where a
+   thin tier-hued ring hardly shows, and those are the landings that open almost every game. There
+   the ping is a 3 px white ring outlined 1 px in the tier's ring hue on both sides, in both
+   schemes. A static paint; the ring still animates transform and opacity only, one per tier step. */
+.dive--pale .dive__ring {
+  border: 3px solid var(--bubble);
+  box-shadow:
+    0 0 0 1px var(--ring-colour),
+    inset 0 0 0 1px var(--ring-colour);
+}
+
+.dive__wake {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  left: var(--x);
+  top: calc(var(--bobbin-drop) - var(--bobbin-size) * 0.45);
+  border: 1.5px solid var(--bubble);
+  border-radius: 50%;
+  opacity: 0;
+  /* Linear, so each bubble keeps streaming past him through the descent instead of stalling early. */
+  animation: wake calc(var(--dive-ms) * 0.8) linear both;
+  animation-delay: calc(var(--i) * 70ms - var(--elapsed, 0ms));
+}
+
+.dive__sigh {
+  position: absolute;
+  left: calc(var(--bobbin-size) * 0.18);
+  top: calc(var(--bobbin-drop) - var(--bobbin-size) * 0.5);
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid #8d8a86;
+  border-radius: 50%;
+  opacity: 0;
+  animation: sigh 1100ms ease-out both;
+}
+
+/* The urgent band's sweat bubble: the sigh on the other side of the hull, in white. */
+.dive__sigh--sweat {
+  left: calc(var(--bobbin-size) * -0.3);
+  border-color: var(--bubble);
+}
+
+/* The column: a 1,400 px slice of the ocean hanging from the camera line, 260 px of it above
+   (3.5). It is the only thing that moves, and only on the commit that lands a round, when
+   --dive-ms is that tier's duration; at every other moment --dive-ms is 0ms. */
+.dive__column {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -260px;
+  height: 1400px;
+  transition: transform var(--dive-ms, 0ms) var(--ease-dive);
+}
+
+.dive__column > * {
+  position: absolute;
+}
+
+.dive__surface {
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--bubble);
+  opacity: 0.55;
+}
+
+/* The clock shade (4.2) fades in and clears at once. Tint the edges to match the dial
+   even in deep water. The middle half keeps the black shade behind Bobbin. */
+.dive__shade {
+  --shade-edge: var(--warn);
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(to right, var(--shade-edge), var(--shade) 25% 75%, var(--shade-edge));
+  opacity: 0;
+  transition: none;
+}
+
+.dive--warn .dive__shade {
+  opacity: 0.12;
+  transition: opacity 300ms ease;
+}
+
+.dive--urgent .dive__shade {
+  --shade-edge: var(--urgent);
+  opacity: 0.24;
+  transition: opacity 300ms ease;
+}
+
+/* Zone lines are decorative; the plates name them, on --surface at every depth. */
+.dive__zone {
+  left: 0;
+  right: 0;
+  height: 0;
+  border-top: 1.5px dashed var(--zone-line);
+  opacity: 0.55;
+}
+
+.dive__zone--deep {
+  border-top-color: var(--zone-line-deep);
+}
+
+.dive__plate {
+  /* The offset is relative to the camera at rest. Flip a pair above its line if it would
+     straddle the frame. A line below the window keeps its labels below the window too. */
+  --line-y: calc(var(--dive-anchor) + var(--line-offset));
+  --below: calc(100cqh - var(--line-y));
+  --label-space: calc(var(--plate-gap) + 1.2em + 8px);
+  --near-bottom: min(var(--below), var(--label-space) - var(--below));
+  --near-top: min(0px - var(--line-y), var(--line-y) + var(--label-space));
+  --raise: calc(-100% - 2 * var(--plate-gap));
+  margin-top: var(--plate-gap);
+  transform: translateY(calc(sign(max(0px, var(--near-top), var(--near-bottom))) * var(--raise)));
+  left: 10px;
+  padding: 3px 6px;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font: 700 0.625rem/1.2 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Start on the original side of the line and move with the same easing as the water.
+   A keyframe keeps a resize from triggering a second transition. A carried move uses
+   its own animation name so the next landing always starts a fresh one. */
+.dive--landing .dive__plate,
+.dive--carry .dive__plate {
+  --start-y: calc(var(--line-y) + var(--travel));
+  --start-below: calc(100cqh - var(--start-y));
+  --start-bottom: min(var(--start-below), var(--label-space) - var(--start-below));
+  --start-top: min(0px - var(--start-y), var(--start-y) + var(--label-space));
+  --start-shift: calc(sign(max(0px, var(--start-top), var(--start-bottom))) * var(--raise));
+  animation: plate-side var(--dive-ms) var(--ease-dive) var(--t0) backwards;
+}
+
+.dive--carry .dive__plate {
+  animation-name: plate-side-c;
+}
+
+@keyframes plate-side {
+  from {
+    transform: translateY(var(--start-shift));
+  }
+}
+
+@keyframes plate-side-c {
+  from {
+    transform: translateY(var(--start-shift));
+  }
+}
+
+.dive__tag {
+  right: 10px;
+  left: auto;
+  color: var(--muted);
+}
+
+/* Reserve the middle lane for Bobbin and the reward even in a 268px side panel. */
+@container (width < 300px) {
+  .dive__plate {
+    letter-spacing: 0.03em;
+    padding-inline: 4px;
+  }
+}
+
+/* The plates ride a layer of their own that moves with the column in lockstep (the same top,
+   height, transform, transition and carried animation), above the speed streaks (z-index 1) and
+   the frame's inner shade and rivets (3), below the rig (5). So a streak never scratches a plate
+   and the frame's inner ring never shades one at the window's edge. */
+.dive__plates {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -260px;
+  height: 1400px;
+  z-index: 4;
+  pointer-events: none;
+  transition: transform var(--dive-ms, 0ms) var(--ease-dive);
+}
+
+.dive__plates > * {
+  position: absolute;
+}
+
+/* Marine snow from 200 m; from 1,000 m pale specks on the dark water of both schemes. */
+.dive__snow {
+  left: 0;
+  right: 0;
+  background-image:
+    radial-gradient(circle, var(--snow) 1px, transparent 1.6px),
+    radial-gradient(circle, var(--snow) 0.8px, transparent 1.4px),
+    radial-gradient(circle, var(--snow) 1.2px, transparent 1.8px);
+  background-size:
+    53px 61px,
+    37px 43px,
+    89px 71px;
+  background-position:
+    7px 11px,
+    23px 29px,
+    41px 5px;
+}
+
+.dive__snow--deep {
+  --snow: var(--snow-deep);
+}
+
+/* Landmarks and fillers: static, outlined, on the left or right of Bobbin's lane (3.8). */
+.dive__lm {
+  display: block;
+  overflow: visible;
+}
+
+.dive__lm--sun {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  .dive__lm--moon {
+    display: none;
+  }
+
+  .dive__lm--sun {
+    display: block;
+  }
+}
+
+/* Below the floor's edge, the seabed runs to the slice's end. */
+.dive__seabed {
+  left: 0;
+  right: 0;
+  background: #3b342c;
+}
+
+/* The cable: 2 px, a dark half and a pale half so one reads on any water. It pays out with the
+   column (same duration and easing), so its lower end stays on Bobbin at every frame. */
+.dive__cable {
+  left: calc(50% - 1px);
+  width: 2px;
+  height: 1px;
+  transform-origin: top;
+  background: linear-gradient(to right, var(--cable-dark) 50%, var(--cable-pale) 50%);
+  opacity: 0.85;
+  transition: transform var(--dive-ms, 0ms) var(--ease-dive);
+}
+
+/* One stop per played round on the cable at its depth: the trail of the dive. */
+.dive__stop {
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: var(--surface);
+}
+
+/* A zero round's stop shares the depth of the stop before it, so it sits to the right: at the lane's
+   edge, clear of Bobbin's hull when he holds at that depth (a 14 px nudge left it peeking out from
+   behind his shoulder). Inside the lane but for 2 px, so it never meets a landmark. */
+.dive__stop--zero {
+  left: calc(50% + var(--lane-half) - 7px);
+}
+
+/* At the waterline the ship occupies the right edge of the lane. */
+.dive__stop--surface {
+  left: calc(50% - var(--lane-half) - 2px);
+}
+
+/* ------------------------------------------------------------- profile */
+
+/* The summary's dive profile (3.9): the window zoomed out to the whole dive. Vertical positions
+   are percentages of its inner height (the sky 0..12 %, the water 0 m .. span on 12..92 %), so
+   nothing is measured. 280 px tall in the phone flow, the fixed panel from 900 px. */
+@media (max-width: 899px) {
+  .dive-wrap--profile {
+    flex: none;
+    height: 280px;
+    min-height: 0;
+  }
+}
+
+/* The rings centre on the profile's Bobbin; the lane follows his size. */
+.dive--profile {
+  --profile-bobbin: 56px;
+  --profile-keel: calc(var(--profile-bobbin) * 0.465);
+  --bobbin-drop: 0px;
+  --ring-size: calc(var(--profile-bobbin) + 8px);
+  --bobbin-size: var(--profile-bobbin);
+  --lane-half: calc(var(--profile-bobbin) / 2 + 4px);
+}
+
+@media (min-width: 900px) {
+  .dive--profile {
+    --profile-bobbin: 72px;
+  }
+}
+
+/* 12a's fold check: at 280 px Copy results and Play again end at 768 of 844 at 390 x 844 but
+   764 of 740 at 360 x 740. The brief's 240 px fallback (a 48 px Bobbin) applies on phones
+   shorter than 800 px; there the plates sit 2 px higher, so a full one (18 px) and a compact
+   one (11 px) still fit bands of 9.5 % and 5.1 % of 236 px. Scoped selectors: the base rules follow. */
+@media (max-width: 899px) and (max-height: 799px) {
+  .dive-wrap--profile {
+    height: 240px;
+  }
+
+  .dive-wrap--profile .dive--profile {
+    --profile-bobbin: 48px;
+  }
+
+  .dive--profile .profile__plate {
+    margin-top: 4px;
+  }
+
+  .dive--profile .profile__plate.profile__plate--compact {
+    margin-top: 1px;
+    line-height: 9px;
+  }
+}
+
+.dive--profile > * {
+  position: absolute;
+}
+
+.profile__water {
+  inset: 0;
+}
+
+.profile__surface {
+  left: 0;
+  right: 0;
+  height: 2px;
+  margin-top: -1px;
+  background: var(--bubble);
+  opacity: 0.55;
+}
+
+.profile__zone {
+  left: 0;
+  right: 0;
+  height: 0;
+  border-top: 1.5px dashed var(--zone-line);
+  opacity: 0.55;
+}
+
+.profile__zone--deep {
+  border-top-color: var(--zone-line-deep);
+}
+
+/* Every zone line names its zone: a full plate, or a compact one where the band is thin. The plates
+   paint above the frame's rivets and inner shade (z-index 3), so a plate near a corner is never
+   studded by a rivet. */
+.profile__plate {
+  z-index: 4;
+  left: 8px;
+  margin-top: 6px;
+  padding: 3px 6px;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font: 700 0.625rem/1.2 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.profile__plate--compact {
+  margin-top: 2px;
+  padding: 1px 4px;
+  border-radius: 4px;
+  font-size: 0.5625rem;
+  line-height: 10px;
+  letter-spacing: 0.06em;
+}
+
+/* Keep the left-side art and the labels in separate lanes in narrow profiles. */
+@container (width < 340px) {
+  .dive--profile .profile__plate {
+    left: 5px;
+    padding-inline: 3px;
+    font-size: 0.5625rem;
+    letter-spacing: 0.02em;
+  }
+}
+
+/* On a phone's 240 or 280 px profile a deep dive leaves no room for this drawing under the one
+   above it (profilePlacement). A short, wide window's panel is no better until 420 px. */
+@container (height < 420px) {
+  .dive--profile .profile__lm--tight {
+    display: none;
+  }
+}
+
+.profile__seabed {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #3b342c;
+}
+
+.profile__cable {
+  left: calc(50% - 1px);
+  width: 2px;
+  transform-origin: top;
+  background: linear-gradient(to right, var(--cable-dark) 50%, var(--cable-pale) 50%);
+  opacity: 0.85;
+}
+
+/* On the compressed scale, stops a few hundred metres apart would pile up: DiveProfile gives each a
+   lateral slot (--slot on phones, --slot-wide on the desktop panel) in 20 px steps right of
+   the cable, so no two plates overlap and none half-hides behind Bobbin. An offset plate hangs from
+   the cable by a 2 px tick in the cable's two tones, so the trail still reads as one line. */
+.profile__stop {
+  --k: var(--slot, 0);
+  left: calc(50% + var(--k) * 20px);
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: var(--surface);
+}
+
+.profile__stop--group {
+  z-index: 1;
+  color: var(--text);
+  font: 700 0.6875rem/1 var(--mono);
+}
+
+.profile__stop::before {
+  content: '';
+  position: absolute;
+  right: 100%;
+  top: 8px;
+  /* From the cable's right edge to the plate: 0 (none) on the cable. */
+  width: max(0px, calc(var(--k) * 20px - 10px));
+  height: 2px;
+  background: linear-gradient(to bottom, var(--cable-dark) 50%, var(--cable-pale) 50%);
+  opacity: 0.85;
+}
+
+@media (min-width: 900px) {
+  .profile__stop {
+    --k: var(--slot-wide, 0);
+  }
+}
+
+/* Bobbin rides the track: its end is the final depth, where the rig holds him and the rings. */
+.profile__track {
+  left: 50%;
+  width: 0;
+  z-index: 2;
+}
+
+.profile__rig {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 0;
+  height: 0;
+}
+
+/* The cable-grow reveal (first visit, motion allowed): the cable grows from the surface while
+   Bobbin rides its end, swinging; each stop pops as the cable passes it; the lamp comes on at
+   1,000 m (--lamp-at is set only when the dive reached it); he cheers on arrival and two gold
+   rings pulse from him. All on the same 1,200 ms and --ease-dive as the hero count. */
+.dive--reveal {
+  --dive-ms: 1200ms;
+  --tilt: 16deg;
+  --spin-ms: 240ms;
+  --spins: 5;
+  /* Gold on the water: #ffd166 in both schemes, the darker gold only on pale water (.dive--pale). */
+  --ring-colour: var(--ring-gold);
+}
+
+.dive--reveal .profile__cable {
+  animation: cable-grow 1200ms var(--ease-dive) both;
+}
+
+.dive--reveal .profile__track {
+  animation: ride 1200ms var(--ease-dive) both;
+}
+
+.dive--reveal .profile__stop {
+  animation: stop-pop 300ms var(--ease-pop) both;
+}
+
+.dive--reveal .bobbin__lamp-cone,
+.dive--reveal .bobbin__lamp-halo,
+.dive--reveal .bobbin__glass-lit,
+.dive--reveal .bobbin__mouth-lit {
+  animation: lamp-on 600ms ease var(--lamp-at) both;
+}
+
+.dive--reveal .bobbin__mouth-line {
+  animation: lamp-off 600ms ease var(--lamp-at) both;
+}
+
+@keyframes cable-grow {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes ride {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes title-stamp {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+
+/* -------------------------------------------------------------- bobbin */
+
+/* Every resting style is the idle, finished state; keyframes play from a start state. */
+.bobbin {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  /* He swings on his hatch ring. */
+  transform-origin: 50% 7.5%;
+  /* The watch lean (below) is the individual `rotate` transform, so it composes with the swing
+     and the carried swing on `transform` instead of fighting them. */
+  transition: rotate 200ms ease;
+}
+
+/* Watching the box: he leans toward it on his cable, as well as looking up. */
+.bobbin--watch {
+  rotate: -6deg;
+}
+
+.bobbin--dive {
+  animation: swing var(--dive-ms) var(--ease-swing) var(--t0, 0ms) both;
+}
+
+.bobbin--dive .bobbin__pupils {
+  animation: look-down var(--dive-ms) ease var(--t0, 0ms) both;
+}
+
+.bobbin--dive .bobbin__prop-blades {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: prop-spin var(--spin-ms, 240ms) linear var(--t0, 0ms) var(--spins, 3);
+}
+
+/* The lamp: fades in once, at the moment the descent crosses 1,000 m, and stays on. */
+.bobbin__lamp-cone,
+.bobbin__lamp-halo,
+.bobbin__glass-lit,
+.bobbin__mouth-lit,
+.bobbin__mouth-line {
+  transition: opacity 600ms ease var(--lamp-delay, 0ms);
+}
+
+.bobbin--lit .bobbin__lamp-cone,
+.bobbin--lit .bobbin__lamp-halo,
+.bobbin--lit .bobbin__mouth-lit {
+  opacity: 1;
+}
+
+.bobbin--lit .bobbin__glass-lit {
+  opacity: 0.92;
+}
+
+.bobbin--lit .bobbin__mouth-line {
+  opacity: 0;
+}
+
+/* The cheer on arrival (Obscure, Exceptional): squinting smile, fins up, a bigger grin. */
+.bobbin--cheer .bobbin__eyes ellipse {
+  transform-box: fill-box;
+  transform-origin: 50% 20%;
+  animation: squint 900ms ease calc(var(--dive-ms) - var(--elapsed, 0ms)) both;
+}
+
+.bobbin--cheer .bobbin__pupils {
+  animation:
+    look-down var(--dive-ms) ease var(--t0, 0ms) both,
+    hide 900ms ease calc(var(--dive-ms) - var(--elapsed, 0ms)) both;
+}
+
+.bobbin--cheer .bobbin__fin-left {
+  transform-box: view-box;
+  transform-origin: 30px 73px;
+  animation: fin-up-l 900ms var(--ease-pop) calc(var(--dive-ms) - var(--elapsed, 0ms)) both;
+}
+
+.bobbin--cheer .bobbin__fin-right {
+  transform-box: view-box;
+  transform-origin: 90px 73px;
+  animation: fin-up-r 900ms var(--ease-pop) calc(var(--dive-ms) - var(--elapsed, 0ms)) both;
+}
+
+.bobbin--cheer .bobbin__mouth {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: grin 900ms ease calc(var(--dive-ms) - var(--elapsed, 0ms)) both;
+}
+
+/* The shrug on a zero round: the fins droop over 400 ms, hold, and come back (800 ms), while his
+   smile goes flat and he slumps on his cable (.dive__pose--shrug). */
+.bobbin--shrug .bobbin__fin-left {
+  transform-box: view-box;
+  transform-origin: 30px 73px;
+  animation: droop-l 800ms ease both;
+}
+
+.bobbin--shrug .bobbin__fin-right {
+  transform-box: view-box;
+  transform-origin: 90px 73px;
+  animation: droop-r 800ms ease both;
+}
+
+.bobbin--shrug .bobbin__mouth {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: flatten 800ms ease both;
+}
+
+/* The pupils, one cascade (3.7): the landing's look-down (0,2,0) and the glance (0,3,1)
+   are animations; the carried look-down stops applying when it ends (backwards fill);
+   the watch pose is a held static style that any running animation overrides. */
+.bobbin__pupils {
+  --pupil-rest: translate(0, 0);
+  transition: transform 200ms ease;
+}
+
+/* A quick submit can land while the watch transition is still running. Cancel it
+   so the look-down or shrug starts immediately. A carried dive can still watch. */
+.bobbin--dive .bobbin__pupils,
+.bobbin--shrug .bobbin__pupils {
+  transition: none;
+}
+
+.bobbin--watch .bobbin__pupils {
+  --pupil-rest: translate(-1px, -2px);
+  transform: var(--pupil-rest);
+}
+
+svg.bobbin .bobbin__pupils.bobbin__pupils--glance {
+  animation: glance 400ms ease backwards;
+}
+
+/* The timer's warn band: his eyes widen once. */
+.dive--warn .bobbin__eyes ellipse {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: startle 300ms ease both;
+}
+
+/* 5 px: at 72 px a 3 px bob read as a still picture. */
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes bubbles {
+  0% {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-14px);
+    opacity: 0;
+  }
+}
+
+@keyframes swing {
+  0% {
+    transform: none;
+  }
+  30% {
+    transform: translateY(8px) rotate(var(--tilt));
+  }
+  65% {
+    transform: translateY(2px) rotate(calc(var(--tilt) * -0.35));
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes look-down {
+  0% {
+    transform: none;
+  }
+  12%,
+  85% {
+    transform: translateY(2px);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes prop-spin {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.2);
+  }
+}
+
+@keyframes hop {
+  0% {
+    transform: none;
+  }
+  40% {
+    transform: translateY(-8px) rotate(4deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes squint {
+  0% {
+    transform: none;
+  }
+  15%,
+  85% {
+    transform: scaleY(0.3);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes hide {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  15%,
+  85% {
+    opacity: 0;
+  }
+}
+
+@keyframes fin-up-l {
+  0% {
+    transform: none;
+  }
+  30%,
+  80% {
+    transform: rotate(35deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes fin-up-r {
+  0% {
+    transform: none;
+  }
+  30%,
+  80% {
+    transform: rotate(-35deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes grin {
+  0% {
+    transform: none;
+  }
+  15%,
+  85% {
+    transform: scale(1.45);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes droop-l {
+  0% {
+    transform: none;
+  }
+  50%,
+  70% {
+    transform: rotate(-35deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes droop-r {
+  0% {
+    transform: none;
+  }
+  50%,
+  70% {
+    transform: rotate(35deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes flatten {
+  0% {
+    transform: none;
+  }
+  50%,
+  70% {
+    transform: scaleY(0.4);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes slump {
+  0% {
+    transform: none;
+  }
+  50%,
+  70% {
+    transform: translateY(4px);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes startle-hop {
+  0%,
+  100% {
+    transform: none;
+  }
+  40% {
+    transform: translateY(-4px);
+  }
+}
+
+/* The pupil's top stays inside the eye white (55.3 against 55). */
+@keyframes glance {
+  0%,
+  100% {
+    transform: var(--pupil-rest);
+  }
+  15% {
+    transform: translate(0, 1px);
+  }
+  40%,
+  75% {
+    transform: translate(0, -3px);
+  }
+}
+
+@keyframes startle {
+  0%,
+  100% {
+    transform: none;
+  }
+  40% {
+    transform: scaleY(1.15);
+  }
+}
+
+@keyframes sonar {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  10% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.1);
+  }
+}
+
+@keyframes wake {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.6);
+  }
+  15% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), -150px) scale(1);
+  }
+}
+
+@keyframes sigh {
+  0% {
+    opacity: 0;
+    transform: none;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-22px);
+  }
+}
+
+/* --------------------------------- narrow phones (320 to 359 px wide, taller than 640 px) */
+
+@media (max-width: 359px) {
+  :root {
+    --stage-h: 172px;
+  }
+
+  .result {
+    padding: 10px 14px 8px;
+  }
+
+  .result .result__points {
+    font-size: 2rem;
+  }
+
+  .result.result--zero .result__points {
+    font-size: 1.5rem;
+  }
+}
+
+/* ------------------------------------------------- short viewports */
+
+/* Small phones (320x568), and any phone with its keyboard open: keep prompt, timer, input
+   and Submit above the keyboard by tightening vertical rhythm, not by shrinking targets.
+   Every width. The timer row, the hint track and the HUD height are the phone-only block's
+   below. */
+@media (max-height: 640px) {
+  .app {
+    padding-top: calc(8px + env(safe-area-inset-top, 0px));
+  }
+
+  /* Start: Play stays above the fold of a 320x568 screen (title 8..44, Play 167..219). */
+  .title {
+    font-size: clamp(2.25rem, 10vw, 3rem);
+  }
+
+  /* Round: prompt, timer, input and Submit inside the top 55% even with a three-line hint. */
+  .prompt {
+    margin: 10px 0 10px;
+    font-size: clamp(1.375rem, 5vw, 2.25rem);
+  }
+
+  .timer__number {
+    font-size: 1.25rem;
+  }
+
+  .hint {
+    font-size: 0.875rem;
+  }
+
+  .notice {
+    padding: 2px 2px 2px 12px;
+    font-size: 0.875rem;
+  }
+}
+
+/* Phones only (a keyboard open, or landscape): a short desktop keeps the 56 px HUD and the
+   118 px stage row. Comes after the narrow block, so a 320 px phone with its keyboard open
+   gets the 66 px row. */
+@media (max-height: 640px) and (max-width: 899px) {
+  :root {
+    --timer-h: 3.5rem;
+    --hint-h: 0px;
+    --stage-h: calc(3.5rem + 10px);
+  }
+
+  .hud {
+    min-height: 48px;
+    padding-block: 2px;
+    row-gap: 2px;
+  }
+
+  .result {
+    padding: 10px 14px 8px;
+  }
+
+  .result .result__points {
+    font-size: 2rem;
+  }
+
+  .result.result--zero .result__points {
+    font-size: 1.5rem;
+  }
+
+  .dive-wrap {
+    margin-top: 12px;
+    min-height: 160px;
+  }
+}
+
+/* 320x568 and 360x640 with the keyboard closed (aspect 0.56). */
+@media (max-height: 640px) and (max-aspect-ratio: 3/4) {
+  :root {
+    --stage-h: 144px;
+  }
+}
+
+/* In a 144 px stage, give film titles the full width so Next stays in Submit's row. */
+@media (width < 360px) and (max-height: 640px) and (max-aspect-ratio: 3/4) {
+  .round .result {
+    padding-inline: 8px;
+  }
+}
+
+/* Make room for long answers on small phones and put the zero beside an unknown answer. */
+@media (width < 360px) and (max-height: 640px),
+  (width < 640px) and (max-height: 640px) and (aspect-ratio > 3/4),
+  (640px <= width < 900px) and (max-height: 520px) {
+  .round .result {
+    row-gap: 2px;
+    padding-block: 6px 4px;
+  }
+
+  .round .result--quoted {
+    grid-template-areas:
+      'eyebrow score'
+      'outcome score'
+      'quote quote'
+      'dive dive';
+  }
+
+  .result__outcome {
+    font-size: 1rem;
+  }
+
+  .result__quote {
+    font-size: 0.875rem;
+    line-height: 1.15;
+  }
+}
+
+/* Show the score alongside a recognized answer during keyboard dismissal and in landscape. */
+@media (width < 640px) and (max-height: 640px) and (aspect-ratio > 3/4),
+  (640px <= width < 900px) and (max-height: 520px) {
+  .app:has(.round .result) {
+    padding-bottom: calc(2px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .round .result {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 8px;
+  }
+
+  .round .result:not(.result--quoted) {
+    grid-template-areas:
+      'eyebrow badge'
+      'outcome score'
+      'outcome verdict'
+      'dive dive';
+  }
+
+  .result__outcome {
+    align-self: center;
+  }
+
+  .result__dive {
+    white-space: normal;
+    letter-spacing: -0.01em;
+  }
+
+  .result__score {
+    justify-self: end;
+  }
+
+  .round .dive-wrap {
+    min-height: 128px;
+  }
+
+  /* Leave room for the keel, the idle bob and the shrug together. */
+  @container (height < 156px) {
+    .round .dive__camera {
+      --dive-anchor: calc(100cqh - 56px);
+    }
+  }
+}
+
+/* In landscape reserve a side panel, with 16 px between the controls and the frame. */
+@media (568px <= width < 900px) and (max-height: 520px) {
+  .app:has(> .round) {
+    --panel-width: clamp(252px, 36vw, 320px);
+    max-width: none;
+    padding-inline: calc(12px + env(safe-area-inset-left, 0px))
+      calc(28px + var(--panel-width) + env(safe-area-inset-right, 0px));
+  }
+
+  .round .dive-wrap {
+    position: fixed;
+    top: calc(8px + env(safe-area-inset-top, 0px));
+    bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+    right: calc(12px + env(safe-area-inset-right, 0px));
+    width: var(--panel-width);
+    margin-top: 0;
+  }
+
+  .prompt {
+    font-size: clamp(1.25rem, 3vw, 1.625rem);
+  }
+}
+
+/* Tighten the gaps above the stage before giving up space in the window. */
+@media (width < 568px) and (max-height: 460px), (width < 900px) and (max-height: 360px) {
+  .app:has(> .round) {
+    padding-top: calc(4px + env(safe-area-inset-top, 0px));
+  }
+
+  .hud {
+    min-height: 44px;
+    padding-block: 0;
+    column-gap: 4px;
+  }
+
+  .hud__log {
+    column-gap: 6px;
+  }
+
+  .round .prompt {
+    margin-block: 4px;
+    font-size: clamp(1.125rem, 4.5dvh, 1.25rem);
+  }
+
+  .round .stage {
+    row-gap: 8px;
+  }
+
+  .round .result {
+    padding-inline: 10px;
+  }
+}
+
+@media (width < 568px) and (max-height: 460px) {
+  .app:has(> .round) {
+    padding-inline: calc(12px + env(safe-area-inset-left, 0px)) calc(12px + env(safe-area-inset-right, 0px));
+  }
+
+  .round .dive-wrap {
+    margin-top: 10px;
+  }
+}
+
+/* In the narrowest columns give long film titles the full width above the score. */
+@media (width < 360px) and (max-height: 460px), (568px <= width < 640px) and (max-height: 360px) {
+  .round .prompt {
+    font-size: 1.125rem;
+  }
+
+  .round .result:not(.result--quoted) {
+    grid-template-areas:
+      'eyebrow badge'
+      'outcome outcome'
+      'score verdict'
+      'dive dive';
+  }
+
+  .round .result:not(.result--quoted) .result__score {
+    justify-self: start;
+  }
+}
+
+/* The smallest landscape phones (568 x 320): a three-line prompt over a long film title must
+   leave Next on the screen. */
+@media (568px <= width < 640px) and (max-height: 360px) {
+  .round .prompt {
+    margin-block: 2px;
+    line-height: 1.1;
+  }
+
+  .round .stage {
+    row-gap: 6px;
+  }
+
+  /* "+100 pts" and "FULL FATHOM" share 256 px here. */
+  .result__points {
+    white-space: nowrap;
+  }
+
+  .result__verdict {
+    letter-spacing: 0.02em;
+  }
+}
+
+/* A corrected answer replaces the eyebrow with the original spelling. Give both spellings
+   the full width on phones, with the tier and verdict stacked beside the score. */
+.round .result.result--corrected {
+  grid-template-areas:
+    'eyebrow eyebrow'
+    'outcome outcome'
+    'score badge'
+    'score verdict'
+    'dive dive';
+  min-height: min(var(--stage-h), 8rem);
+  align-content: space-evenly;
+  row-gap: 1px;
+  padding-block: 6px 4px;
+}
+
+.result .correction {
+  grid-area: eyebrow;
+  align-self: center;
+  font-size: 0.8125rem;
+  line-height: 1rem;
+}
+
+.result--corrected .result__score {
+  justify-self: start;
+}
+
+@media (max-height: 640px) and (max-width: 899px), (max-width: 359px) {
+  .result--corrected .result__outcome {
+    font-size: 1rem;
+  }
+}
+
+@media (width < 640px) and (max-height: 640px) {
+  .round .result.result--corrected {
+    padding-inline: 8px;
+    column-gap: 8px;
+  }
+
+  .result--corrected .result__outcome {
+    line-height: 1.1;
+  }
+
+  .result--corrected .result__dive,
+  .result .correction {
+    line-height: 0.875rem;
+  }
+}
+
+@media (width < 568px) and (max-height: 460px) {
+  /* A long answer or both spellings can wrap during keyboard dismissal: the window gives up
+     height before it leaves the screen. 108 px still keeps the keel above the frame. */
+  .round .dive-wrap {
+    min-height: 108px;
+  }
+
+  /* Whatever the aspect, a window this short lifts the camera so all of Bobbin stays in it. */
+  @container (height < 156px) {
+    .round .dive__camera {
+      --dive-anchor: calc(100cqh - 56px);
+    }
+  }
+}
+
+/* Phones with the keyboard open: a corrected film title can take two lines in
+   both spellings, so the gaps around the card close up before the window leaves the screen. */
+@media (width < 568px) and (max-height: 460px) {
+  .round:has(.result--corrected) .prompt {
+    margin-block: 2px;
+  }
+
+  .round:has(.result--corrected) .stage {
+    row-gap: 6px;
+  }
+
+  .round:has(.result--corrected) .dive-wrap {
+    margin-top: 6px;
+  }
+
+  .round .result.result--corrected {
+    padding-block: 4px 2px;
+  }
+}
+
+@media (390px <= width < 640px) and (height > 640px) {
+  .round .result.result--corrected {
+    padding-block: 12px 10px;
+    row-gap: 2px;
+  }
+}
+
+@media (min-width: 900px), (min-width: 640px) and (height > 520px) {
+  .round .result.result--corrected {
+    grid-template-areas:
+      'eyebrow eyebrow eyebrow badge'
+      'outcome outcome score score'
+      'dive dive verdict verdict';
+  }
+
+  .result--corrected .result__outcome {
+    font-size: 1.25rem;
+  }
+
+  .result--corrected .result__score {
+    justify-self: end;
+  }
+}
+
+/* ------------------------- carry across Next, attention: Bobbin's carried pose (v3.1, v3.2) */
+
+/* A descent carried across Next runs on classes and keyframe names of its own, so the
+   landing that follows starts fresh animations; backwards fill, so a finished carried pose
+   stops applying and the watch pupils and the glance take over. */
+.bobbin--carry-dive {
+  animation: swing-c var(--dive-ms) var(--ease-swing) var(--t0) backwards;
+}
+
+.bobbin--carry-dive .bobbin__pupils {
+  animation: look-down-c var(--dive-ms) ease var(--t0) backwards;
+}
+
+.bobbin--carry-dive .bobbin__prop-blades {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: prop-spin-c var(--spin-ms, 240ms) linear var(--t0) var(--spins, 3) backwards;
+}
+
+.dive__pose--carry-cheer {
+  animation: hop-c 600ms var(--ease-pop) calc(var(--dive-ms) - var(--elapsed)) backwards;
+}
+
+.bobbin--carry-cheer .bobbin__eyes ellipse {
+  transform-box: fill-box;
+  transform-origin: 50% 20%;
+  animation: squint-c 900ms ease calc(var(--dive-ms) - var(--elapsed)) backwards;
+}
+
+.bobbin--carry-cheer .bobbin__pupils {
+  animation:
+    look-down-c var(--dive-ms) ease var(--t0) backwards,
+    hide-c 900ms ease calc(var(--dive-ms) - var(--elapsed)) backwards;
+}
+
+.bobbin--carry-cheer .bobbin__fin-left {
+  transform-box: view-box;
+  transform-origin: 30px 73px;
+  animation: fin-up-l-c 900ms var(--ease-pop) calc(var(--dive-ms) - var(--elapsed)) backwards;
+}
+
+.bobbin--carry-cheer .bobbin__fin-right {
+  transform-box: view-box;
+  transform-origin: 90px 73px;
+  animation: fin-up-r-c 900ms var(--ease-pop) calc(var(--dive-ms) - var(--elapsed)) backwards;
+}
+
+.bobbin--carry-cheer .bobbin__mouth {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: grin-c 900ms ease calc(var(--dive-ms) - var(--elapsed)) backwards;
+}
+
+/* A carried move that crosses 1,000 m: Bobbin mounts lit, so the lamp switches on by keyframes at the crossing. */
+.dive--carry-lamp .bobbin__lamp-cone,
+.dive--carry-lamp .bobbin__lamp-halo,
+.dive--carry-lamp .bobbin__glass-lit,
+.dive--carry-lamp .bobbin__mouth-lit {
+  animation: lamp-on 600ms ease calc(var(--lamp-delay) - var(--elapsed)) both;
+}
+
+.dive--carry-lamp .bobbin__mouth-line {
+  animation: lamp-off 600ms ease calc(var(--lamp-delay) - var(--elapsed)) both;
+}
+
+/* swing-c ... grin-c: the landing keyframes copied under new names. */
+@keyframes swing-c {
+  0% {
+    transform: none;
+  }
+  30% {
+    transform: translateY(8px) rotate(var(--tilt));
+  }
+  65% {
+    transform: translateY(2px) rotate(calc(var(--tilt) * -0.35));
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes look-down-c {
+  0% {
+    transform: none;
+  }
+  12%,
+  85% {
+    transform: translateY(2px);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes prop-spin-c {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.2);
+  }
+}
+
+@keyframes hop-c {
+  0% {
+    transform: none;
+  }
+  40% {
+    transform: translateY(-8px) rotate(4deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes squint-c {
+  0% {
+    transform: none;
+  }
+  15%,
+  85% {
+    transform: scaleY(0.3);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes hide-c {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  15%,
+  85% {
+    opacity: 0;
+  }
+}
+
+@keyframes fin-up-l-c {
+  0% {
+    transform: none;
+  }
+  30%,
+  80% {
+    transform: rotate(35deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes fin-up-r-c {
+  0% {
+    transform: none;
+  }
+  30%,
+  80% {
+    transform: rotate(-35deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes grin-c {
+  0% {
+    transform: none;
+  }
+  15%,
+  85% {
+    transform: scale(1.45);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes lamp-on {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes lamp-off {
+  from {
+    opacity: 1;
+  }
+}
+
+/* A carried window continues the previous window's ease-out cubic from where it was, through a
+   negative delay (--t0 = -elapsed), and rests at its own transform (none) and cable scale. */
+.dive--carry .dive__column,
+.dive--carry .dive__plates {
+  animation: dive-carry var(--dive-ms) var(--ease-dive) var(--t0) both;
+}
+
+.dive--carry .dive__cable {
+  animation: cable-carry var(--dive-ms) var(--ease-dive) var(--t0) both;
+}
+
+@keyframes dive-carry {
+  from {
+    transform: translateY(var(--carry-y));
+  }
+}
+
+@keyframes cable-carry {
+  from {
+    transform: scaleY(var(--cable-from));
+  }
+}
+
+/* ----------------------------------------- travel and arrival (v3.1): splash, streaks, tag, stop */
+
+/* The newest stop waits for him: invisible until he arrives, then it pops in behind his hull. */
+.dive__stop--new {
+  animation: stop-pop 300ms var(--ease-pop) calc(var(--dive-ms) - var(--elapsed, 0ms)) both;
+}
+
+@keyframes stop-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* The first plunge from 0 m: a flattened ring widens on the waterline and three droplets hop.
+   It sits in the column, so it rises with the surface as he goes under. */
+.dive__splash {
+  left: 50%;
+  width: 0;
+  height: 0;
+}
+
+.dive__splash-ring {
+  position: absolute;
+  left: -40px;
+  top: -7px;
+  width: 80px;
+  height: 14px;
+  border: 3px solid var(--bubble);
+  border-radius: 50%;
+  opacity: 0;
+  animation: splash 600ms var(--ease-out) var(--t0) both;
+}
+
+.dive__drop {
+  position: absolute;
+  left: -3px;
+  top: -6px;
+  width: 6px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bubble);
+  opacity: 0;
+  animation: drop 500ms var(--ease-out) calc(var(--i) * 40ms - var(--elapsed, 0ms)) both;
+}
+
+/* On the pale day surface a white splash needs an edge: a static navy hairline around the ring
+   and the droplets. */
+@media (prefers-color-scheme: light) {
+  .dive__splash-ring {
+    box-shadow:
+      0 0 0 1px rgba(27, 42, 74, 0.5),
+      inset 0 0 0 1px rgba(27, 42, 74, 0.5);
+  }
+
+  .dive__drop {
+    box-shadow: 0 0 0 1px rgba(27, 42, 74, 0.5);
+  }
+}
+
+@keyframes splash {
+  0% {
+    opacity: 1;
+    transform: scaleX(0.4);
+  }
+  35% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: scaleX(1.6);
+  }
+}
+
+@keyframes drop {
+  0% {
+    opacity: 0;
+    transform: none;
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    transform: translate(calc(var(--dx) * 0.6), -26px);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), 4px);
+  }
+}
+
+/* Speed streaks: a foreground layer above the column and below the rig, rising faster than the
+   water, at fixed x outside Bobbin's lane. Each is one window tall; its line is the ::before. */
+.dive__rush {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.dive__streak {
+  position: absolute;
+  top: 100%;
+  left: var(--x);
+  width: 2px;
+  height: 100%;
+  animation: rush calc(var(--dive-ms) * 0.7) linear calc(var(--i) * 60ms - var(--elapsed, 0ms)) both;
+}
+
+.dive__streak::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2px;
+  height: var(--len);
+  border-radius: 1px;
+  background: var(--bubble);
+  opacity: 0.35;
+}
+
+@keyframes rush {
+  from {
+    transform: none;
+  }
+  to {
+    transform: translateY(calc(-100% - 40px));
+  }
+}
+
+/* The reward stays in the clear lane below Bobbin. Give a nearby pair of zone labels
+   its own row when there's space, leaving room for the pop at the bottom of the frame. */
+.dive__arrive {
+  --under-keel: calc(var(--bobbin-drop) + var(--bobbin-size) / 2 + 8px);
+  position: absolute;
+  left: 0;
+  translate: -50% 0;
+  top: clamp(var(--under-keel), var(--next-line, 0px) + 30px, 100cqh - var(--dive-anchor) - 28px);
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 11px;
+  box-shadow: 0 0 0 1.5px var(--ring-colour);
+  background: var(--surface);
+  color: var(--accent-ink);
+  white-space: nowrap;
+  font: 800 0.875rem/22px var(--sans);
+  font-variant-numeric: tabular-nums;
+  transform-origin: 50% 0;
+  animation: tag-in 250ms var(--dive-ms) both;
+}
+
+.dive__arrive--large {
+  font-size: 1rem;
+}
+
+/* The shortest frames have room beside the rig. Keep the centre lane clear for the
+   cable, the ship's pulley and the trail of previous stops. */
+@container (height < 200px) {
+  .dive__arrive {
+    --beside: calc(var(--bobbin-size) / 2 + 8px);
+    left: var(--beside);
+    top: var(--short-tag-top);
+    translate: none;
+    transform-origin: left center;
+  }
+
+  .dive__arrive--left {
+    left: auto;
+    right: var(--beside);
+    transform-origin: right center;
+  }
+}
+
+@container (height < 200px) and (width < 300px) {
+  .dive__arrive {
+    font-size: 0.75rem;
+    padding-inline: 4px;
+  }
+}
+
+@keyframes tag-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+    animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.12);
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* -------------------------------------------------------------- motion */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

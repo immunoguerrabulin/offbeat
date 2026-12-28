@@ -1,0 +1,242 @@
+{
+  "id": "spelling-alphabet",
+  "version": 1,
+  "prompt": "Name a NATO phonetic alphabet word.",
+  "scope": "One of the 26 code words for A through Z in the current NATO spelling alphabet used in international aviation. Number pronunciations and earlier spelling alphabets fall outside this set.",
+  "normalization": { "stripLeadingArticles": false },
+  "abbreviationPolicy": "Use full code words, excluding bare letters.",
+  "ambiguityPolicy": "Each spelling identifies one word.",
+  "expectedAnswerCount": 26,
+  "sources": [
+    {
+      "title": "NATO, The NATO Phonetic Alphabet",
+      "url": "https://www.nato.int/en/about-us/nato-history/history-by-theme/symbols-of-nato/nato-phonetic-alphabet",
+      "accessed": "2026-12-11",
+      "note": "The final list gives the 26 code words adopted in 1956 and distinguishes previous versions."
+    },
+    {
+      "title": "NATO, NATO phonetic alphabet, codes and signals",
+      "url": "https://www.nato.int/content/dam/nato/webready/news/2010-2019/2017/12/21/20180111_nato-alphabet-sign-signal.pdf",
+      "accessed": "2026-12-11",
+      "note": "The reference poster also prints Xray as a single word."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Checked all 26 official code words including Alfa and Juliett. Spot-check common alternate spellings."
+  },
+  "answers": [
+    {
+      "id": "alfa",
+      "displayName": "Alfa",
+      "aliases": ["Alpha"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Code word for A"
+    },
+    {
+      "id": "bravo",
+      "displayName": "Bravo",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Code word for B"
+    },
+    {
+      "id": "charlie",
+      "displayName": "Charlie",
+      "aliases": ["Charley"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Code word for C"
+    },
+    {
+      "id": "delta",
+      "displayName": "Delta",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Code word for D"
+    },
+    {
+      "id": "echo",
+      "displayName": "Echo",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Code word for E"
+    },
+    {
+      "id": "foxtrot",
+      "displayName": "Foxtrot",
+      "aliases": ["Fox Trot"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Code word for F"
+    },
+    {
+      "id": "golf",
+      "displayName": "Golf",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Code word for G"
+    },
+    {
+      "id": "hotel",
+      "displayName": "Hotel",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Code word for H"
+    },
+    {
+      "id": "india",
+      "displayName": "India",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Code word for I"
+    },
+    {
+      "id": "juliett",
+      "displayName": "Juliett",
+      "aliases": ["Juliet", "Juliette"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Code word for J"
+    },
+    {
+      "id": "kilo",
+      "displayName": "Kilo",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Code word for K"
+    },
+    {
+      "id": "lima",
+      "displayName": "Lima",
+      "aliases": [],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Code word for L"
+    },
+    {
+      "id": "mike",
+      "displayName": "Mike",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Code word for M"
+    },
+    {
+      "id": "november",
+      "displayName": "November",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Code word for N"
+    },
+    {
+      "id": "oscar",
+      "displayName": "Oscar",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Code word for O"
+    },
+    {
+      "id": "papa",
+      "displayName": "Papa",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Code word for P"
+    },
+    {
+      "id": "quebec",
+      "displayName": "Quebec",
+      "aliases": [],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Code word for Q"
+    },
+    {
+      "id": "romeo",
+      "displayName": "Romeo",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Code word for R"
+    },
+    {
+      "id": "sierra",
+      "displayName": "Sierra",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Code word for S"
+    },
+    {
+      "id": "tango",
+      "displayName": "Tango",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Code word for T"
+    },
+    {
+      "id": "uniform",
+      "displayName": "Uniform",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Code word for U"
+    },
+    {
+      "id": "victor",
+      "displayName": "Victor",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Code word for V"
+    },
+    {
+      "id": "whiskey",
+      "displayName": "Whiskey",
+      "aliases": ["Whisky"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Code word for W"
+    },
+    {
+      "id": "x-ray",
+      "displayName": "X-ray",
+      "aliases": ["Xray"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Code word for X"
+    },
+    {
+      "id": "yankee",
+      "displayName": "Yankee",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Code word for Y"
+    },
+    {
+      "id": "zulu",
+      "displayName": "Zulu",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Code word for Z"
+    }
+  ],
+  "notes": "Use the official spellings for display, including Alfa and Juliett. The aliases accept common everyday spellings of the same spoken code words. The normalizer already accepts X ray and Québec."
+}

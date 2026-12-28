@@ -1,0 +1,459 @@
+{
+  "id": "us-presidents",
+  "version": 1,
+  "prompt": "Name a U.S. president.",
+  "scope": "Any of the 45 people who have served as President of the United States under the Constitution, from George Washington through the current president, Donald Trump (45th and 47th). Grover Cleveland and Donald Trump each count once. Presidents of the Continental Congress and acting presidents are not accepted.",
+  "normalization": { "stripLeadingArticles": false },
+  "abbreviationPolicy": "The widely used initialisms JFK, FDR and LBJ are accepted (typed with or without periods). No other bare initialisms: JQA, TR, HST, DDE, RMN, GHWB, GWB and a bare W are not accepted. An initial attached to the surname is accepted only where it is a name form in wide use for exactly one president: U. S. Grant, H. W. Bush and W. Bush.",
+  "ambiguityPolicy": "A surname alone is accepted only when exactly one president bears it. Shared surnames (Adams, Harrison, Johnson, Roosevelt, Bush) and 'George Bush' are listed under ambiguousAliases with a hint asking for a first name or distinguishing detail.",
+  "expectedAnswerCount": 45,
+  "sources": [
+    {
+      "title": "The White House: Presidential Walk of Fame",
+      "url": "https://www.whitehouse.gov/walk-of-fame/",
+      "accessed": "2026-12-10",
+      "note": "Current whitehouse.gov roster, Washington through Biden plus Trump ('Forty-five Presidents, Forty-seven plaques'). Used for membership and conventional name forms."
+    },
+    {
+      "title": "The White House: The Administration",
+      "url": "https://www.whitehouse.gov/administration/",
+      "accessed": "2026-12-10",
+      "note": "Lists Donald J. Trump as the current '45th & 47th President of the United States'."
+    },
+    {
+      "title": "Library of Congress: Presidents of the United States, chronological list",
+      "url": "https://guides.loc.gov/presidents-portraits/chronological",
+      "accessed": "2026-12-10",
+      "note": "Used for years in office (all 47 presidencies, Cleveland and Trump listed twice)."
+    },
+    {
+      "title": "Miller Center, University of Virginia: U.S. Presidents",
+      "url": "https://millercenter.org/president",
+      "accessed": "2026-12-10",
+      "note": "Independent cross-check of the roster and years in office."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-10",
+    "reviewedBy": "Offbeat content pipeline (model author + independent fact-check and alias/tier reviews); human spot-check pending",
+    "notes": "Roster, ordinals and years were confirmed by both reviewers against four independent lists; the review fixed the Roosevelt, Bush and George Bush hints so they name only forms the bank accepts, rewrote the abbreviation policy to admit the initial-plus-surname name forms U. S. Grant, H. W. Bush and W. Bush, added 14 aliases (US Grant, Hiram Ulysses Grant, William H. Harrison, Dick Nixon, Ike Eisenhower, Vanburen, Ben Harrison, Cal Coolidge, Barack H. Obama, George Bush 41/43 and the Grant/Bush initial forms) and dropped the brief's two dead source URLs. A human should spot-check first the initial-plus-surname policy (a deliberate reading of the brief's 'no other initials' as covering bare initialisms only), then the seven tier placements that depart from the brief's example lists (Monroe, Wilson, Tyler, Polk, Fillmore, Pierce, Chester A. Arthur) and the decision to keep Lyndon B. Johnson in uncommon."
+  },
+  "answers": [
+    {
+      "id": "george-washington",
+      "displayName": "George Washington",
+      "aliases": ["Washington"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1st, 1789-1797"
+    },
+    {
+      "id": "john-adams",
+      "displayName": "John Adams",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2nd, 1797-1801"
+    },
+    {
+      "id": "thomas-jefferson",
+      "displayName": "Thomas Jefferson",
+      "aliases": ["Jefferson"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "3rd, 1801-1809"
+    },
+    {
+      "id": "james-madison",
+      "displayName": "James Madison",
+      "aliases": ["Madison"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "4th, 1809-1817"
+    },
+    {
+      "id": "james-monroe",
+      "displayName": "James Monroe",
+      "aliases": ["Monroe"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "5th, 1817-1825"
+    },
+    {
+      "id": "john-quincy-adams",
+      "displayName": "John Quincy Adams",
+      "aliases": ["John Q. Adams", "Quincy Adams"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "6th, 1825-1829"
+    },
+    {
+      "id": "andrew-jackson",
+      "displayName": "Andrew Jackson",
+      "aliases": ["Jackson", "Old Hickory"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "7th, 1829-1837"
+    },
+    {
+      "id": "martin-van-buren",
+      "displayName": "Martin Van Buren",
+      "aliases": ["Van Buren", "Vanburen", "Martin Vanburen"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "8th, 1837-1841"
+    },
+    {
+      "id": "william-henry-harrison",
+      "displayName": "William Henry Harrison",
+      "aliases": ["William Harrison", "William H. Harrison"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "9th, 1841"
+    },
+    {
+      "id": "john-tyler",
+      "displayName": "John Tyler",
+      "aliases": ["Tyler"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "10th, 1841-1845"
+    },
+    {
+      "id": "james-k-polk",
+      "displayName": "James K. Polk",
+      "aliases": ["James Polk", "James Knox Polk", "Polk"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "11th, 1845-1849"
+    },
+    {
+      "id": "zachary-taylor",
+      "displayName": "Zachary Taylor",
+      "aliases": ["Taylor"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "12th, 1849-1850"
+    },
+    {
+      "id": "millard-fillmore",
+      "displayName": "Millard Fillmore",
+      "aliases": ["Fillmore"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "13th, 1850-1853"
+    },
+    {
+      "id": "franklin-pierce",
+      "displayName": "Franklin Pierce",
+      "aliases": ["Pierce"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "14th, 1853-1857"
+    },
+    {
+      "id": "james-buchanan",
+      "displayName": "James Buchanan",
+      "aliases": ["Buchanan"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "15th, 1857-1861"
+    },
+    {
+      "id": "abraham-lincoln",
+      "displayName": "Abraham Lincoln",
+      "aliases": ["Lincoln", "Abe Lincoln", "Honest Abe"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "16th, 1861-1865"
+    },
+    {
+      "id": "andrew-johnson",
+      "displayName": "Andrew Johnson",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "17th, 1865-1869"
+    },
+    {
+      "id": "ulysses-s-grant",
+      "displayName": "Ulysses S. Grant",
+      "aliases": ["Ulysses Grant", "Ulysses Simpson Grant", "Hiram Ulysses Grant", "U. S. Grant", "US Grant", "Grant"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "18th, 1869-1877"
+    },
+    {
+      "id": "rutherford-b-hayes",
+      "displayName": "Rutherford B. Hayes",
+      "aliases": ["Rutherford Hayes", "Rutherford Birchard Hayes", "Hayes"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "19th, 1877-1881"
+    },
+    {
+      "id": "james-a-garfield",
+      "displayName": "James A. Garfield",
+      "aliases": ["James Garfield", "James Abram Garfield", "Garfield"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "20th, 1881"
+    },
+    {
+      "id": "chester-a-arthur",
+      "displayName": "Chester A. Arthur",
+      "aliases": ["Chester Arthur", "Chester Alan Arthur", "Arthur"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "21st, 1881-1885"
+    },
+    {
+      "id": "grover-cleveland",
+      "displayName": "Grover Cleveland",
+      "aliases": ["Stephen Grover Cleveland", "Cleveland"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "22nd and 24th, 1885-1889 and 1893-1897"
+    },
+    {
+      "id": "benjamin-harrison",
+      "displayName": "Benjamin Harrison",
+      "aliases": ["Ben Harrison"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "23rd, 1889-1893"
+    },
+    {
+      "id": "william-mckinley",
+      "displayName": "William McKinley",
+      "aliases": ["McKinley"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "25th, 1897-1901"
+    },
+    {
+      "id": "theodore-roosevelt",
+      "displayName": "Theodore Roosevelt",
+      "aliases": ["Teddy Roosevelt"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "26th, 1901-1909"
+    },
+    {
+      "id": "william-howard-taft",
+      "displayName": "William Howard Taft",
+      "aliases": ["William Taft", "William H. Taft", "Taft"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "27th, 1909-1913"
+    },
+    {
+      "id": "woodrow-wilson",
+      "displayName": "Woodrow Wilson",
+      "aliases": ["Thomas Woodrow Wilson", "Wilson"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "28th, 1913-1921"
+    },
+    {
+      "id": "warren-g-harding",
+      "displayName": "Warren G. Harding",
+      "aliases": ["Warren Harding", "Warren Gamaliel Harding", "Harding"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "29th, 1921-1923"
+    },
+    {
+      "id": "calvin-coolidge",
+      "displayName": "Calvin Coolidge",
+      "aliases": ["John Calvin Coolidge", "Cal Coolidge", "Coolidge", "Silent Cal"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "30th, 1923-1929"
+    },
+    {
+      "id": "herbert-hoover",
+      "displayName": "Herbert Hoover",
+      "aliases": ["Herbert Clark Hoover", "Hoover"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "31st, 1929-1933"
+    },
+    {
+      "id": "franklin-d-roosevelt",
+      "displayName": "Franklin D. Roosevelt",
+      "aliases": ["Franklin Roosevelt", "Franklin Delano Roosevelt", "FDR", "F.D.R."],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "32nd, 1933-1945"
+    },
+    {
+      "id": "harry-s-truman",
+      "displayName": "Harry S. Truman",
+      "aliases": ["Harry Truman", "Truman"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "33rd, 1945-1953"
+    },
+    {
+      "id": "dwight-d-eisenhower",
+      "displayName": "Dwight D. Eisenhower",
+      "aliases": ["Dwight Eisenhower", "Dwight David Eisenhower", "Ike Eisenhower", "Eisenhower", "Ike"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "34th, 1953-1961"
+    },
+    {
+      "id": "john-f-kennedy",
+      "displayName": "John F. Kennedy",
+      "aliases": ["John Kennedy", "John Fitzgerald Kennedy", "Jack Kennedy", "Kennedy", "JFK", "J.F.K."],
+      "tier": "familiar",
+      "points": 10,
+      "note": "35th, 1961-1963"
+    },
+    {
+      "id": "lyndon-b-johnson",
+      "displayName": "Lyndon B. Johnson",
+      "aliases": ["Lyndon Johnson", "Lyndon Baines Johnson", "LBJ", "L.B.J."],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "36th, 1963-1969"
+    },
+    {
+      "id": "richard-nixon",
+      "displayName": "Richard Nixon",
+      "aliases": ["Richard M. Nixon", "Richard Milhous Nixon", "Dick Nixon", "Nixon"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "37th, 1969-1974"
+    },
+    {
+      "id": "gerald-ford",
+      "displayName": "Gerald Ford",
+      "aliases": ["Gerald R. Ford", "Gerald Rudolph Ford", "Jerry Ford", "Ford"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "38th, 1974-1977"
+    },
+    {
+      "id": "jimmy-carter",
+      "displayName": "Jimmy Carter",
+      "aliases": ["James Earl Carter", "James E. Carter", "James Carter", "Carter"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "39th, 1977-1981"
+    },
+    {
+      "id": "ronald-reagan",
+      "displayName": "Ronald Reagan",
+      "aliases": ["Ronald Wilson Reagan", "Reagan"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "40th, 1981-1989"
+    },
+    {
+      "id": "george-h-w-bush",
+      "displayName": "George H. W. Bush",
+      "aliases": [
+        "George Herbert Walker Bush",
+        "George HW Bush",
+        "H. W. Bush",
+        "HW Bush",
+        "Bush Sr.",
+        "Bush Senior",
+        "George Bush Sr.",
+        "George Bush Senior",
+        "Bush 41",
+        "George Bush 41"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "41st, 1989-1993"
+    },
+    {
+      "id": "bill-clinton",
+      "displayName": "Bill Clinton",
+      "aliases": ["William Jefferson Clinton", "William J. Clinton", "William Clinton", "Clinton"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "42nd, 1993-2001"
+    },
+    {
+      "id": "george-w-bush",
+      "displayName": "George W. Bush",
+      "aliases": [
+        "George Walker Bush",
+        "W. Bush",
+        "Bush Jr.",
+        "Bush Junior",
+        "George Bush Jr.",
+        "George Bush Junior",
+        "Bush 43",
+        "George Bush 43",
+        "Dubya"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "43rd, 2001-2009"
+    },
+    {
+      "id": "barack-obama",
+      "displayName": "Barack Obama",
+      "aliases": ["Barack Hussein Obama", "Barack H. Obama", "Obama"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "44th, 2009-2017"
+    },
+    {
+      "id": "donald-trump",
+      "displayName": "Donald Trump",
+      "aliases": ["Donald J. Trump", "Donald John Trump", "Trump"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "45th and 47th, 2017-2021 and 2025-present"
+    },
+    {
+      "id": "joe-biden",
+      "displayName": "Joe Biden",
+      "aliases": ["Joseph R. Biden", "Joseph Biden", "Joseph Robinette Biden", "Biden"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "46th, 2021-2025"
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Adams",
+      "answerIds": ["john-adams", "john-quincy-adams"],
+      "hint": "Two presidents share this surname. Add a first name: John Adams or John Quincy Adams?"
+    },
+    {
+      "alias": "Harrison",
+      "answerIds": ["william-henry-harrison", "benjamin-harrison"],
+      "hint": "Two presidents share this surname. Add a first name: William Henry Harrison or Benjamin Harrison?"
+    },
+    {
+      "alias": "Johnson",
+      "answerIds": ["andrew-johnson", "lyndon-b-johnson"],
+      "hint": "Two presidents share this surname. Add a first name: Andrew Johnson or Lyndon B. Johnson?"
+    },
+    {
+      "alias": "Roosevelt",
+      "answerIds": ["theodore-roosevelt", "franklin-d-roosevelt"],
+      "hint": "Two presidents share this surname. Add a first name: Theodore Roosevelt (Teddy Roosevelt) or Franklin D. Roosevelt (FDR)?"
+    },
+    {
+      "alias": "Bush",
+      "answerIds": ["george-h-w-bush", "george-w-bush"],
+      "hint": "Two presidents share this surname. Type George H. W. Bush (or Bush Sr. / Bush 41) for the father, or George W. Bush (or Bush Jr. / Bush 43) for the son."
+    },
+    {
+      "alias": "George Bush",
+      "answerIds": ["george-h-w-bush", "george-w-bush"],
+      "hint": "Both Bushes are named George. Type George H. W. Bush (or Bush Sr. / Bush 41) or George W. Bush (or Bush Jr. / Bush 43)."
+    }
+  ],
+  "notes": "SCOPE: 45 people have held the office across 47 presidencies as of 2026-12-10; Grover Cleveland (22nd/24th) and Donald Trump (45th/47th, current) each appear once, so the bank has 45 answers ordered by first inauguration (Trump before Biden). Presidents of the Continental Congress (e.g. John Hanson), David Rice Atchison (never president) and acting presidents are excluded; no non-presidents appear anywhere in the file. SOURCES: the two URLs supplied in the category brief (whitehouse.gov/about-the-white-house/presidents/ and senate.gov/reference/Index/Presidents.htm) returned HTTP 404 on 2026-12-10, re-confirmed at review, and no replacement list exists on senate.gov (its inauguration table at artandhistory/art/inauguration/All_Inaugurations.htm is also gone), so they are not listed as sources; membership, name forms and years were verified against whitehouse.gov/walk-of-fame, whitehouse.gov/administration, the Library of Congress chronological list and the Miller Center list, which agree on every entry. NOTE FORMAT: '<ordinal(s)>, <years in office>', ASCII hyphens; 1841 and 1881 single-year terms for W. H. Harrison and Garfield; Cleveland and Trump carry both ordinals and both terms; Trump's second term is '2025-present'. ALIASES: display names follow the brief's conventional forms (Richard Nixon, Gerald Ford, Jimmy Carter, Bill Clinton, Joe Biden, etc.); aliases add the full formal name, first+last without middle initial, first+middle initial+last (John Q. Adams, William H. Harrison, William H. Taft, Richard M. Nixon, Gerald R. Ford, James E. Carter, William J. Clinton, Barack H. Obama, Donald J. Trump, Joseph R. Biden), the surname where unique, and familiar-name forms and nicknames in wide use (Teddy Roosevelt, Ike, Ike Eisenhower, Abe Lincoln, Honest Abe, Old Hickory, Silent Cal, Cal Coolidge, Jack Kennedy, Dick Nixon, Jerry Ford, Ben Harrison, Dubya). Per the abbreviation policy only JFK/FDR/LBJ are accepted as bare initialisms; they are also listed dotted (J.F.K. etc.) because normalization turns periods into spaces, giving a different key from the undotted form. Initial-plus-surname name forms in wide use for exactly one president are accepted (U. S. Grant, H. W. Bush, W. Bush): this is a review decision that reads the brief's 'no other initials' as covering bare initialisms, not name forms, and the brief's ambiguity policy asks for 'a distinguishing detail', which a middle initial is; dotted and undotted spellings are both listed where their keys differ ('u s grant' vs 'us grant', 'h w bush' vs 'hw bush', 'george h w bush' vs 'george hw bush'). 'Hiram Ulysses Grant' is Grant's birth name (he was enrolled at West Point as 'U. S. Grant' through a clerical error); 'Ulysses Simpson Grant' is kept as the conventional expansion of the S (Simpson was his mother's maiden name) although it was never his legal name. 'Vanburen' and 'Martin Vanburen' are accepted as spacing variants with every letter correct, the same class as 'George HW Bush'. Deliberately NOT included: bare 'Teddy' and 'Abe' (the brief pairs them with the surname; bare 'Ike' is included because the brief lists it), 'Jr.' suffix variants (James Earl Carter Jr., Joseph R. Biden Jr., Gerald R. Ford Jr.; the brief's full-formal-name examples omit the suffix), 'Bush I' / 'Bush II', bare 'W', 'Poppy Bush', 'Tricky Dick', 'The Gipper', 'The Donald', bare initialisms other than JFK/FDR/LBJ, and misspellings such as 'Filmore', 'Buchannan', 'Regan', 'Eisenhauer' or 'Barrack' (not listed as aliases; typo correction accepts the small ones). AMBIGUITY: Adams, Harrison, Johnson, Roosevelt, Bush and George Bush are ambiguous terms only; every hint names only forms the bank accepts, so a player who answers a hint literally is recognized; John Adams and John Quincy Adams are distinct exact names. TIERS: 10 familiar / 12 less-obvious / 10 uncommon / 9 obscure / 4 exceptional, following the brief's example lists. The brief's example lists hold 14 less-obvious and 1 exceptional, so to fit its bands Monroe and Wilson were moved to uncommon, Tyler and Polk to obscure, and Fillmore, Pierce and Chester A. Arthur join William Henry Harrison in exceptional (the brief's own exceptional examples). Hayes and Benjamin Harrison stay obscure. Lyndon B. Johnson stays uncommon where the brief places him, although free-recall studies put him near Truman and Eisenhower (less-obvious); George W. Bush is familiar and George H. W. Bush less-obvious per the brief even though both must be typed in a distinguishing form. All tier calls are estimates to be replaced by recorded answer frequencies once the game has players."
+}

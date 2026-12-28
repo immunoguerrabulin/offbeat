@@ -1,0 +1,258 @@
+{
+  "id": "proteinogenic-amino-acids",
+  "version": 2,
+  "prompt": "Name an amino acid that proteins are made of.",
+  "scope": "The 22 proteinogenic amino acids: the 20 standard amino acids encoded by the universal genetic code plus selenocysteine (the 21st) and pyrrolysine (the 22nd). Non-proteinogenic amino acids (ornithine, citrulline, GABA, taurine, homocysteine, hydroxyproline, selenomethionine, etc.), N-formylmethionine (the formylated initiator form of methionine, not a separately encoded amino acid) and cystine (a dimer of cysteine) are not accepted.",
+  "normalization": { "stripLeadingArticles": false },
+  "abbreviationPolicy": "Three-letter codes (Ala, Arg, ..., Sec, Pyl) are accepted as aliases: they are the IUPAC-IUBMB standard (1983 recommendations, Table 5, for the 20 standard amino acids; Sec from the JCBN/NC-IUBMB Newsletter 1999; Pyl from the Biochemical Nomenclature Committee of IUPAC and NC-IUBMB Newsletter 2009). One-letter codes are NOT accepted because a one-letter typo would become an unexpected answer.",
+  "ambiguityPolicy": "The ambiguity codes Asx (Asn or Asp) and Glx (Gln or Glu) from the IUPAC-IUBMB recommendations (1983, Table 5), together with Xle (Leu or Ile), an ambiguity code used by sequence databases and in NMR work but not part of the IUPAC-IUBMB recommendations, are listed under ambiguousAliases with hints. Xaa/X (unknown or unspecified amino acid) names no specific answer and is not accepted.",
+  "expectedAnswerCount": 22,
+  "sources": [
+    {
+      "title": "IUPAC-IUBMB Joint Commission on Biochemical Nomenclature: Nomenclature and Symbolism for Amino Acids and Peptides (1983)",
+      "url": "https://iupac.qmul.ac.uk/AminoAcid/",
+      "accessed": "2026-12-10",
+      "note": "Table 5 (section 3AA-21, page A2021.html) gives the three- and one-letter symbols of the 20 standard amino acids plus Asx/B, Glx/Z and Xaa/X; the web version adds a footnoted row Sec/U that refers to the 1999 JCBN/NC-IUBMB newsletter. There is no J/Xle row: the symbol-choice note says J was avoided because it is absent from several languages."
+    },
+    {
+      "title": "Ambrogelly, Palioura and Söll, Natural expansion of the genetic code, Nature Chemical Biology 3, 29-35 (2007)",
+      "url": "https://doi.org/10.1038/nchembio847",
+      "accessed": "2026-12-10",
+      "note": "Selenocysteine (21st) and pyrrolysine (22nd) as genetically encoded amino acids. Citation and author spelling confirmed against Crossref metadata: Nature Chemical Biology 3(1), 29-35, January 2007 (online 15 December 2006)."
+    },
+    {
+      "title": "JCBN/NC-IUBMB Newsletter 1999, item 3: Selenocysteine (Eur. J. Biochem. 264, 607-609)",
+      "url": "https://iubmb.qmul.ac.uk/newsletter/1999/item3.html",
+      "accessed": "2026-12-10",
+      "note": "Recommends Sec as the three-letter and U as the one-letter symbol for selenocysteine; notes that J is used in NMR work for leucine-or-isoleucine."
+    },
+    {
+      "title": "Biochemical Nomenclature Committee of IUPAC and NC-IUBMB, Newsletter 2009: Pyrrolysine",
+      "url": "https://iubmb.qmul.ac.uk/newsletter/2009.html",
+      "accessed": "2026-12-10",
+      "note": "Item 'Pyrrolysine': recommends the three-letter code Pyl and the one-letter code O for pyrrolysine, the 22nd genetically encoded amino acid, for use in sequence databases; the three-letter abbreviation is also used in the Enzyme List entry for EC 6.1.1.25. This is the IUPAC/IUBMB basis for the Pyl alias."
+    },
+    {
+      "title": "Wikipedia: Proteinogenic amino acid",
+      "url": "https://en.wikipedia.org/wiki/Proteinogenic_amino_acid",
+      "accessed": "2026-12-10",
+      "note": "Secondary source, used to cross-check the 22-member list and the B/Z/J/X placeholder codes."
+    },
+    {
+      "title": "Dictionary.com, 'tryptophan' (Also tryptophane); Wiktionary, 'tryptophane'",
+      "url": "https://www.dictionary.com/browse/tryptophan",
+      "accessed": "2026-12-10",
+      "note": "Confirms 'tryptophane' as a variant spelling (Dictionary.com: 'Also tryptophane'; Wiktionary: 'Alternative form of tryptophan'). Merriam-Webster also lists it as a less common variant, but that listing was confirmed only from search summaries because the site blocks direct fetches."
+    },
+    {
+      "title": "Europe PMC title searches for the hyphenated forms 'iso-leucine', 'phenyl-alanine' and 'seleno-cysteine'",
+      "url": "https://europepmc.org/search?query=TITLE%3A%22phenyl-alanine%22",
+      "accessed": "2026-12-10",
+      "note": "Attests the word-break aliases: 'iso-leucine' (e.g. Minerva Pediatr 2014), 'phenyl-alanine' / 'phenyl alanine' (about 70 indexed titles, e.g. IUCrJ 2022 'l-phenyl-alanine') and 'seleno-cysteine' (patent titles 1998-2003) all occur in indexed titles."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-10",
+    "reviewedBy": "Offbeat content pipeline (model author + independent fact-check and alias/tier reviews); human spot-check pending",
+    "notes": "2026-12-10 review: corrected the Pyl/O attribution (recommended by the 2009 Biochemical Nomenclature Committee of IUPAC and NC-IUBMB newsletter, now cited), reworded ambiguityPolicy so Xle is no longer called an IUPAC code, named N-formylmethionine and selenomethionine as excluded in scope, added six unambiguous aliases (L-glycine, L-glutamate, L-aspartate, iso-leucine, phenyl-alanine, seleno-cysteine) and moved selenocysteine from exceptional to obscure, the brief's default placement. Spot-check first: the selenocysteine tier (obscure 75 vs exceptional 100), then alanine (familiar) vs phenylalanine (less-obvious), kept as the brief specifies although aspartame warning labels arguably make phenylalanine the better-known of the two."
+  },
+  "typoExclusions": ["cystine", "L-cystine", "isoleucin", "aspartame", "praline", "saline"],
+  "answers": [
+    {
+      "id": "alanine",
+      "displayName": "Alanine",
+      "aliases": ["Ala", "L-alanine"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Ala / A; standard"
+    },
+    {
+      "id": "arginine",
+      "displayName": "Arginine",
+      "aliases": ["Arg", "L-arginine"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Arg / R; standard"
+    },
+    {
+      "id": "asparagine",
+      "displayName": "Asparagine",
+      "aliases": ["Asn", "L-asparagine"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Asn / N; standard"
+    },
+    {
+      "id": "aspartic-acid",
+      "displayName": "Aspartic acid",
+      "aliases": ["Asp", "aspartate", "L-aspartic acid", "L-aspartate"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Asp / D; standard"
+    },
+    {
+      "id": "cysteine",
+      "displayName": "Cysteine",
+      "aliases": ["Cys", "L-cysteine"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Cys / C; standard"
+    },
+    {
+      "id": "glutamic-acid",
+      "displayName": "Glutamic acid",
+      "aliases": ["Glu", "glutamate", "L-glutamic acid", "L-glutamate"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Glu / E; standard"
+    },
+    {
+      "id": "glutamine",
+      "displayName": "Glutamine",
+      "aliases": ["Gln", "L-glutamine"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Gln / Q; standard"
+    },
+    {
+      "id": "glycine",
+      "displayName": "Glycine",
+      "aliases": ["Gly", "L-glycine"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Gly / G; standard"
+    },
+    {
+      "id": "histidine",
+      "displayName": "Histidine",
+      "aliases": ["His", "L-histidine"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "His / H; standard"
+    },
+    {
+      "id": "isoleucine",
+      "displayName": "Isoleucine",
+      "aliases": ["Ile", "L-isoleucine", "iso-leucine"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Ile / I; standard"
+    },
+    {
+      "id": "leucine",
+      "displayName": "Leucine",
+      "aliases": ["Leu", "L-leucine"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Leu / L; standard"
+    },
+    {
+      "id": "lysine",
+      "displayName": "Lysine",
+      "aliases": ["Lys", "L-lysine"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Lys / K; standard"
+    },
+    {
+      "id": "methionine",
+      "displayName": "Methionine",
+      "aliases": ["Met", "L-methionine"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Met / M; standard"
+    },
+    {
+      "id": "phenylalanine",
+      "displayName": "Phenylalanine",
+      "aliases": ["Phe", "L-phenylalanine", "phenyl-alanine"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Phe / F; standard"
+    },
+    {
+      "id": "proline",
+      "displayName": "Proline",
+      "aliases": ["Pro", "L-proline"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Pro / P; standard"
+    },
+    {
+      "id": "serine",
+      "displayName": "Serine",
+      "aliases": ["Ser", "L-serine"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Ser / S; standard"
+    },
+    {
+      "id": "threonine",
+      "displayName": "Threonine",
+      "aliases": ["Thr", "L-threonine"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Thr / T; standard"
+    },
+    {
+      "id": "tryptophan",
+      "displayName": "Tryptophan",
+      "aliases": ["Trp", "tryptophane", "L-tryptophan"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Trp / W; standard"
+    },
+    {
+      "id": "tyrosine",
+      "displayName": "Tyrosine",
+      "aliases": ["Tyr", "L-tyrosine"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Tyr / Y; standard"
+    },
+    {
+      "id": "valine",
+      "displayName": "Valine",
+      "aliases": ["Val", "L-valine"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Val / V; standard"
+    },
+    {
+      "id": "selenocysteine",
+      "displayName": "Selenocysteine",
+      "aliases": ["Sec", "L-selenocysteine", "seleno-cysteine"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Sec / U; 21st"
+    },
+    {
+      "id": "pyrrolysine",
+      "displayName": "Pyrrolysine",
+      "aliases": ["Pyl", "L-pyrrolysine"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Pyl / O; 22nd"
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Asx",
+      "answerIds": ["asparagine", "aspartic-acid"],
+      "hint": "Asx is the IUPAC ambiguity code for asparagine (Asn) or aspartic acid (Asp). Which one do you mean?"
+    },
+    {
+      "alias": "Glx",
+      "answerIds": ["glutamine", "glutamic-acid"],
+      "hint": "Glx is the IUPAC ambiguity code for glutamine (Gln) or glutamic acid (Glu). Which one do you mean?"
+    },
+    {
+      "alias": "Xle",
+      "answerIds": ["leucine", "isoleucine"],
+      "hint": "Xle is the ambiguity code for leucine (Leu) or isoleucine (Ile). Which one do you mean?"
+    }
+  ],
+  "notes": "Scope: exactly the 22 proteinogenic amino acids (20 standard + selenocysteine + pyrrolysine). The set is bounded and fully covered, so review.complete is true. N-formylmethionine (the AUG-encoded initiator form of methionine in bacteria, mitochondria and chloroplasts; no codon of its own) and selenomethionine (incorporated non-specifically in place of Met, not genetically encoded) are named in the scope as excluded because biology-minded players may try them. Order: the 20 standard amino acids alphabetically, then selenocysteine (21st) and pyrrolysine (22nd). Aliases: (1) the three-letter code of each (IUPAC-IUBMB 1983 Table 5 for the 20; Sec from the JCBN/NC-IUBMB Newsletter 1999; Pyl from the Biochemical Nomenclature Committee of IUPAC and NC-IUBMB Newsletter 2009, which recommends Pyl and O for pyrrolysine). His, Pro, Met and Val are also ordinary English words or abbreviations; they are kept because the brief accepts every three-letter code and nobody types them by accident as an answer to this prompt. (2) The L- stereodescriptor form of every answer ('L-lysine', 'L-arginine', ...), which is the name printed on supplement labels; normalization turns 'L-lysine' into 'l lysine', so these need explicit aliases. 'L-glycine' is included although glycine is achiral (the L- is a misnomer): retail labels print it that way and it can only mean glycine. 'L-glutamate' and 'L-aspartate' are included alongside 'L-glutamic acid' and 'L-aspartic acid' (label form 'monosodium L-glutamate'). (3) 'aspartate' and 'glutamate' for the two acidic amino acids (same answer as the acid). (4) 'tryptophane', a dictionary-listed variant spelling. (5) The word-break forms 'iso-leucine', 'phenyl-alanine' and 'seleno-cysteine': hyphenation variants rather than new spellings, each can only mean one answer, and all three occur in article or patent titles indexed by Europe PMC; because a hyphen normalizes to a space, 'iso leucine', 'phenyl alanine' and 'seleno cysteine' are covered too. Deliberately NOT accepted: one-letter codes (abbreviationPolicy); 'Xaa'/'X' (placeholder for an unknown amino acid: it names no specific answer); 'isoleucin' and other -in spellings ('Isoleucin' is the German spelling; no English variant found); 'MSG' / 'monosodium glutamate' (a salt of glutamic acid, not the amino acid itself; the brief mentions MSG only as the reason glutamic acid is familiar); cystine (dimer of cysteine, excluded by scope); N-formylmethionine and selenomethionine (excluded by scope); D- forms (not proteinogenic); old or systematic names such as glycocoll or aminoacetic acid for glycine (add on player request). Ambiguity: Asx, Glx and Xle are ambiguousAliases. Asx/B and Glx/Z are in IUPAC Table 5; Xle/J is in common database use (DDBJ, Biopython) but is not in the IUPAC-IUBMB recommendations (Table 5 notes that J was avoided because it is absent from several languages, and the 1999 JCBN newsletter only mentions J's NMR use), so its hint does not say 'IUPAC'. Tier decisions from the 2026-12-10 review: selenocysteine sits in obscure (75), the brief's default placement, rather than exceptional; pyrrolysine is the only exceptional answer (distribution familiar 5 / less-obvious 6 / uncommon 6 / obscure 4 / exceptional 1). Alanine stays familiar and phenylalanine stays less-obvious as the brief specifies, although the alias/tier reviewer noted that 'Phenylketonurics: contains phenylalanine' on aspartame labels arguably makes phenylalanine the more familiar of the two; revisit when recorded answer frequencies are available rather than re-litigating from intuition."
+}

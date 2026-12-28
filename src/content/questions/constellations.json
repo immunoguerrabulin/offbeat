@@ -1,0 +1,702 @@
+{
+  "id": "constellations",
+  "version": 1,
+  "prompt": "Name one of the 88 constellations.",
+  "scope": "Any of the 88 constellations recognized by the International Astronomical Union (IAU), by Latin or English name. Asterisms such as the Big Dipper and star clusters such as the Pleiades are outside this set.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Use full names. Codes like And and Her are everyday words.",
+  "ambiguityPolicy": "Ask which Bear or Crown. Water Snake differs between the IAU and NASA, so ask for clarification. Leo and Triangulum are full names.",
+  "expectedAnswerCount": 88,
+  "sources": [
+    {
+      "title": "International Astronomical Union, The Constellations",
+      "url": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+      "accessed": "2026-12-11",
+      "note": "The chart table lists the 88 names and English equivalents. The introduction distinguishes constellations from asterisms."
+    },
+    {
+      "title": "NASA Goddard Space Flight Center, StarChild, 88 Officially Recognized Constellations",
+      "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/88constellations.html",
+      "accessed": "2026-12-11",
+      "note": "Independent list of all 88 names and additional English forms, including Whale, Harp and Big Bear."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "All 88 Latin names checked against the IAU and NASA. Check overlapping common names, especially the water snakes."
+  },
+  "answers": [
+    {
+      "id": "andromeda",
+      "displayName": "Andromeda",
+      "aliases": ["Princess", "Chained Maiden", "Chained Princess", "Princess of Ethiopia"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "antlia",
+      "displayName": "Antlia",
+      "aliases": ["Air Pump"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "apus",
+      "displayName": "Apus",
+      "aliases": ["Bird of Paradise"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "aquarius",
+      "displayName": "Aquarius",
+      "aliases": ["Water Bearer", "Water Carrier"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "aquila",
+      "displayName": "Aquila",
+      "aliases": ["Eagle"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "ara",
+      "displayName": "Ara",
+      "aliases": ["Altar"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "aries",
+      "displayName": "Aries",
+      "aliases": ["Ram"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "auriga",
+      "displayName": "Auriga",
+      "aliases": ["Charioteer"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "bootes",
+      "displayName": "Boötes",
+      "aliases": ["Herdsman"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "caelum",
+      "displayName": "Caelum",
+      "aliases": ["Engraving Tool", "Chisel", "Graving Tool"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "camelopardalis",
+      "displayName": "Camelopardalis",
+      "aliases": ["Giraffe"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "cancer",
+      "displayName": "Cancer",
+      "aliases": ["Crab"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "canes-venatici",
+      "displayName": "Canes Venatici",
+      "aliases": ["Hunting Dogs"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "canis-major",
+      "displayName": "Canis Major",
+      "aliases": ["Great Dog", "Big Dog", "Greater Dog"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "canis-minor",
+      "displayName": "Canis Minor",
+      "aliases": ["Lesser Dog", "Little Dog", "Small Dog"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "capricornus",
+      "displayName": "Capricornus",
+      "aliases": ["Sea Goat", "Capricorn", "SeaGoat"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "carina",
+      "displayName": "Carina",
+      "aliases": ["Ship's Keel", "Keel"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "cassiopeia",
+      "displayName": "Cassiopeia",
+      "aliases": ["Queen", "Seated Queen", "Cassiopea", "Cassiopeia the Queen", "Queen of Ethiopia"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "centaurus",
+      "displayName": "Centaurus",
+      "aliases": ["Centaur"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "cepheus",
+      "displayName": "Cepheus",
+      "aliases": ["King", "King of Ethiopia"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "cetus",
+      "displayName": "Cetus",
+      "aliases": ["Sea Monster", "Whale"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "chamaeleon",
+      "displayName": "Chamaeleon",
+      "aliases": ["Chameleon"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "circinus",
+      "displayName": "Circinus",
+      "aliases": ["Drawing Compass", "Compasses"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "columba",
+      "displayName": "Columba",
+      "aliases": ["Dove"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "coma-berenices",
+      "displayName": "Coma Berenices",
+      "aliases": ["Berenice's Hair", "Hair of Berenice"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "corona-australis",
+      "displayName": "Corona Australis",
+      "aliases": ["Southern Crown", "Corona Austrina"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "corona-borealis",
+      "displayName": "Corona Borealis",
+      "aliases": ["Northern Crown"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "corvus",
+      "displayName": "Corvus",
+      "aliases": ["Crow", "Raven"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "crater",
+      "displayName": "Crater",
+      "aliases": ["Cup"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "crux",
+      "displayName": "Crux",
+      "aliases": ["Southern Cross"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "cygnus",
+      "displayName": "Cygnus",
+      "aliases": ["Swan"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "delphinus",
+      "displayName": "Delphinus",
+      "aliases": ["Dolphin", "Porpoise"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "dorado",
+      "displayName": "Dorado",
+      "aliases": ["Dolphinfish", "Dolphin Fish", "Swordfish"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "draco",
+      "displayName": "Draco",
+      "aliases": ["Dragon"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "equuleus",
+      "displayName": "Equuleus",
+      "aliases": ["Little Horse"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "eridanus",
+      "displayName": "Eridanus",
+      "aliases": ["River"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "fornax",
+      "displayName": "Fornax",
+      "aliases": ["Furnace"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "gemini",
+      "displayName": "Gemini",
+      "aliases": ["Twins"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "grus",
+      "displayName": "Grus",
+      "aliases": ["Crane"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "hercules",
+      "displayName": "Hercules",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "horologium",
+      "displayName": "Horologium",
+      "aliases": ["Pendulum Clock", "Clock"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "hydra",
+      "displayName": "Hydra",
+      "aliases": ["Sea Serpent", "Female Water Snake", "Greater Water Snake", "Great Water Snake"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "hydrus",
+      "displayName": "Hydrus",
+      "aliases": ["Lesser Water Snake", "Male Water Snake", "Little Water Snake"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "indus",
+      "displayName": "Indus",
+      "aliases": ["Indian"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "lacerta",
+      "displayName": "Lacerta",
+      "aliases": ["Lizard"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "leo",
+      "displayName": "Leo",
+      "aliases": ["Lion"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "leo-minor",
+      "displayName": "Leo Minor",
+      "aliases": ["Lesser Lion", "Little Lion"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "lepus",
+      "displayName": "Lepus",
+      "aliases": ["Hare"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "libra",
+      "displayName": "Libra",
+      "aliases": ["Scales", "Balance"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "lupus",
+      "displayName": "Lupus",
+      "aliases": ["Wolf"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "lynx",
+      "displayName": "Lynx",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "lyra",
+      "displayName": "Lyra",
+      "aliases": ["Lyre", "Harp"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "mensa",
+      "displayName": "Mensa",
+      "aliases": ["Table Mountain"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "microscopium",
+      "displayName": "Microscopium",
+      "aliases": ["Microscope"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "monoceros",
+      "displayName": "Monoceros",
+      "aliases": ["Unicorn"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "musca",
+      "displayName": "Musca",
+      "aliases": ["Fly"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "norma",
+      "displayName": "Norma",
+      "aliases": ["Set Square", "Carpenter's Square", "Carpenter's Level"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "octans",
+      "displayName": "Octans",
+      "aliases": ["Octant"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "ophiuchus",
+      "displayName": "Ophiuchus",
+      "aliases": ["Serpent Bearer", "Snake Bearer", "Holder of the Serpent", "Holder of Serpent"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "orion",
+      "displayName": "Orion",
+      "aliases": ["Hunter", "Orion the Hunter"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "pavo",
+      "displayName": "Pavo",
+      "aliases": ["Peacock"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "pegasus",
+      "displayName": "Pegasus",
+      "aliases": ["Winged Horse"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "perseus",
+      "displayName": "Perseus",
+      "aliases": ["Hero"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "phoenix",
+      "displayName": "Phoenix",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "pictor",
+      "displayName": "Pictor",
+      "aliases": ["Painter's Easel", "Easel"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "pisces",
+      "displayName": "Pisces",
+      "aliases": ["Fishes"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "piscis-austrinus",
+      "displayName": "Piscis Austrinus",
+      "aliases": ["Southern Fish"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "puppis",
+      "displayName": "Puppis",
+      "aliases": ["Ship's Stern", "Stern"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "pyxis",
+      "displayName": "Pyxis",
+      "aliases": ["Mariner's Compass", "Ship's Compass", "Nautical Compass"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "reticulum",
+      "displayName": "Reticulum",
+      "aliases": ["Net", "Reticle"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "sagitta",
+      "displayName": "Sagitta",
+      "aliases": ["Arrow"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "sagittarius",
+      "displayName": "Sagittarius",
+      "aliases": ["Archer"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "scorpius",
+      "displayName": "Scorpius",
+      "aliases": ["Scorpion", "Scorpio"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "sculptor",
+      "displayName": "Sculptor",
+      "aliases": ["Sculptor’s Tools"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "scutum",
+      "displayName": "Scutum",
+      "aliases": ["Shield"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "serpens",
+      "displayName": "Serpens",
+      "aliases": ["Serpent"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "sextans",
+      "displayName": "Sextans",
+      "aliases": ["Sextant"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "taurus",
+      "displayName": "Taurus",
+      "aliases": ["Bull"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "telescopium",
+      "displayName": "Telescopium",
+      "aliases": ["Telescope"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "triangulum",
+      "displayName": "Triangulum",
+      "aliases": ["Triangle"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "triangulum-australe",
+      "displayName": "Triangulum Australe",
+      "aliases": ["Southern Triangle"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "tucana",
+      "displayName": "Tucana",
+      "aliases": ["Toucan"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "ursa-major",
+      "displayName": "Ursa Major",
+      "aliases": ["Great Bear", "Big Bear", "Greater Bear"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "ursa-minor",
+      "displayName": "Ursa Minor",
+      "aliases": ["Little Bear", "Small Bear", "Lesser Bear"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "vela",
+      "displayName": "Vela",
+      "aliases": ["Ship's Sails", "Sails"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "virgo",
+      "displayName": "Virgo",
+      "aliases": ["Maiden", "Virgin"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "volans",
+      "displayName": "Volans",
+      "aliases": ["Flying Fish"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "vulpecula",
+      "displayName": "Vulpecula",
+      "aliases": ["Fox", "Little Fox"],
+      "tier": "uncommon",
+      "points": 50
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Ursa",
+      "answerIds": ["ursa-major", "ursa-minor"],
+      "hint": "Which Ursa? Give its full name."
+    },
+    {
+      "alias": "Bear",
+      "answerIds": ["ursa-major", "ursa-minor"],
+      "hint": "Which bear? Add its size."
+    },
+    {
+      "alias": "Canis",
+      "answerIds": ["canis-major", "canis-minor"],
+      "hint": "Which Canis? Give its full name."
+    },
+    {
+      "alias": "Dog",
+      "answerIds": ["canis-major", "canis-minor"],
+      "hint": "Which dog? Add its size."
+    },
+    {
+      "alias": "Corona",
+      "answerIds": ["corona-borealis", "corona-australis"],
+      "hint": "Which Corona? Give its full name."
+    },
+    {
+      "alias": "Crown",
+      "answerIds": ["corona-borealis", "corona-australis"],
+      "hint": "Which crown? Add a direction."
+    },
+    {
+      "alias": "Compass",
+      "answerIds": ["circinus", "pyxis"],
+      "hint": "Which kind of compass? Give its full name."
+    },
+    {
+      "alias": "Water Snake",
+      "answerIds": ["hydra", "hydrus"],
+      "hint": "Which water snake? Try its Latin name."
+    },
+    {
+      "alias": "Snake",
+      "answerIds": ["hydra", "hydrus", "serpens"],
+      "hint": "Which snake? Try its Latin name."
+    },
+    {
+      "alias": "Horse",
+      "answerIds": ["equuleus", "pegasus"],
+      "hint": "Which horse? Give a more specific name."
+    }
+  ],
+  "notes": "Names follow the IAU table. Scorpius and Capricornus also accept the familiar zodiac forms Scorpio and Capricorn. Serpens counts once despite its two separated regions. Accents are optional, so Bootes matches Boötes."
+}

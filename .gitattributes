@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff2 binary
+# Kept in the private development checkout only; `git archive` leaves these out of
+# the public source snapshot (see docs/RELEASE.md).
+docs/HANDOFF.md export-ignore
+docs/design/** export-ignore

@@ -1,0 +1,881 @@
+{
+  "id": "best-picture-winners",
+  "version": 2,
+  "prompt": "Name a film that won the Academy Award for Best Picture.",
+  "scope": "The 98 winners of the Academy Award for Best Picture (including its early names Outstanding Picture and Outstanding Production), from the 1st Academy Awards (1929, honoring 1927-28) through the 98th (March 15, 2026, honoring 2025). Sunrise (1st ceremony, winner of the separate Unique and Artistic Picture award, also called Unique and Artistic Production) is not accepted. Winners from the 99th ceremony onward must be added when the bank is next updated.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Only widely used title abbreviations are accepted, and only as explicit aliases: EEAAO (Everything Everywhere All at Once) and LOTR within the Lord of the Rings title ('LOTR Return of the King', 'LOTR: The Return of the King'). Bare 'LOTR' and 'LOTR 3' are not accepted. CODA is the film's actual title, not an abbreviation. No other initialisms (e.g. GWTW) are accepted. 'Pt' as the everyday abbreviation of the word 'Part' ('Godfather Pt 2', 'Godfather Pt II') is a word abbreviation rather than a title initialism and is accepted.",
+  "ambiguityPolicy": "'Godfather' maps to The Godfather (1972) because that is an exact title; 'Godfather 2', 'Godfather II', 'Godfather Part 2' and similar map to The Godfather Part II; 'Godfather 1', 'Godfather I', 'Godfather Part 1', 'Godfather Part One' and 'The Godfather Part I' map to the original. 'Lord of the Rings', 'Lord of the Rings 3' and 'Return of the King' map to The Lord of the Rings: The Return of the King because it is the only film of the trilogy that won. Titles shared with non-winning remakes or earlier versions (All Quiet on the Western Front, Mutiny on the Bounty, Hamlet, Ben-Hur, West Side Story, Titanic) map to the film that won. No other ambiguities are expected, so ambiguousAliases is empty.",
+  "expectedAnswerCount": 98,
+  "sources": [
+    {
+      "title": "Academy of Motion Picture Arts and Sciences: Academy Awards Database",
+      "url": "https://awardsdatabase.oscars.org/",
+      "accessed": "2026-12-10",
+      "note": "Authoritative reference named in the category brief. It is an interactive database, so membership was verified through the ceremony pages and the cross-check sources below."
+    },
+    {
+      "title": "Oscars.org: Ceremonies",
+      "url": "https://www.oscars.org/oscars/ceremonies",
+      "accessed": "2026-12-10",
+      "note": "Individual ceremony pages checked: 1st (Wings won Outstanding Picture; Sunrise won the separate Unique and Artistic Picture award), 16th (Casablanca, 'Honoring movies released in 1943'), 78th (Crash, honoring 2005), 82nd (The Hurt Locker, honoring 2009) and 98th (One Battle after Another, honoring 2025; added to this bank on 2026-12-10). On the access date the /ceremonies/2025 page rendered the 98th ceremony's results under the 97th heading, so the 97th winner was confirmed from the sources below instead."
+    },
+    {
+      "title": "Wikipedia: Academy Award for Best Picture (Winners and nominees)",
+      "url": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture#Winners_and_nominees",
+      "accessed": "2026-12-10",
+      "note": "Used to cross-check the complete chronological list of the 97 winners and the conventional title forms."
+    },
+    {
+      "title": "Wikipedia: 97th Academy Awards",
+      "url": "https://en.wikipedia.org/wiki/97th_Academy_Awards",
+      "accessed": "2026-12-10",
+      "note": "Confirms Anora as the 97th winner (ceremony held March 2, 2025, honoring films of 2024)."
+    },
+    {
+      "title": "Oscars.org: 98th Academy Awards ceremony page (2026)",
+      "url": "https://www.oscars.org/oscars/ceremonies/2026",
+      "accessed": "2026-12-10",
+      "note": "Confirms One Battle after Another as the 98th winner (ceremony held Sunday, March 15, 2026, 'Honoring movies released in 2025'). Cross-checked against the Associated Press report of March 16, 2026."
+    },
+    {
+      "title": "Wikipedia: List of Academy Awards ceremonies",
+      "url": "https://en.wikipedia.org/wiki/List_of_Academy_Awards_ceremonies",
+      "accessed": "2026-12-10",
+      "note": "Ceremony dates and eligibility periods for the 1st-10th and 93rd ceremonies (the 2nd and 3rd were both held in 1930, the 6th in 1934; the 93rd covered January 2020 through February 2021)."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-10",
+    "reviewedBy": "Offbeat content pipeline (model author + independent fact-check and alias/tier reviews); human spot-check pending",
+    "notes": "Reviewed 2026-12-10 after independent fact-check and alias/tier reviews: the award-name history in the file notes was corrected (Outstanding Production began at the 3rd ceremony), 28 aliases were added (Godfather Part I numeral variants, Lord of the Rings 3/III, Pt 2 forms, common misspellings, joined/split-word forms, Heat of the Night, Cuckoo's Nest variants), the Sunrise wording was aligned with oscars.org and the Wikipedia source now points at its canonical page; no answer, id, tier or point changed. The scope was then extended on 2026-12-10 by the project maintainer to include the 98th winner, One Battle After Another (98th ceremony, March 15, 2026, verified against oscars.org/oscars/ceremonies/2026 and Associated Press coverage), placed at less-obvious like the other most recent winners; a human should spot-check the five documented tier deviations (Spotlight, The English Patient, Crash, Nomadland, CODA at uncommon) and the honoring-year dates of Casablanca, Crash and The Hurt Locker."
+  },
+  "typoExclusions": ["Hamnet"],
+  "typoAliases": [
+    "Cimmaron",
+    "Calvacade",
+    "The Great Ziegfield",
+    "Gentlemen's Agreement",
+    "Laurence of Arabia",
+    "Ghandi",
+    "Shindler's List",
+    "Forest Gump",
+    "Shakespear in Love",
+    "Slumdog Millionare",
+    "Oppenhiemer",
+    "Openheimer"
+  ],
+  "answers": [
+    {
+      "id": "wings",
+      "displayName": "Wings",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "1st Academy Awards (1929), film of 1927"
+    },
+    {
+      "id": "broadway-melody",
+      "displayName": "The Broadway Melody",
+      "aliases": ["The Broadway Melody of 1929"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "2nd Academy Awards (1930), film of 1929"
+    },
+    {
+      "id": "all-quiet-on-the-western-front",
+      "displayName": "All Quiet on the Western Front",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "3rd Academy Awards (1930), film of 1930"
+    },
+    {
+      "id": "cimarron",
+      "displayName": "Cimarron",
+      "aliases": ["Cimmaron"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "4th Academy Awards (1931), film of 1931"
+    },
+    {
+      "id": "grand-hotel",
+      "displayName": "Grand Hotel",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "5th Academy Awards (1932), film of 1932"
+    },
+    {
+      "id": "cavalcade",
+      "displayName": "Cavalcade",
+      "aliases": ["Calvacade"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "6th Academy Awards (1934), film of 1933"
+    },
+    {
+      "id": "it-happened-one-night",
+      "displayName": "It Happened One Night",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "7th Academy Awards (1935), film of 1934"
+    },
+    {
+      "id": "mutiny-on-the-bounty",
+      "displayName": "Mutiny on the Bounty",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "8th Academy Awards (1936), film of 1935"
+    },
+    {
+      "id": "great-ziegfeld",
+      "displayName": "The Great Ziegfeld",
+      "aliases": ["The Great Ziegfield"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "9th Academy Awards (1937), film of 1936"
+    },
+    {
+      "id": "life-of-emile-zola",
+      "displayName": "The Life of Emile Zola",
+      "aliases": [],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "10th Academy Awards (1938), film of 1937"
+    },
+    {
+      "id": "you-cant-take-it-with-you",
+      "displayName": "You Can't Take It with You",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "11th Academy Awards (1939), film of 1938"
+    },
+    {
+      "id": "gone-with-the-wind",
+      "displayName": "Gone with the Wind",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "12th Academy Awards (1940), film of 1939"
+    },
+    {
+      "id": "rebecca",
+      "displayName": "Rebecca",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "13th Academy Awards (1941), film of 1940"
+    },
+    {
+      "id": "how-green-was-my-valley",
+      "displayName": "How Green Was My Valley",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "14th Academy Awards (1942), film of 1941"
+    },
+    {
+      "id": "mrs-miniver",
+      "displayName": "Mrs. Miniver",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "15th Academy Awards (1943), film of 1942"
+    },
+    {
+      "id": "casablanca",
+      "displayName": "Casablanca",
+      "aliases": ["Casa Blanca"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "16th Academy Awards (1944), film of 1943"
+    },
+    {
+      "id": "going-my-way",
+      "displayName": "Going My Way",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "17th Academy Awards (1945), film of 1944"
+    },
+    {
+      "id": "lost-weekend",
+      "displayName": "The Lost Weekend",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "18th Academy Awards (1946), film of 1945"
+    },
+    {
+      "id": "best-years-of-our-lives",
+      "displayName": "The Best Years of Our Lives",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "19th Academy Awards (1947), film of 1946"
+    },
+    {
+      "id": "gentlemans-agreement",
+      "displayName": "Gentleman's Agreement",
+      "aliases": ["Gentlemen's Agreement"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "20th Academy Awards (1948), film of 1947"
+    },
+    {
+      "id": "hamlet",
+      "displayName": "Hamlet",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "21st Academy Awards (1949), film of 1948"
+    },
+    {
+      "id": "all-the-kings-men",
+      "displayName": "All the King's Men",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "22nd Academy Awards (1950), film of 1949"
+    },
+    {
+      "id": "all-about-eve",
+      "displayName": "All About Eve",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "23rd Academy Awards (1951), film of 1950"
+    },
+    {
+      "id": "american-in-paris",
+      "displayName": "An American in Paris",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "24th Academy Awards (1952), film of 1951"
+    },
+    {
+      "id": "greatest-show-on-earth",
+      "displayName": "The Greatest Show on Earth",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "25th Academy Awards (1953), film of 1952"
+    },
+    {
+      "id": "from-here-to-eternity",
+      "displayName": "From Here to Eternity",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "26th Academy Awards (1954), film of 1953"
+    },
+    {
+      "id": "on-the-waterfront",
+      "displayName": "On the Waterfront",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "27th Academy Awards (1955), film of 1954"
+    },
+    {
+      "id": "marty",
+      "displayName": "Marty",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "28th Academy Awards (1956), film of 1955"
+    },
+    {
+      "id": "around-the-world-in-80-days",
+      "displayName": "Around the World in 80 Days",
+      "aliases": ["Around the World in Eighty Days"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "29th Academy Awards (1957), film of 1956"
+    },
+    {
+      "id": "bridge-on-the-river-kwai",
+      "displayName": "The Bridge on the River Kwai",
+      "aliases": ["The Bridge over the River Kwai", "Bridge on River Kwai", "Bridge over River Kwai"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "30th Academy Awards (1958), film of 1957"
+    },
+    {
+      "id": "gigi",
+      "displayName": "Gigi",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "31st Academy Awards (1959), film of 1958"
+    },
+    {
+      "id": "ben-hur",
+      "displayName": "Ben-Hur",
+      "aliases": ["Benhur"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "32nd Academy Awards (1960), film of 1959"
+    },
+    {
+      "id": "apartment",
+      "displayName": "The Apartment",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "33rd Academy Awards (1961), film of 1960"
+    },
+    {
+      "id": "west-side-story",
+      "displayName": "West Side Story",
+      "aliases": ["Westside Story"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "34th Academy Awards (1962), film of 1961"
+    },
+    {
+      "id": "lawrence-of-arabia",
+      "displayName": "Lawrence of Arabia",
+      "aliases": ["Laurence of Arabia"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "35th Academy Awards (1963), film of 1962"
+    },
+    {
+      "id": "tom-jones",
+      "displayName": "Tom Jones",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "36th Academy Awards (1964), film of 1963"
+    },
+    {
+      "id": "my-fair-lady",
+      "displayName": "My Fair Lady",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "37th Academy Awards (1965), film of 1964"
+    },
+    {
+      "id": "sound-of-music",
+      "displayName": "The Sound of Music",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "38th Academy Awards (1966), film of 1965"
+    },
+    {
+      "id": "man-for-all-seasons",
+      "displayName": "A Man for All Seasons",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "39th Academy Awards (1967), film of 1966"
+    },
+    {
+      "id": "in-the-heat-of-the-night",
+      "displayName": "In the Heat of the Night",
+      "aliases": ["Heat of the Night"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "40th Academy Awards (1968), film of 1967"
+    },
+    {
+      "id": "oliver",
+      "displayName": "Oliver!",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "41st Academy Awards (1969), film of 1968"
+    },
+    {
+      "id": "midnight-cowboy",
+      "displayName": "Midnight Cowboy",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "42nd Academy Awards (1970), film of 1969"
+    },
+    {
+      "id": "patton",
+      "displayName": "Patton",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "43rd Academy Awards (1971), film of 1970"
+    },
+    {
+      "id": "french-connection",
+      "displayName": "The French Connection",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "44th Academy Awards (1972), film of 1971"
+    },
+    {
+      "id": "godfather",
+      "displayName": "The Godfather",
+      "aliases": [
+        "The Godfather Part I",
+        "Godfather 1",
+        "Godfather I",
+        "Godfather Part 1",
+        "Godfather One",
+        "Godfather Part One"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "45th Academy Awards (1973), film of 1972"
+    },
+    {
+      "id": "sting",
+      "displayName": "The Sting",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "46th Academy Awards (1974), film of 1973"
+    },
+    {
+      "id": "godfather-part-ii",
+      "displayName": "The Godfather Part II",
+      "aliases": [
+        "Godfather Part 2",
+        "Godfather 2",
+        "Godfather II",
+        "Godfather Part Two",
+        "Godfather Two",
+        "Godfather Pt 2",
+        "Godfather Pt II"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "47th Academy Awards (1975), film of 1974"
+    },
+    {
+      "id": "one-flew-over-the-cuckoos-nest",
+      "displayName": "One Flew Over the Cuckoo's Nest",
+      "aliases": ["Cuckoo's Nest", "One Flew Over the Cuckoo Nest", "One Flew Over Cuckoo's Nest"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "48th Academy Awards (1976), film of 1975"
+    },
+    {
+      "id": "rocky",
+      "displayName": "Rocky",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "49th Academy Awards (1977), film of 1976"
+    },
+    {
+      "id": "annie-hall",
+      "displayName": "Annie Hall",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "50th Academy Awards (1978), film of 1977"
+    },
+    {
+      "id": "deer-hunter",
+      "displayName": "The Deer Hunter",
+      "aliases": ["Deerhunter"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "51st Academy Awards (1979), film of 1978"
+    },
+    {
+      "id": "kramer-vs-kramer",
+      "displayName": "Kramer vs. Kramer",
+      "aliases": ["Kramer versus Kramer", "Kramer v Kramer"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "52nd Academy Awards (1980), film of 1979"
+    },
+    {
+      "id": "ordinary-people",
+      "displayName": "Ordinary People",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "53rd Academy Awards (1981), film of 1980"
+    },
+    {
+      "id": "chariots-of-fire",
+      "displayName": "Chariots of Fire",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "54th Academy Awards (1982), film of 1981"
+    },
+    {
+      "id": "gandhi",
+      "displayName": "Gandhi",
+      "aliases": ["Ghandi"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "55th Academy Awards (1983), film of 1982"
+    },
+    {
+      "id": "terms-of-endearment",
+      "displayName": "Terms of Endearment",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "56th Academy Awards (1984), film of 1983"
+    },
+    {
+      "id": "amadeus",
+      "displayName": "Amadeus",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "57th Academy Awards (1985), film of 1984"
+    },
+    {
+      "id": "out-of-africa",
+      "displayName": "Out of Africa",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "58th Academy Awards (1986), film of 1985"
+    },
+    {
+      "id": "platoon",
+      "displayName": "Platoon",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "59th Academy Awards (1987), film of 1986"
+    },
+    {
+      "id": "last-emperor",
+      "displayName": "The Last Emperor",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "60th Academy Awards (1988), film of 1987"
+    },
+    {
+      "id": "rain-man",
+      "displayName": "Rain Man",
+      "aliases": ["Rainman"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "61st Academy Awards (1989), film of 1988"
+    },
+    {
+      "id": "driving-miss-daisy",
+      "displayName": "Driving Miss Daisy",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "62nd Academy Awards (1990), film of 1989"
+    },
+    {
+      "id": "dances-with-wolves",
+      "displayName": "Dances with Wolves",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "63rd Academy Awards (1991), film of 1990"
+    },
+    {
+      "id": "silence-of-the-lambs",
+      "displayName": "The Silence of the Lambs",
+      "aliases": ["Silence of Lambs"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "64th Academy Awards (1992), film of 1991"
+    },
+    {
+      "id": "unforgiven",
+      "displayName": "Unforgiven",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "65th Academy Awards (1993), film of 1992"
+    },
+    {
+      "id": "schindlers-list",
+      "displayName": "Schindler's List",
+      "aliases": ["Shindler's List", "Schindler List"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "66th Academy Awards (1994), film of 1993"
+    },
+    {
+      "id": "forrest-gump",
+      "displayName": "Forrest Gump",
+      "aliases": ["Forest Gump"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "67th Academy Awards (1995), film of 1994"
+    },
+    {
+      "id": "braveheart",
+      "displayName": "Braveheart",
+      "aliases": ["Brave Heart"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "68th Academy Awards (1996), film of 1995"
+    },
+    {
+      "id": "english-patient",
+      "displayName": "The English Patient",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "69th Academy Awards (1997), film of 1996"
+    },
+    {
+      "id": "titanic",
+      "displayName": "Titanic",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "70th Academy Awards (1998), film of 1997"
+    },
+    {
+      "id": "shakespeare-in-love",
+      "displayName": "Shakespeare in Love",
+      "aliases": ["Shakespear in Love"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "71st Academy Awards (1999), film of 1998"
+    },
+    {
+      "id": "american-beauty",
+      "displayName": "American Beauty",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "72nd Academy Awards (2000), film of 1999"
+    },
+    {
+      "id": "gladiator",
+      "displayName": "Gladiator",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "73rd Academy Awards (2001), film of 2000"
+    },
+    {
+      "id": "beautiful-mind",
+      "displayName": "A Beautiful Mind",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "74th Academy Awards (2002), film of 2001"
+    },
+    {
+      "id": "chicago",
+      "displayName": "Chicago",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "75th Academy Awards (2003), film of 2002"
+    },
+    {
+      "id": "lord-of-the-rings-the-return-of-the-king",
+      "displayName": "The Lord of the Rings: The Return of the King",
+      "aliases": [
+        "Return of the King",
+        "Lord of the Rings",
+        "Lord of the Rings Return of the King",
+        "LOTR Return of the King",
+        "LOTR: The Return of the King",
+        "Lord of the Rings 3",
+        "Lord of the Rings III"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "76th Academy Awards (2004), film of 2003"
+    },
+    {
+      "id": "million-dollar-baby",
+      "displayName": "Million Dollar Baby",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "77th Academy Awards (2005), film of 2004"
+    },
+    {
+      "id": "crash",
+      "displayName": "Crash",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "78th Academy Awards (2006), film of 2005"
+    },
+    {
+      "id": "departed",
+      "displayName": "The Departed",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "79th Academy Awards (2007), film of 2006"
+    },
+    {
+      "id": "no-country-for-old-men",
+      "displayName": "No Country for Old Men",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "80th Academy Awards (2008), film of 2007"
+    },
+    {
+      "id": "slumdog-millionaire",
+      "displayName": "Slumdog Millionaire",
+      "aliases": ["Slumdog", "Slumdog Millionare", "Slum Dog Millionaire"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "81st Academy Awards (2009), film of 2008"
+    },
+    {
+      "id": "hurt-locker",
+      "displayName": "The Hurt Locker",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "82nd Academy Awards (2010), film of 2009"
+    },
+    {
+      "id": "kings-speech",
+      "displayName": "The King's Speech",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "83rd Academy Awards (2011), film of 2010"
+    },
+    {
+      "id": "artist",
+      "displayName": "The Artist",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "84th Academy Awards (2012), film of 2011"
+    },
+    {
+      "id": "argo",
+      "displayName": "Argo",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "85th Academy Awards (2013), film of 2012"
+    },
+    {
+      "id": "12-years-a-slave",
+      "displayName": "12 Years a Slave",
+      "aliases": ["Twelve Years a Slave"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "86th Academy Awards (2014), film of 2013"
+    },
+    {
+      "id": "birdman-or-the-unexpected-virtue-of-ignorance",
+      "displayName": "Birdman or (The Unexpected Virtue of Ignorance)",
+      "aliases": ["Birdman", "Birdman: The Unexpected Virtue of Ignorance", "Bird Man"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "87th Academy Awards (2015), film of 2014"
+    },
+    {
+      "id": "spotlight",
+      "displayName": "Spotlight",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "88th Academy Awards (2016), film of 2015"
+    },
+    {
+      "id": "moonlight",
+      "displayName": "Moonlight",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "89th Academy Awards (2017), film of 2016"
+    },
+    {
+      "id": "shape-of-water",
+      "displayName": "The Shape of Water",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "90th Academy Awards (2018), film of 2017"
+    },
+    {
+      "id": "green-book",
+      "displayName": "Green Book",
+      "aliases": ["Greenbook"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "91st Academy Awards (2019), film of 2018"
+    },
+    {
+      "id": "parasite",
+      "displayName": "Parasite",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "92nd Academy Awards (2020), film of 2019"
+    },
+    {
+      "id": "nomadland",
+      "displayName": "Nomadland",
+      "aliases": ["Nomad Land"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "93rd Academy Awards (2021), film of 2020"
+    },
+    {
+      "id": "coda",
+      "displayName": "CODA",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "94th Academy Awards (2022), film of 2021"
+    },
+    {
+      "id": "everything-everywhere-all-at-once",
+      "displayName": "Everything Everywhere All at Once",
+      "aliases": ["EEAAO", "Everything Everywhere"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "95th Academy Awards (2023), film of 2022"
+    },
+    {
+      "id": "oppenheimer",
+      "displayName": "Oppenheimer",
+      "aliases": ["Oppenhiemer", "Openheimer"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "96th Academy Awards (2024), film of 2023"
+    },
+    {
+      "id": "anora",
+      "displayName": "Anora",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "97th Academy Awards (2025), film of 2024"
+    },
+    {
+      "id": "one-battle-after-another",
+      "displayName": "One Battle After Another",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "98th Academy Awards (2026), film of 2025"
+    }
+  ],
+  "ambiguousAliases": [],
+  "notes": "SCOPE. Exactly the 98 Best Picture winners from the 1st ceremony (Wings) through the 98th (One Battle After Another), listed chronologically. The award was called Outstanding Picture (1st-2nd), Outstanding Production (3rd-13th), Outstanding Motion Picture (14th-16th) and Best Motion Picture (17th-34th) before becoming Best Picture at the 35th ceremony (Lawrence of Arabia); all of these are in scope. Sunrise, which won the one-off Unique and Artistic Picture award at the 1st ceremony, is excluded per the brief. UPDATED 2026-12-10: the 98th Academy Awards took place on March 15, 2026 (honoring 2025) and gave Best Picture to One Battle After Another, verified against oscars.org/oscars/ceremonies/2026; it was added as the 98th answer (id one-battle-after-another) before the bank was first published, so version stays 1. NEXT UPDATE: after each March ceremony add the new winner, extend the scope sentence, raise expectedAnswerCount by one and bump version. IDS: kebab-case of the title without its leading article; no year suffix was needed because every winning title is unique among the winners (the 1962 Mutiny on the Bounty, 2021 West Side Story and 2022 All Quiet on the Western Front were nominated but did not win). The Birdman id uses the full official title. NOTE CONVENTION: 'film of <year>' is the release year the Academy honored (the oscars.org 'Honoring movies released in <year>' line). Three winners are often dated a year earlier by their festival or premiere date but qualified in the following calendar year: Casablanca (premiered November 1942, honored as a 1943 film), Crash (Toronto 2004, honored as 2005) and The Hurt Locker (Venice 2008, honored as 2009). For the 1st-6th ceremonies, whose eligibility periods spanned two years, the film's actual release year is given. The 93rd ceremony's eligibility window ran from January 2020 to February 2021; Nomadland was released in December 2020. CEREMONY YEARS: the 2nd (April 3, 1930) and 3rd (November 5, 1930) ceremonies were both held in 1930 and there was no ceremony in 1933 (the 6th was March 16, 1934); from the 7th ceremony onward the ceremony year is the film year plus one. DISPLAY NAMES use conventional capitalization (All About Eve, One Flew Over the Cuckoo's Nest, Dances with Wolves); the Academy database's house style differs only in capitalization, which normalization ignores. Around the World in 80 Days uses digits as on screen, with the spelled-out form as an alias. TIERS follow the category brief's bands with these deliberate deviations: Spotlight, The English Patient, Crash, Nomadland and CODA were moved from less-obvious to uncommon to keep less-obvious near the brief's 25-30 target (the brief's list had 34); Tom Jones was moved from uncommon to obscure; The Great Ziegfeld and The Life of Emile Zola were moved from obscure to exceptional as the least-remembered 1930s winners. Final distribution: familiar 12, less-obvious 30, uncommon 30, obscure 21, exceptional 5. ALIASES: articles, apostrophes, punctuation and case are handled by normalization, so no aliases exist for those variants (Hurt Locker, King's Speech, Shape of Water, Mrs Miniver, Ben Hur and the like already match). Deliberately accepted common misspellings and misquotes: Forest Gump, Ghandi, Gentlemen's Agreement, Brave Heart, Rainman, Greenbook, Shindler's List, Schindler List, Oppenhiemer, Openheimer, Laurence of Arabia, Shakespear in Love, Slumdog Millionare, Cimmaron, Calvacade, The Great Ziegfield and The Bridge over the River Kwai (the last per the brief). Joined or split one-word titles, a common phone-keyboard outcome: Benhur, Westside Story, Deerhunter, Nomad Land, Casa Blanca, Slum Dog Millionaire, Bird Man. Dropped-word variants of One Flew Over the Cuckoo's Nest (without 'the' or without the possessive s). Common short forms: Slumdog, Cuckoo's Nest, Birdman, Everything Everywhere, Return of the King, Lord of the Rings, Heat of the Night. Digit and roman-numeral variants (per the brief): Godfather 1, Godfather I, Godfather Part 1, Godfather One, Godfather Part One and The Godfather Part I for the original; Godfather 2, II, Part 2, Two, Part Two, Pt 2 and Pt II for Part II; Lord of the Rings 3 and Lord of the Rings III for The Return of the King. Bare 'LOTR' and 'LOTR 3' are deliberately not accepted because the brief's abbreviation policy allows LOTR only within 'LOTR Return of the King'; revisit if players report them. Typo correction covers small slips, but these stay explicit because some fall outside its limits. Hamnet, a nominee that did not win, is a typoExclusion so that it is not read as Hamlet."
+}

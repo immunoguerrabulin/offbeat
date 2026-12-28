@@ -1,0 +1,255 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+:root {
+  --ink: #142946;
+  --sea: #006861;
+  --soft: #50617a;
+  --line: #ced9dc;
+  --paper: #fffcf5;
+  font: 16px/1.45 "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: #f4f3eb;
+}
+body, p, h1, h2 { margin: 0; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button, .check { cursor: pointer; }
+button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  background: none;
+  padding: 8px 14px;
+  font-weight: 650;
+  font-size: .925rem;
+  border-radius: 12px;
+}
+button:disabled { opacity: .54; cursor: default; }
+:focus-visible { outline: 3px solid #0778ae; outline-offset: 3px; }
+button svg { width: 20px; height: 20px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.9; fill: none; }
+.wrap { margin: auto; width: min(1152px, 92%); }
+header { background: var(--ink); color: white; }
+.row, .bar, .brand { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.bar { min-height: 72px; }
+.brand { font-size: 1.55rem; font-weight: 800; letter-spacing: -.045em; }
+.brand span { font-size: .91rem; border-left: 1px solid #637187; padding-left: 16px; margin-left: 4px; font-weight: 600; color: #ffd474; letter-spacing: .01em; }
+.text-btn { color: var(--sea); font-size: .89rem; padding-inline: 6px; min-width: 44px; }
+.text-btn:hover:not(:disabled) { text-decoration: underline; text-underline-offset: 4px; }
+.bar button { color: #fff; }
+.bar :focus-visible { outline-color: #ffd474; }
+.intro { padding: 28px 0 22px; }
+h1 { font-size: clamp(1.85rem, 4.4vw, 2.45rem); line-height: 1.15; letter-spacing: -.036em; }
+.intro p { margin-top: 8px; color: var(--soft); }
+/* A pack's title and a lesson's title are the teacher's own words. One long word in the heading
+   or in a message that names it wraps, so it never makes the page scroll sideways. */
+h1, #notice, #bank-note { overflow-wrap: anywhere; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.banks { margin-bottom: 22px; padding: 14px 28px 22px; }
+.banks h2 { font-size: 1.05rem; }
+.banks-bar { flex-wrap: wrap; min-height: 44px; }
+#bank-note { margin: 2px 0 12px; }
+#bank-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(236px, 1fr)); gap: 10px; }
+.bank {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  justify-items: start;
+  gap: 2px 8px;
+  padding: 10px 14px 11px 17px;
+  text-align: left;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid #aebbc6;
+  overflow-wrap: anywhere;
+}
+.bank:hover { border-color: var(--sea); }
+.bank[aria-current] { background: #eaf4f3; border-color: var(--sea); box-shadow: inset 5px 0 var(--sea); }
+.bank-name { font-size: .98rem; font-weight: 700; line-height: 1.3; }
+.bank-meta { grid-column: 1 / -1; font-size: .84rem; color: var(--soft); }
+.bank-marks { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 5px; }
+.bank-edited, .bank-broken { padding: 1px 9px; border-radius: 99px; border: 1px solid #e0bd7c; background: #fff3dd; color: #713c08; font-size: .76rem; font-weight: 700; }
+.bank-broken { border-color: #dba59c; background: #fdece9; color: #8a2114; }
+.desk { display: grid; grid-template-columns: minmax(0, 1.42fr) minmax(384px, 1fr); gap: 26px; padding-bottom: 32px; }
+/* While the answer key shows, it has the wider column. */
+.desk.auditing { grid-template-columns: minmax(360px, 1fr) minmax(0, 1.3fr); }
+.editor, .preview, .banks, dialog {
+  border: 1px solid #ced5d4;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 4px 0 #132c4c09, 0 12px 30px #16364107;
+}
+.editor, .preview { padding: 18px 28px 23px; display: flex; flex-direction: column; }
+label { font-size: 1.05rem; font-weight: 700; }
+#title, .paper { width: 100%; border: 1px solid #8c9fae; border-radius: 11px; }
+#title { min-height: 44px; padding: 9px 13px; font-size: 1.15rem; font-weight: 600; }
+.lesson-label { margin-top: 13px; }
+.small-gap { gap: 9px; }
+.instruction, #notice, #count, #feedback { font-size: .88rem; color: var(--soft); }
+.instruction { margin: -1px 0 10px; }
+.instruction code { padding: 1px 4px; border-radius: 5px; background: #eaf4f3; color: #125552; font-size: .94em; }
+#extras { margin: 0 0 6px; }
+.paper { overflow: hidden; display: flex; flex-direction: column; flex: 1; }
+.syntax { background: #eaf4f3; padding: 9px 14px; color: #125552; border-bottom: 1px solid #b2d6d1; font-size: .857rem; }
+code, textarea { font-family: Consolas, "SFMono-Regular", monospace; }
+textarea {
+  width: 100%;
+  min-height: 210px;
+  flex: 1;
+  border: none;
+  padding: 12px 14px;
+  resize: vertical;
+  line-height: 1.62;
+  font-size: .928rem;
+  tab-size: 4;
+  color: #1b354d;
+}
+textarea:focus-visible { outline-offset: -3px; }
+.check { min-height: 44px; font-weight: 600; font-size: .92rem; display: inline-flex; align-items: center; gap: 9px; }
+#reverse { accent-color: var(--sea); width: 18px; height: 18px; margin: 0; }
+#count { text-align: right; font-weight: 600; color: var(--sea); }
+.below { flex-wrap: wrap; gap: 0 14px; }
+#back { margin-right: auto; gap: 6px; }
+#back svg { width: 17px; height: 17px; }
+#feedback:empty { display: none; }
+#feedback { background: #fff3dd; padding: 12px 15px; color: #713c08; border-radius: 10px; margin: 4px 0 12px; overflow-wrap: anywhere; }
+#feedback ul { margin: 0; padding-left: 18px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.primary, .secondary { border: 1px solid #aebbc6; }
+.primary { background: #ffd166; color: #122742; border-color: #d39c29; box-shadow: 0 3px #bd8b22; }
+.primary:not(:disabled):hover { background: #ffdb85; }
+.secondary { background: white; }
+.secondary:hover { background: #f0f6f6; }
+.actions button { flex: 1 1 auto; font-size: 1rem; min-height: 48px; }
+.actions .primary { flex-grow: 2; }
+#notice { margin-top: 16px; }
+.preview {
+  scroll-margin-top: 12px;
+  background: radial-gradient(#0b635118 .9px, transparent 1px) 0 0 / 14px 14px, #dceae7;
+  border-color: #b9cecb;
+  padding: 12px 20px 20px;
+}
+/* The view buttons keep to the right edge of their column. That edge stays where it is when the
+   columns change width, so the button just used is still under the pointer. */
+.toolbar { margin-bottom: 12px; gap: 8px; justify-content: flex-end; }
+.modes { display: flex; border-radius: 13px; padding: 3px; background: #cfdfde; }
+.modes button { background: none; padding: 9px 12px; font-size: .9rem; color: #33555c; }
+.modes [aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 2px 5px #13294014; }
+.modes button:not([aria-pressed="true"]):hover { background: #e4eded; }
+.restart { width: 44px; color: var(--ink); }
+.stage { position: relative; flex: 1; min-height: 548px; overflow: hidden; border-radius: 15px; background: var(--paper); border: 1px solid #9eb4b4; }
+/* The answer key uses the height a tall window has to spare, so more questions show at once. */
+.stage.reviewing { min-height: max(548px, min(100vh - 140px, 900px)); }
+iframe, #empty, #audit { position: absolute; inset: 0; margin: 0; border: 0; width: 100%; height: 100%; }
+#empty { display: grid; align-content: center; text-align: center; justify-items: center; padding: 24px; color: var(--soft); }
+#empty h2 { color: var(--ink); margin: 16px 0 5px; font-size: 1.32rem; }
+#audit { display: flex; flex-direction: column; }
+#audit-head { padding: 11px 16px 12px 20px; border-bottom: 1px solid var(--line); border-radius: 14px 14px 0 0; background: #fff; }
+#stepper { margin: -5px -6px 2px 0; }
+#bank-name { font-size: 1.02rem; line-height: 1.3; overflow-wrap: anywhere; }
+#bank-name span { display: block; font-size: .8rem; font-weight: 600; color: var(--soft); }
+/* The mark stays in one piece: on a narrow head it takes the next line whole. */
+#bank-name b { font-weight: 700; color: #713c08; white-space: nowrap; }
+#bank-name:focus-visible { outline-offset: 4px; border-radius: 4px; }
+.steps { gap: 0; }
+.steps button { width: 44px; padding: 0; color: var(--ink); }
+.steps :focus-visible { outline-offset: -3px; }
+#summary { font-size: .88rem; font-weight: 600; color: var(--sea); }
+#none { margin-top: 8px; font-size: .88rem; color: var(--soft); }
+#problems { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; margin-top: 8px; padding: 2px 6px 2px 12px; border-radius: 10px; background: #fdece9; color: #8a2114; font-size: .88rem; font-weight: 600; }
+#problem { flex: 1 1 14em; padding: 6px 0; }
+#fix { color: #8a2114; text-decoration: underline; text-underline-offset: 4px; }
+/* The filters hold their place before any question is rated, so the list never moves down. */
+#filter-bar { position: relative; margin-top: 9px; }
+#filters { display: flex; flex-wrap: wrap; gap: 4px; }
+#filters.idle { visibility: hidden; }
+#filter-hint { position: absolute; inset: 0; display: flex; align-items: center; font-size: .86rem; color: var(--soft); }
+#filters button { gap: 4px; padding: 8px 10px; border: 1px solid #aebbc6; border-radius: 99px; background: #fff; font-size: .84rem; }
+#filters span { font-weight: 500; color: var(--soft); }
+#filters button:hover { border-color: var(--ink); }
+#filters [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+#filters [aria-pressed="true"] span { color: #dbe4f0; }
+#key { flex: 1; min-height: 0; margin: 0; padding: 8px 20px 18px 44px; overflow: auto; overflow-wrap: anywhere; container-type: inline-size; }
+#key:focus-visible { outline-offset: -4px; }
+#key li { padding: 11px 0 7px; border-bottom: 1px solid var(--line); font-weight: 650; }
+.entry { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 14px; }
+#key li::marker { color: var(--soft); font-size: .88rem; }
+/* The question "Back to question N" came back to: a tint across the row, its number included,
+   and a bar at the left edge of the list. */
+#key li.returned { background: #eaf4f3; box-shadow: -40px 0 #eaf4f3, -44px 0 var(--sea), 20px 0 #eaf4f3; }
+#key p { margin-top: 4px; font-weight: 500; color: var(--sea); }
+#key p.never { color: #9b2c1d; }
+#key p.note { margin-top: 8px; padding: 6px 10px; border-radius: 8px; background: #fff3dd; color: #5a3a0a; font-size: .9rem; white-space: pre-wrap; }
+#key p.note span { font-weight: 700; }
+#key p.moved { margin: 2px 0 4px; color: var(--soft); font-size: .88rem; font-weight: 600; }
+.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; margin-top: 6px; font-weight: 500; }
+/* With room for both, the rating and Edit row sit on the line of the answers. */
+@container (min-width: 500px) {
+  .entry { grid-template-columns: minmax(0, 1fr) auto; }
+  .entry > * { grid-column: 1 / -1; }
+  .entry .ask { grid-row: 1; }
+  .entry .accepted { grid-area: 2 / 1; align-self: center; margin-top: 2px; }
+  .entry .tools { grid-area: 2 / 2; align-self: start; flex-wrap: nowrap; margin-top: 2px; }
+  .entry .note { margin-top: 4px; }
+}
+.tools label, .tools button { position: relative; }
+.tools label { font-size: .86rem; font-weight: 600; color: var(--soft); }
+.tools select { min-height: 44px; padding: 8px 10px; border: 1px solid #8c9fae; border-radius: 11px; background: #fff; font-size: .9rem; font-weight: 600; cursor: pointer; }
+.tools button { margin-left: auto; }
+dialog { padding: 0; width: min(720px, 94%); max-height: 90dvh; color: var(--ink); }
+dialog::backdrop { background: #0b1424ad; }
+.guide-bar { background: white; border-bottom: 1px solid var(--line); position: sticky; top: 0; padding: 8px 24px; }
+article { padding: 24px; line-height: 1.5; }
+article h2 { font-size: 1.2rem; margin: 18px 0 6px; }
+article p, article li { margin: .4em 0; }
+article pre { padding: 14px; background: #ecf5f4; color: #124d4b; font-size: .88rem; white-space: pre-wrap; overflow-wrap: anywhere; border-radius: 8px; }
+article ul, article ol { padding-left: 24px; }
+@media (max-width: 930px) {
+  .desk, .desk.auditing { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  .wrap { max-width: 680px; }
+  .intro { padding: 22px 0 16px; }
+  .editor, .preview { padding: 12px 16px 17px; }
+  .banks { margin-bottom: 18px; padding: 10px 16px 17px; }
+  .preview .stage, .preview .stage.reviewing { min-height: 625px; }
+  /* On a narrow page the answer key is part of the page: one scroll, not a list inside a box. */
+  .preview .stage.reviewing { min-height: 0; overflow: visible; }
+  .reviewing #audit { position: static; height: auto; }
+  /* After a filter or a step to another bank, the list keeps the height that leaves the button
+     where it was pressed. */
+  .reviewing #key { flex: none; overflow: visible; min-height: var(--hold, 0px); }
+}
+@media (max-width: 520px) {
+  .bar { min-height: 60px; }
+  .brand { font-size: 1.28rem; gap: 8px; }
+  .brand span { display: none; }
+  .brand img { width: 32px; height: 32px; }
+  .intro p { font-size: .94rem; }
+  .editor, .preview, .banks { padding-inline: 12px; }
+  #audit-head { padding-inline: 12px; }
+  #key { padding: 6px 12px 16px 36px; }
+  #key li.returned { box-shadow: -32px 0 #eaf4f3, -36px 0 var(--sea), 12px 0 #eaf4f3; }
+  .modes button, .text-btn { font-size: .84rem; padding-inline: 5px; }
+  .actions { flex-direction: column; }
+  .below { flex-wrap: wrap; gap: 0; }
+  .small-gap { gap: 2px; }
+  .syntax, textarea { font-size: .86rem; padding-inline: 9px; }
+  #title, label { font-size: 1rem; }
+  .row { column-gap: 5px; }
+}
+@media (forced-colors: active) {
+  .bank[aria-current] { border: 3px solid Highlight; }
+  #key li.returned { outline: 2px solid Highlight; outline-offset: 3px; }
+  #filters [aria-pressed="true"], .modes [aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+  #filters [aria-pressed="true"] span { color: HighlightText; }
+}
+@media print {
+  body { background: white; }
+  article { font-size: 10pt; padding: 0; }
+  article h1 { font-size: 22pt; }
+  article h2 { font-size: 12pt; margin: 12px 0 4px; }
+  article pre { font-size: 9pt; padding: 6px; }
+}

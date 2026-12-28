@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true" focusable="false" overflow="visible">
+  <!-- Bobbin, the Offbeat bathysphere (art reference for src/ui/components/Bobbin.tsx).
+       Flat shapes with a 2.5-unit #2a2420 outline. No filters: the lamp halo and the cone are gradients.
+       Named groups are the animation hooks (Bobbin.tsx turns each id into the class bobbin__<id>).
+       Resting state = idle, lamp off: lamp-cone, lamp-halo, glass-lit and sigh rest at opacity 0. -->
+  <defs>
+    <radialGradient id="bobbin-halo" gradientUnits="userSpaceOnUse" cx="24" cy="52" r="16">
+      <stop offset="0" stop-color="#fff3bf" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#fff3bf" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#fff3bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bobbin-cone" gradientUnits="userSpaceOnUse" x1="22" y1="54" x2="-20" y2="118">
+      <stop offset="0" stop-color="#fff1b8" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#fff1b8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="bobbin">
+    <!-- lamp: cone and halo rest invisible; the lit state fades them in -->
+    <g id="lamp">
+      <polygon id="lamp-cone" points="22,54 -34,112 -2,124" fill="url(#bobbin-cone)" opacity="0"/>
+      <circle id="lamp-halo" cx="24" cy="52" r="16" fill="url(#bobbin-halo)" opacity="0"/>
+    </g>
+    <!-- bubbles: the idle trail above the hatch (Bobbin.tsx moves them to the rig as their own element) -->
+    <g id="bubbles" fill="none" stroke="#f6fbfb" stroke-width="2" opacity="0.9">
+      <circle class="bubble bubble--a" cx="78" cy="14" r="3"/>
+      <circle class="bubble bubble--b" cx="88" cy="24" r="2"/>
+      <circle class="bubble bubble--c" cx="70" cy="6" r="1.6"/>
+    </g>
+    <!-- sigh: the single grey bubble of the shrug; rests invisible -->
+    <g id="sigh" opacity="0">
+      <circle cx="80" cy="18" r="3.4" fill="none" stroke="#8d8a86" stroke-width="2"/>
+    </g>
+    <!-- limbs: two stubby paddles -->
+    <g id="limbs" stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round">
+      <path id="fin-left" d="M28 70 C14 70 10 80 14 86 C20 84 26 80 30 76 Z" fill="#e4572e"/>
+      <path id="fin-right" d="M92 70 C106 70 110 80 106 86 C100 84 94 80 90 76 Z" fill="#e4572e"/>
+    </g>
+    <!-- propeller under the keel -->
+    <g id="prop" stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round">
+      <rect x="56" y="98" width="8" height="8" rx="2" fill="#8d8a86"/>
+      <g id="prop-blades">
+        <ellipse cx="60" cy="111" rx="13" ry="3.5" fill="#cfd6d8"/>
+        <circle cx="60" cy="111" r="2.2" fill="#2a2420" stroke="none"/>
+      </g>
+    </g>
+    <!-- body -->
+    <g id="body" stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round">
+      <!-- hatch -->
+      <rect x="49" y="10" width="22" height="12" rx="4" fill="#e4572e"/>
+      <rect x="44" y="18" width="32" height="7" rx="3" fill="#d9a63a"/>
+      <circle cx="60" cy="9" r="4" fill="none" stroke-width="2.5"/>
+      <!-- hull -->
+      <circle cx="60" cy="62" r="38" fill="#f2c14e"/>
+      <path d="M34 40 A30 30 0 0 1 50 29" fill="none" stroke="#fbe7a6" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+      <path d="M26.5 72 A38 38 0 0 0 93.5 72 A46 46 0 0 1 26.5 72 Z" fill="#d9a63a" stroke="none"/>
+      <!-- belt and rivets -->
+      <path d="M22.3 60 H97.7" fill="none" stroke-width="2.5"/>
+      <g id="rivets" fill="#2a2420" stroke="none">
+        <circle cx="33" cy="42" r="1.8"/><circle cx="46" cy="31" r="1.8"/><circle cx="74" cy="31" r="1.8"/><circle cx="87" cy="42" r="1.8"/>
+        <circle cx="31" cy="82" r="1.8"/><circle cx="44" cy="92" r="1.8"/><circle cx="76" cy="92" r="1.8"/><circle cx="89" cy="82" r="1.8"/>
+      </g>
+      <!-- lamp housing on the brow -->
+      <rect x="15" y="44" width="16" height="14" rx="4" fill="#8d8a86"/>
+      <circle id="lamp-lens" cx="24" cy="52" r="4.5" fill="#fff3bf"/>
+      <!-- porthole -->
+      <circle cx="60" cy="62" r="22" fill="#f7efe0"/>
+      <circle id="glass" cx="60" cy="62" r="16" fill="#16324a"/>
+      <circle id="glass-lit" cx="60" cy="62" r="16" fill="#fbd38d" opacity="0" stroke="none"/>
+      <path d="M48 54 A15 15 0 0 1 56 48" fill="none" stroke="#f7efe0" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <g id="porthole-bolts" fill="#2a2420" stroke="none">
+        <circle cx="60" cy="38.5" r="1.6"/><circle cx="83.5" cy="62" r="1.6"/><circle cx="60" cy="85.5" r="1.6"/><circle cx="36.5" cy="62" r="1.6"/>
+      </g>
+    </g>
+    <!-- face, inside the porthole -->
+    <g id="face" stroke="none">
+      <g id="eyes">
+        <ellipse cx="53" cy="60" rx="4.2" ry="5" fill="#fbfdfd"/>
+        <ellipse cx="67" cy="60" rx="4.2" ry="5" fill="#fbfdfd"/>
+        <g id="pupils" fill="#1b1a1a">
+          <circle cx="54" cy="61" r="2.7"/>
+          <circle cx="68" cy="61" r="2.7"/>
+          <circle cx="55" cy="59.6" r="0.9" fill="#fbfdfd"/>
+          <circle cx="69" cy="59.6" r="0.9" fill="#fbfdfd"/>
+        </g>
+      </g>
+      <g id="cheeks" fill="#f28c7d" opacity="0.85">
+        <circle cx="49" cy="67" r="2.2"/><circle cx="71" cy="67" r="2.2"/>
+      </g>
+      <g id="mouth">
+        <path id="mouth-line" d="M55 69 Q60 73 65 69" fill="none" stroke="#fbfdfd" stroke-width="2" stroke-linecap="round"/>
+        <path id="mouth-lit" d="M55 69 Q60 73 65 69" fill="none" stroke="#7a3418" stroke-width="2" stroke-linecap="round" opacity="0"/>
+      </g>
+    </g>
+  </g>
+</svg>

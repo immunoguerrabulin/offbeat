@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Offbeat</title>
+  <!-- Bobbin's brass porthole, with a wider rim and eyes for small tabs. -->
+  <circle cx="32" cy="32" r="30.5" fill="#f2c14e" stroke="#2a2420" stroke-width="3"/>
+  <path d="M9 21Q14 10 25 7" fill="none" stroke="#fbe7a6" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="23.5" fill="#16324a" stroke="#2a2420" stroke-width="3"/>
+  <g fill="#2a2420">
+    <circle cx="32" cy="5" r="1.8"/>
+    <circle cx="59" cy="32" r="1.8"/>
+    <circle cx="32" cy="59" r="1.8"/>
+    <circle cx="5" cy="32" r="1.8"/>
+  </g>
+  <g fill="#fbfdfd">
+    <ellipse cx="23" cy="28" rx="7" ry="9"/>
+    <ellipse cx="41" cy="28" rx="7" ry="9"/>
+  </g>
+  <g fill="#1b1a1a">
+    <circle cx="24" cy="29" r="4"/>
+    <circle cx="42" cy="29" r="4"/>
+  </g>
+  <g fill="#f28c7d">
+    <circle cx="17" cy="39" r="3"/>
+    <circle cx="47" cy="39" r="3"/>
+  </g>
+  <path d="M25 42Q32 49 39 42" fill="none" stroke="#fbfdfd" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,453 @@
+{
+  "id": "us-states",
+  "version": 1,
+  "prompt": "Name a U.S. state.",
+  "scope": "One of the 50 states of the United States. The District of Columbia, Puerto Rico and the other territories are not accepted.",
+  "normalization": { "stripLeadingArticles": false },
+  "abbreviationPolicy": "Two-letter USPS postal abbreviations (CA, NY, TX, ...) are accepted as aliases, with or without periods (N.Y.), because they are universally used and unambiguous within the 50 states. No other abbreviations.",
+  "ambiguityPolicy": "'Washington' means Washington State here (the District of Columbia is out of scope), so it is a plain display name, not ambiguous. 'Virginia' alone is the exact name of Virginia. 'Carolina' and 'Dakota' alone are ambiguous and go under ambiguousAliases with a hint.",
+  "expectedAnswerCount": 50,
+  "typoExclusions": ["Californium"],
+  "sources": [
+    {
+      "title": "USPS Publication 28, Appendix B: Two-Letter State and Possession Abbreviations",
+      "url": "https://pe.usps.com/text/pub28/28apb.htm",
+      "accessed": "2026-12-10",
+      "note": "Authority for the 50 state names and their two-letter postal abbreviations. The same table also lists DC, the possessions and the military 'states' (AA, AE, AP); those are outside this question's scope and are deliberately not aliases."
+    },
+    {
+      "title": "U.S. Census Bureau: Gazetteer Files (National States file)",
+      "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+      "accessed": "2026-12-10",
+      "note": "Gazetteer index page; the National States file it links to covers the 50 states plus the District of Columbia and Puerto Rico. Used to confirm the membership of the set."
+    },
+    {
+      "title": "Wikipedia: List of capitals in the United States (state capitals table)",
+      "url": "https://en.wikipedia.org/wiki/List_of_capitals_in_the_United_States",
+      "accessed": "2026-12-10",
+      "note": "Used to check the capital city given in each answer's note."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-10",
+    "reviewedBy": "Offbeat content pipeline (model author + independent fact-check and alias/tier reviews); human spot-check pending",
+    "notes": "Review pass (2026-12-10) added the dotted postal codes of the ten two-word states (N.Y., N.J., ...), 'New York State' and the okina spelling 'Hawai\u02bbi' as aliases, moved Mississippi from obscure to uncommon, and retitled the Census source to the Gazetteer page it actually links to; membership (50 states), postal codes and capitals were verified against USPS Publication 28 Appendix B and two independent capital lists. Spot-check first: the tier calls (Georgia and Ohio in familiar, Mississippi in uncommon, Wyoming, the Dakotas and Delaware as exceptional) and the two name aliases that go beyond the brief's list ('New York State', 'Hawai\u02bbi')."
+  },
+  "answers": [
+    {
+      "id": "alabama",
+      "displayName": "Alabama",
+      "aliases": ["AL"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code AL, capital Montgomery"
+    },
+    {
+      "id": "alaska",
+      "displayName": "Alaska",
+      "aliases": ["AK"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code AK, capital Juneau"
+    },
+    {
+      "id": "arizona",
+      "displayName": "Arizona",
+      "aliases": ["AZ"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code AZ, capital Phoenix"
+    },
+    {
+      "id": "arkansas",
+      "displayName": "Arkansas",
+      "aliases": ["AR"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code AR, capital Little Rock"
+    },
+    {
+      "id": "california",
+      "displayName": "California",
+      "aliases": ["CA"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code CA, capital Sacramento"
+    },
+    {
+      "id": "colorado",
+      "displayName": "Colorado",
+      "aliases": ["CO"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code CO, capital Denver"
+    },
+    {
+      "id": "connecticut",
+      "displayName": "Connecticut",
+      "aliases": ["CT"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code CT, capital Hartford"
+    },
+    {
+      "id": "delaware",
+      "displayName": "Delaware",
+      "aliases": ["DE"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "postal code DE, capital Dover"
+    },
+    {
+      "id": "florida",
+      "displayName": "Florida",
+      "aliases": ["FL"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code FL, capital Tallahassee"
+    },
+    {
+      "id": "georgia",
+      "displayName": "Georgia",
+      "aliases": ["GA"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code GA, capital Atlanta"
+    },
+    {
+      "id": "hawaii",
+      "displayName": "Hawaii",
+      "aliases": ["HI", "Hawai\u02bbi"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code HI, capital Honolulu"
+    },
+    {
+      "id": "idaho",
+      "displayName": "Idaho",
+      "aliases": ["ID"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code ID, capital Boise"
+    },
+    {
+      "id": "illinois",
+      "displayName": "Illinois",
+      "aliases": ["IL"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code IL, capital Springfield"
+    },
+    {
+      "id": "indiana",
+      "displayName": "Indiana",
+      "aliases": ["IN"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code IN, capital Indianapolis"
+    },
+    {
+      "id": "iowa",
+      "displayName": "Iowa",
+      "aliases": ["IA"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code IA, capital Des Moines"
+    },
+    {
+      "id": "kansas",
+      "displayName": "Kansas",
+      "aliases": ["KS"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code KS, capital Topeka"
+    },
+    {
+      "id": "kentucky",
+      "displayName": "Kentucky",
+      "aliases": ["KY"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code KY, capital Frankfort"
+    },
+    {
+      "id": "louisiana",
+      "displayName": "Louisiana",
+      "aliases": ["LA"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code LA, capital Baton Rouge"
+    },
+    {
+      "id": "maine",
+      "displayName": "Maine",
+      "aliases": ["ME"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code ME, capital Augusta"
+    },
+    {
+      "id": "maryland",
+      "displayName": "Maryland",
+      "aliases": ["MD"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code MD, capital Annapolis"
+    },
+    {
+      "id": "massachusetts",
+      "displayName": "Massachusetts",
+      "aliases": ["MA"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code MA, capital Boston"
+    },
+    {
+      "id": "michigan",
+      "displayName": "Michigan",
+      "aliases": ["MI"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code MI, capital Lansing"
+    },
+    {
+      "id": "minnesota",
+      "displayName": "Minnesota",
+      "aliases": ["MN"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code MN, capital Saint Paul"
+    },
+    {
+      "id": "mississippi",
+      "displayName": "Mississippi",
+      "aliases": ["MS"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code MS, capital Jackson"
+    },
+    {
+      "id": "missouri",
+      "displayName": "Missouri",
+      "aliases": ["MO"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code MO, capital Jefferson City"
+    },
+    {
+      "id": "montana",
+      "displayName": "Montana",
+      "aliases": ["MT"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code MT, capital Helena"
+    },
+    {
+      "id": "nebraska",
+      "displayName": "Nebraska",
+      "aliases": ["NE"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code NE, capital Lincoln"
+    },
+    {
+      "id": "nevada",
+      "displayName": "Nevada",
+      "aliases": ["NV"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code NV, capital Carson City"
+    },
+    {
+      "id": "new-hampshire",
+      "displayName": "New Hampshire",
+      "aliases": ["NH", "N.H."],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code NH, capital Concord"
+    },
+    {
+      "id": "new-jersey",
+      "displayName": "New Jersey",
+      "aliases": ["NJ", "N.J."],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code NJ, capital Trenton"
+    },
+    {
+      "id": "new-mexico",
+      "displayName": "New Mexico",
+      "aliases": ["NM", "N.M."],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code NM, capital Santa Fe"
+    },
+    {
+      "id": "new-york",
+      "displayName": "New York",
+      "aliases": ["NY", "N.Y.", "New York State"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code NY, capital Albany"
+    },
+    {
+      "id": "north-carolina",
+      "displayName": "North Carolina",
+      "aliases": ["NC", "N.C."],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code NC, capital Raleigh"
+    },
+    {
+      "id": "north-dakota",
+      "displayName": "North Dakota",
+      "aliases": ["ND", "N.D."],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "postal code ND, capital Bismarck"
+    },
+    {
+      "id": "ohio",
+      "displayName": "Ohio",
+      "aliases": ["OH"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code OH, capital Columbus"
+    },
+    {
+      "id": "oklahoma",
+      "displayName": "Oklahoma",
+      "aliases": ["OK"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code OK, capital Oklahoma City"
+    },
+    {
+      "id": "oregon",
+      "displayName": "Oregon",
+      "aliases": ["OR"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code OR, capital Salem"
+    },
+    {
+      "id": "pennsylvania",
+      "displayName": "Pennsylvania",
+      "aliases": ["PA"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code PA, capital Harrisburg"
+    },
+    {
+      "id": "rhode-island",
+      "displayName": "Rhode Island",
+      "aliases": ["RI", "R.I."],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code RI, capital Providence"
+    },
+    {
+      "id": "south-carolina",
+      "displayName": "South Carolina",
+      "aliases": ["SC", "S.C."],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code SC, capital Columbia"
+    },
+    {
+      "id": "south-dakota",
+      "displayName": "South Dakota",
+      "aliases": ["SD", "S.D."],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "postal code SD, capital Pierre"
+    },
+    {
+      "id": "tennessee",
+      "displayName": "Tennessee",
+      "aliases": ["TN"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code TN, capital Nashville"
+    },
+    {
+      "id": "texas",
+      "displayName": "Texas",
+      "aliases": ["TX"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code TX, capital Austin"
+    },
+    {
+      "id": "utah",
+      "displayName": "Utah",
+      "aliases": ["UT"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code UT, capital Salt Lake City"
+    },
+    {
+      "id": "vermont",
+      "displayName": "Vermont",
+      "aliases": ["VT"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code VT, capital Montpelier"
+    },
+    {
+      "id": "virginia",
+      "displayName": "Virginia",
+      "aliases": ["VA"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "postal code VA, capital Richmond"
+    },
+    {
+      "id": "washington",
+      "displayName": "Washington",
+      "aliases": ["WA", "Washington State"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "postal code WA, capital Olympia"
+    },
+    {
+      "id": "west-virginia",
+      "displayName": "West Virginia",
+      "aliases": ["WV", "W.V."],
+      "tier": "obscure",
+      "points": 75,
+      "note": "postal code WV, capital Charleston"
+    },
+    {
+      "id": "wisconsin",
+      "displayName": "Wisconsin",
+      "aliases": ["WI"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "postal code WI, capital Madison"
+    },
+    {
+      "id": "wyoming",
+      "displayName": "Wyoming",
+      "aliases": ["WY"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "postal code WY, capital Cheyenne"
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Carolina",
+      "answerIds": ["north-carolina", "south-carolina"],
+      "hint": "North Carolina or South Carolina? Say which one."
+    },
+    {
+      "alias": "Dakota",
+      "answerIds": ["north-dakota", "south-dakota"],
+      "hint": "North Dakota or South Dakota? Say which one."
+    }
+  ],
+  "notes": "Scope: exactly the 50 states, listed alphabetically. The District of Columbia, Puerto Rico, Guam, the U.S. Virgin Islands, American Samoa and the Northern Mariana Islands are out of scope, so their USPS codes (DC, PR, GU, VI, AS, MP) and the military codes (AA, AE, AP) are deliberately not aliases; a player who submits them sees 'Not in our answer bank'. Membership and postal codes were checked against USPS Publication 28 Appendix B on 2026-12-10 by the author and again by an independent fact-check; capitals against the Wikipedia state-capitals table and the states-and-territories table the same day. Aliases: each state's USPS postal code; for the ten two-word states also the dotted form (N.Y., N.J., N.M., N.H., N.C., N.D., S.C., S.D., R.I., W.V.), because the normalizer turns a period into a space, so 'N.Y.' becomes 'n y' and is not covered by 'NY', whereas 'Pa.' or 'Ky.' already normalize to the plain code; 'Washington State' (per the brief) and 'New York State' (same reasoning: the standard form for telling the state from the District or the city; 'Washington (state)' and 'New York (state)' share these keys); and 'Hawai\u02bbi' spelled with the Hawaiian okina (U+02BB, written as a JSON escape), which is not in the normalizer's apostrophe set and would otherwise normalize to 'hawai i' (ASCII and typographic apostrophes already normalize to 'hawaii', so they need no alias). Several postal codes are also English words (IN, OR, ME, OK, OH, HI, ID); they are accepted because the abbreviation policy admits every postal code. Seven codes are also the first two letters of a different state's name (AL/Alaska, AR/Arizona, CO/Connecticut, MA/Maine and Maryland, MI/Minnesota, Mississippi and Missouri, MO/Montana, NE/Nevada and the five New- states), so a submit after two letters scores the code's state; this is inherent to the postal-code policy, not a defect. Deliberately absent: nicknames and informal short forms (Golden State, Cali, Jersey, Mass, Penn, Vegas), 'State of ...' forms, AP-style abbreviations (W.Va., Calif., Mass.), directional short forms (N. Carolina, S. Dakota, W. Virginia) and tolerated misspellings (Conneticut, Massachusets): the policy is postal codes only, and typo correction handles small misspellings. 'Washington' resolves to the state because DC is out of scope; 'Virginia' and 'West Virginia' are distinct keys so there is no collision. 'Carolina' and 'Dakota' are the only ambiguous terms (the plurals 'Carolinas'/'Dakotas' are not listed). Tiers follow the brief's bands: familiar = the brief's four plus Alaska, Hawaii, Georgia, Ohio and Washington (promoted from the brief's less-obvious list to reach the 8-10 band; Sporcle's name-all-50 data puts Washington and Alaska among the ten most-remembered states, Georgia and Ohio are the softest calls); North Carolina, Tennessee and Louisiana were promoted from the brief's uncommon list to less-obvious to keep that band at 12-15; Mississippi was moved from the brief's obscure list to uncommon at review because its name is better remembered than most of the uncommon tier (it is outside Sporcle's ten most-forgotten states, which include Missouri, Minnesota, Nebraska, Wisconsin, Maryland, Iowa and Indiana; CBS Chicago report on Sporcle's US States quiz, 2014); exceptional keeps the brief's four (Wyoming, North Dakota, South Dakota, Delaware) even though that enumeration data ranks the Dakotas among the most-remembered (they come as a pair) and Missouri as the most-forgotten, because a 25-second single-answer prompt rewards first-mention salience rather than enumeration recall; recorded play frequencies should settle it. Minnesota's capital is written 'Saint Paul' (the city's official spelling; often 'St. Paul')."
+}

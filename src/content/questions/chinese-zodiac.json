@@ -1,0 +1,125 @@
+{
+  "id": "chinese-zodiac",
+  "version": 2,
+  "prompt": "Name a Chinese zodiac animal.",
+  "scope": "One of the twelve animals in the traditional Chinese zodiac cycle. Regional replacements such as the Cat in the Vietnamese zodiac fall outside this set.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Use full animal names.",
+  "ambiguityPolicy": "Goat, Sheep and Ram are translations of the same sign.",
+  "expectedAnswerCount": 12,
+  "sources": [
+    {
+      "title": "Wake Forest University, Lam Museum of Anthropology, The Chinese Zodiac",
+      "url": "https://lammuseum.wfu.edu/education/teachers/chinese-new-year/the-chinese-zodiac/",
+      "accessed": "2026-12-11",
+      "note": "The twelve signs in cycle order."
+    },
+    {
+      "title": "University of Michigan Museum of Art, Animals of the Zodiac",
+      "url": "https://umma.umich.edu/objects/animals-of-the-zodiac-one-of-pair-2003-1-383-1/",
+      "accessed": "2026-12-11",
+      "note": "Alternate animal names include Mouse, Hare, Serpent, Chicken and Boar."
+    },
+    {
+      "title": "China Culture, So, is it the Year of the Ram, Sheep or Goat?",
+      "url": "https://en.chinaculture.org/2015-02/13/content_600182.htm",
+      "accessed": "2026-12-11",
+      "note": "The three English names for the eighth sign."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "All 12 signs checked. Review the accepted translations for Ox, Goat and Rooster."
+  },
+  "typoExclusions": ["moose", "donkey"],
+  "answers": [
+    {
+      "id": "rat",
+      "displayName": "Rat",
+      "aliases": ["Mouse"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "ox",
+      "displayName": "Ox",
+      "aliases": ["Cow", "Bull"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "tiger",
+      "displayName": "Tiger",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "rabbit",
+      "displayName": "Rabbit",
+      "aliases": ["Hare"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "dragon",
+      "displayName": "Dragon",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "snake",
+      "displayName": "Snake",
+      "aliases": ["Serpent"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "horse",
+      "displayName": "Horse",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "goat",
+      "displayName": "Goat",
+      "aliases": ["Sheep", "Ram"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "monkey",
+      "displayName": "Monkey",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "rooster",
+      "displayName": "Rooster",
+      "aliases": ["Chicken", "Cock"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "dog",
+      "displayName": "Dog",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "pig",
+      "displayName": "Pig",
+      "aliases": ["Boar", "Wild Boar"],
+      "tier": "obscure",
+      "points": 75
+    }
+  ],
+  "notes": "Cycle order starts with the Rat. The tiers estimate spontaneous recall across the whole cycle, independent of the current year."
+}

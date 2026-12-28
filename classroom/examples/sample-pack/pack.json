@@ -1,0 +1,6 @@
+{
+  "title": "Sample Math Pack",
+  "date": "2026-12-14",
+  "lessons": ["shapes-and-angles.txt", "measurement.txt"],
+  "review": { "title": "Mixed review" }
+}

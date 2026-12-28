@@ -1,0 +1,145 @@
+{
+  "id": "beatles-albums",
+  "version": 1,
+  "prompt": "Name a Beatles studio album.",
+  "scope": "The 13 studio albums in the Beatles' official catalogue from Please Please Me (1963) through Let It Be (1970), including Magical Mystery Tour and Yellow Submarine. Other regional releases, compilations, live albums and solo records are excluded.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Accept Sgt. Pepper, Yellow Sub, the White Album, Rd for Road and fan initials PPM, WTB, AHDN, BFS, SPLHCB, MMT and LIB. Exclude two-letter initials.",
+  "ambiguityPolicy": "The Beatles, the White Album and self-titled all mean the 1968 double album.",
+  "expectedAnswerCount": 13,
+  "sources": [
+    {
+      "title": "Studio Albums — The Beatles Official UK Store",
+      "url": "https://ukstore.thebeatles.com/collections/studio-albums",
+      "accessed": "2026-12-11",
+      "note": "The band's studio album collection identifies all 13 titles, including Magical Mystery Tour and the White Album."
+    },
+    {
+      "title": "Albums — The Beatles",
+      "url": "https://www.thebeatles.com/albums",
+      "accessed": "2026-12-11",
+      "note": "The first 13 entries give the original titles and release dates."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Verified the 13 core titles against the official catalogue. Check fan initials and the relative difficulty of the two early albums."
+  },
+  "typoAliases": [
+    "Sargent Pepper",
+    "Sargent Pepper's",
+    "Sargent Pepper's Lonely Hearts Club Band",
+    "Abby Road",
+    "Abby Rd"
+  ],
+  "answers": [
+    {
+      "id": "please-please-me",
+      "displayName": "Please Please Me",
+      "aliases": ["PPM"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1963"
+    },
+    {
+      "id": "with-the-beatles",
+      "displayName": "With the Beatles",
+      "aliases": ["With Beatles", "WTB"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "1963"
+    },
+    {
+      "id": "hard-days-night",
+      "displayName": "A Hard Day's Night",
+      "aliases": ["Hard Day Night", "AHDN"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "1964"
+    },
+    {
+      "id": "beatles-for-sale",
+      "displayName": "Beatles for Sale",
+      "aliases": ["Beatles 4 Sale", "BFS"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "1964"
+    },
+    {
+      "id": "help",
+      "displayName": "Help!",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "1965"
+    },
+    {
+      "id": "rubber-soul",
+      "displayName": "Rubber Soul",
+      "aliases": ["RubberSoul"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1965"
+    },
+    {
+      "id": "revolver",
+      "displayName": "Revolver",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "1966"
+    },
+    {
+      "id": "sgt-peppers",
+      "displayName": "Sgt. Pepper's Lonely Hearts Club Band",
+      "aliases": ["Sgt Pepper", "Sgt Pepper's", "Sergeant Pepper", "Sergeant Pepper's", "Sargent Pepper", "Sargent Pepper's", "Sgt Pepper's Lonely Hearts Club", "Sergeant Pepper's Lonely Hearts Club", "Sgt Pepper Lonely Hearts Club Band", "Sergeant Pepper Lonely Hearts Club Band", "Sergeant Pepper's Lonely Hearts Club Band", "Sargent Pepper's Lonely Hearts Club Band", "Lonely Hearts Club Band", "SPLHCB"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1967"
+    },
+    {
+      "id": "magical-mystery-tour",
+      "displayName": "Magical Mystery Tour",
+      "aliases": ["MMT"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "1967"
+    },
+    {
+      "id": "the-beatles",
+      "displayName": "The Beatles",
+      "aliases": ["The White Album", "The Beatles (White Album)", "The Beatles (The White Album)", "White Album by The Beatles", "Self-titled", "Selftitled", "The Beatles Self-Titled", "The Beatles Self-Titled Album", "Self-Titled Album"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1968"
+    },
+    {
+      "id": "yellow-submarine",
+      "displayName": "Yellow Submarine",
+      "aliases": ["Yellow Sub"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "1969"
+    },
+    {
+      "id": "abbey-road",
+      "displayName": "Abbey Road",
+      "aliases": ["Abbey Rd", "Abby Road", "Abby Rd", "AbbeyRoad"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1969"
+    },
+    {
+      "id": "let-it-be",
+      "displayName": "Let It Be",
+      "aliases": ["LIB"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1970"
+    }
+  ],
+  "ambiguousAliases": []
+}

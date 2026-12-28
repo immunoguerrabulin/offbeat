@@ -1,0 +1,292 @@
+{
+  "id": "nba-teams",
+  "version": 2,
+  "prompt": "Name a 2026–27 NBA team.",
+  "scope": "Any of the 30 NBA teams listed for 2026–27. Current full names, nicknames and unambiguous team locations count. Former names and teams from other leagues are outside the set.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Accept NBA guide codes, short forms like Cavs, Mavs and Sixers, and dotted forms of LA and NY.",
+  "ambiguityPolicy": "Los Angeles and New York City each need a team name. Brooklyn and Golden State each identify one team.",
+  "expectedAnswerCount": 30,
+  "sources": [
+    {
+      "title": "National Basketball Association, NBA Teams & Rosters",
+      "url": "https://www.nba.com/teams",
+      "accessed": "2026-12-11",
+      "note": "The league directory lists the 30 current teams in six divisions, including LA Clippers and Los Angeles Lakers."
+    },
+    {
+      "title": "National Basketball Association, 2026–27 NBA Guide",
+      "url": "https://cdn.nba.com/manage/2026/10/2026-27-NBA-Guide_v2.pdf#page=6",
+      "accessed": "2026-12-11",
+      "note": "The team matrix on page 6 supplies the three-letter codes."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Checked all 30 teams and codes. Review nickname aliases and the two New York and Los Angeles markets."
+  },
+  "typoExclusions": ["Packers", "Wings", "Ducks", "Bills"],
+  "answers": [
+    {
+      "id": "atlanta-hawks",
+      "displayName": "Atlanta Hawks",
+      "aliases": ["Hawks", "Atlanta", "ATL"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "boston-celtics",
+      "displayName": "Boston Celtics",
+      "aliases": ["Celtics", "Boston", "BOS"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "brooklyn-nets",
+      "displayName": "Brooklyn Nets",
+      "aliases": ["Nets", "Brooklyn", "BKN"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "charlotte-hornets",
+      "displayName": "Charlotte Hornets",
+      "aliases": ["Hornets", "Charlotte", "CHA"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "chicago-bulls",
+      "displayName": "Chicago Bulls",
+      "aliases": ["Bulls", "Chicago", "CHI"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "cleveland-cavaliers",
+      "displayName": "Cleveland Cavaliers",
+      "aliases": ["Cavaliers", "Cavs", "Cleveland Cavs", "Cleveland", "CLE"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "dallas-mavericks",
+      "displayName": "Dallas Mavericks",
+      "aliases": ["Mavericks", "Mavs", "Dallas Mavs", "Dallas", "DAL"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "denver-nuggets",
+      "displayName": "Denver Nuggets",
+      "aliases": ["Nuggets", "Denver", "DEN"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "detroit-pistons",
+      "displayName": "Detroit Pistons",
+      "aliases": ["Pistons", "Detroit", "DET"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "golden-state-warriors",
+      "displayName": "Golden State Warriors",
+      "aliases": ["Warriors", "Golden State", "GSW", "GS Warriors", "Dubs", "Golden State Dubs"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "houston-rockets",
+      "displayName": "Houston Rockets",
+      "aliases": ["Rockets", "Houston", "HOU"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "indiana-pacers",
+      "displayName": "Indiana Pacers",
+      "aliases": ["Pacers", "Indiana", "IND"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "la-clippers",
+      "displayName": "LA Clippers",
+      "aliases": ["Clippers", "Los Angeles Clippers", "L.A. Clippers", "LAC"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "los-angeles-lakers",
+      "displayName": "Los Angeles Lakers",
+      "aliases": ["Lakers", "LA Lakers", "L.A. Lakers", "LAL"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "memphis-grizzlies",
+      "displayName": "Memphis Grizzlies",
+      "aliases": ["Grizzlies", "Grizz", "Memphis Grizz", "Memphis", "MEM", "Griz", "Memphis Griz"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "miami-heat",
+      "displayName": "Miami Heat",
+      "aliases": ["Heat", "Miami", "MIA"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "milwaukee-bucks",
+      "displayName": "Milwaukee Bucks",
+      "aliases": ["Bucks", "Milwaukee", "MIL"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "minnesota-timberwolves",
+      "displayName": "Minnesota Timberwolves",
+      "aliases": ["Timberwolves", "Timber Wolves", "Minnesota Timber Wolves", "Wolves", "Minnesota Wolves", "T-Wolves", "TWolves", "Minnesota", "MIN", "Minnesota T-Wolves", "Minnesota TWolves"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "new-orleans-pelicans",
+      "displayName": "New Orleans Pelicans",
+      "aliases": ["Pelicans", "Pels", "New Orleans Pels", "New Orleans", "NOP", "NOLA Pelicans", "NOLA"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "new-york-knicks",
+      "displayName": "New York Knicks",
+      "aliases": ["Knicks", "New York Knickerbockers", "Knickerbockers", "NY Knicks", "N.Y. Knicks", "NYK"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "oklahoma-city-thunder",
+      "displayName": "Oklahoma City Thunder",
+      "aliases": ["Thunder", "Oklahoma City", "OKC", "O.K.C.", "OKC Thunder", "O.K.C. Thunder"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "orlando-magic",
+      "displayName": "Orlando Magic",
+      "aliases": ["Magic", "Orlando", "ORL"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "philadelphia-76ers",
+      "displayName": "Philadelphia 76ers",
+      "aliases": ["76ers", "76 ers", "Sixers", "Philadelphia Sixers", "Philadelphia 76 ers", "Seventy Sixers", "Philadelphia Seventy Sixers", "Philly Sixers", "Philly 76ers", "Philadelphia", "Philly", "PHI", "Philly 76 ers"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "phoenix-suns",
+      "displayName": "Phoenix Suns",
+      "aliases": ["Suns", "Phoenix", "PHX"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "portland-trail-blazers",
+      "displayName": "Portland Trail Blazers",
+      "aliases": ["Trail Blazers", "Trailblazers", "Portland Trailblazers", "Blazers", "Portland Blazers", "Portland", "POR"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "sacramento-kings",
+      "displayName": "Sacramento Kings",
+      "aliases": ["Kings", "Sacramento", "SAC"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "san-antonio-spurs",
+      "displayName": "San Antonio Spurs",
+      "aliases": ["Spurs", "San Antonio", "SAS", "SA Spurs", "S.A. Spurs"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "toronto-raptors",
+      "displayName": "Toronto Raptors",
+      "aliases": ["Raptors", "Raps", "Toronto Raps", "Toronto", "TOR"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "utah-jazz",
+      "displayName": "Utah Jazz",
+      "aliases": ["Jazz", "Utah", "UTA"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "washington-wizards",
+      "displayName": "Washington Wizards",
+      "aliases": ["Wizards", "Washington", "Washington DC", "Washington D.C.", "Washington DC Wizards", "Washington D.C. Wizards", "DC Wizards", "D.C. Wizards", "WAS"],
+      "tier": "exceptional",
+      "points": 100
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Los Angeles",
+      "answerIds": ["los-angeles-lakers", "la-clippers"],
+      "hint": "Which Los Angeles team? Add the team nickname."
+    },
+    {
+      "alias": "LA",
+      "answerIds": ["los-angeles-lakers", "la-clippers"],
+      "hint": "Which Los Angeles team? Add the team nickname."
+    },
+    {
+      "alias": "L.A.",
+      "answerIds": ["los-angeles-lakers", "la-clippers"],
+      "hint": "Which Los Angeles team? Add the team nickname."
+    },
+    {
+      "alias": "New York",
+      "answerIds": ["new-york-knicks", "brooklyn-nets"],
+      "hint": "Which New York team? Add the team nickname."
+    },
+    {
+      "alias": "New York City",
+      "answerIds": ["new-york-knicks", "brooklyn-nets"],
+      "hint": "Which New York team? Add the team nickname."
+    },
+    {
+      "alias": "NY",
+      "answerIds": ["new-york-knicks", "brooklyn-nets"],
+      "hint": "Which New York team? Add the team nickname."
+    },
+    {
+      "alias": "N.Y.",
+      "answerIds": ["new-york-knicks", "brooklyn-nets"],
+      "hint": "Which New York team? Add the team nickname."
+    },
+    {
+      "alias": "NYC",
+      "answerIds": ["new-york-knicks", "brooklyn-nets"],
+      "hint": "Which New York team? Add the team nickname."
+    },
+    {
+      "alias": "N.Y.C.",
+      "answerIds": ["new-york-knicks", "brooklyn-nets"],
+      "hint": "Which New York team? Add the team nickname."
+    }
+  ],
+  "notes": "Names and codes are a snapshot for 2026–27. A bare city means a team’s listed market, with hints for shared cities. The Clippers and Lakers share the Los Angeles market, and the Nets and Knicks both play in New York City. Recheck the roster before changing the season."
+}

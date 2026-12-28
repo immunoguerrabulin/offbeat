@@ -1,0 +1,201 @@
+{
+  "id": "greek-alphabet",
+  "version": 1,
+  "prompt": "Spell out a Greek letter in English.",
+  "scope": "The English names of the 24 letters of the standard Greek alphabet, from Alpha to Omega. Historical letters such as digamma fall outside this set.",
+  "normalization": { "stripLeadingArticles": false },
+  "abbreviationPolicy": "Spell out names in Latin script. Mu, Nu, Xi and Pi are full names.",
+  "ambiguityPolicy": "Both lowercase forms of Sigma share a name.",
+  "expectedAnswerCount": 24,
+  "sources": [
+    {
+      "title": "The Open University, Getting started on ancient Greek, Session 1, Table 1",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=157788&section=_unit2.1",
+      "accessed": "2026-12-11"
+    },
+    {
+      "title": "University of North Alabama, Greek Alphabet chart, Fraternity and Sorority Life Handbook, p. 30",
+      "url": "https://www.una.edu/fsl/docs/handbooks/fsl-handbook-2024.pdf#page=30",
+      "accessed": "2026-12-11"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Checked all 24 English letter names. Review alternate transliterations."
+  },
+  "typoExclusions": ["stigma", "koppa"],
+  "answers": [
+    {
+      "id": "alpha",
+      "displayName": "Alpha",
+      "aliases": ["Alfa"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "beta",
+      "displayName": "Beta",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "gamma",
+      "displayName": "Gamma",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "delta",
+      "displayName": "Delta",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "epsilon",
+      "displayName": "Epsilon",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "zeta",
+      "displayName": "Zeta",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "eta",
+      "displayName": "Eta",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "theta",
+      "displayName": "Theta",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "iota",
+      "displayName": "Iota",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "kappa",
+      "displayName": "Kappa",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "lambda",
+      "displayName": "Lambda",
+      "aliases": ["Lamda"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "mu",
+      "displayName": "Mu",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "nu",
+      "displayName": "Nu",
+      "aliases": [],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "xi",
+      "displayName": "Xi",
+      "aliases": ["Ksi"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "omicron",
+      "displayName": "Omicron",
+      "aliases": ["Omikron"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "pi",
+      "displayName": "Pi",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "rho",
+      "displayName": "Rho",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "sigma",
+      "displayName": "Sigma",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "tau",
+      "displayName": "Tau",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "upsilon",
+      "displayName": "Upsilon",
+      "aliases": ["Ypsilon", "Ipsilon"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "phi",
+      "displayName": "Phi",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "chi",
+      "displayName": "Chi",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "psi",
+      "displayName": "Psi",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "omega",
+      "displayName": "Omega",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    }
+  ],
+  "notes": "The prompt asks for the English name because the game matches Latin characters. A few common transliterations are also accepted. The opening letters, Pi and Omega are likely first responses."
+}

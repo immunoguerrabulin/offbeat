@@ -1,0 +1,229 @@
+{
+  "id": "eu-members",
+  "version": 1,
+  "prompt": "Name an EU member country in 2026.",
+  "scope": "The 27 member countries of the European Union on 11 December 2026. Membership in the euro area or Schengen area alone does not qualify.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Use country names. Exclude codes, domains and abbreviations.",
+  "ambiguityPolicy": "Ireland means the Republic of Ireland. Holland counts for the Netherlands. Czechoslovakia cannot identify either successor.",
+  "expectedAnswerCount": 27,
+  "sources": [
+    {
+      "title": "European Union, EU countries (Austria to Netherlands)",
+      "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+      "accessed": "2026-12-11"
+    },
+    {
+      "title": "European Union, EU countries (Poland to Sweden)",
+      "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_en?page=1",
+      "accessed": "2026-12-11"
+    },
+    {
+      "title": "Eurostat, Glossary: EU enlargements",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:EU_enlargements",
+      "accessed": "2026-12-27",
+      "note": "Membership over time: the EU-27 since 1 February 2020."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "All 27 current members checked. Review the local name variants and update after any membership change."
+  },
+  "typoExclusions": ["Iceland", "Republic of Iceland"],
+  "answers": [
+    {
+      "id": "austria",
+      "displayName": "Austria",
+      "aliases": ["Republic of Austria", "Österreich", "Oesterreich"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "belgium",
+      "displayName": "Belgium",
+      "aliases": ["Kingdom of Belgium", "Belgique", "België", "Belgien"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "bulgaria",
+      "displayName": "Bulgaria",
+      "aliases": ["Republic of Bulgaria", "Balgariya", "Bulgarija"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "croatia",
+      "displayName": "Croatia",
+      "aliases": ["Republic of Croatia", "Hrvatska"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "cyprus",
+      "displayName": "Cyprus",
+      "aliases": ["Republic of Cyprus", "Kypros", "Kibris", "Kıbrıs"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "czechia",
+      "displayName": "Czechia",
+      "aliases": ["Czech Republic", "Česko", "Česká republika"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "denmark",
+      "displayName": "Denmark",
+      "aliases": ["Kingdom of Denmark", "Danmark"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "estonia",
+      "displayName": "Estonia",
+      "aliases": ["Republic of Estonia", "Eesti"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "finland",
+      "displayName": "Finland",
+      "aliases": ["Republic of Finland", "Suomi"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "france",
+      "displayName": "France",
+      "aliases": ["French Republic"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "germany",
+      "displayName": "Germany",
+      "aliases": ["Federal Republic of Germany", "Deutschland"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "greece",
+      "displayName": "Greece",
+      "aliases": ["Hellenic Republic", "Hellas", "Elláda"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "hungary",
+      "displayName": "Hungary",
+      "aliases": ["Magyarország"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "ireland",
+      "displayName": "Ireland",
+      "aliases": ["Republic of Ireland", "Éire"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "italy",
+      "displayName": "Italy",
+      "aliases": ["Italian Republic", "Italia"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "latvia",
+      "displayName": "Latvia",
+      "aliases": ["Republic of Latvia", "Latvija"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "lithuania",
+      "displayName": "Lithuania",
+      "aliases": ["Republic of Lithuania", "Lietuva"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "luxembourg",
+      "displayName": "Luxembourg",
+      "aliases": ["Grand Duchy of Luxembourg", "Luxemburg", "Lëtzebuerg"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "malta",
+      "displayName": "Malta",
+      "aliases": ["Republic of Malta"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "netherlands",
+      "displayName": "Netherlands",
+      "aliases": ["Kingdom of the Netherlands", "Holland", "Nederland"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "poland",
+      "displayName": "Poland",
+      "aliases": ["Republic of Poland", "Polska"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "portugal",
+      "displayName": "Portugal",
+      "aliases": ["Portuguese Republic"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "romania",
+      "displayName": "Romania",
+      "aliases": ["Rumania", "Roumania"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "slovakia",
+      "displayName": "Slovakia",
+      "aliases": ["Slovak Republic", "Slovensko"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "slovenia",
+      "displayName": "Slovenia",
+      "aliases": ["Republic of Slovenia", "Slovenija"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "spain",
+      "displayName": "Spain",
+      "aliases": ["Kingdom of Spain", "España"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "sweden",
+      "displayName": "Sweden",
+      "aliases": ["Kingdom of Sweden", "Sverige"],
+      "tier": "less-obvious",
+      "points": 30
+    }
+  ],
+  "ambiguousAliases": [],
+  "notes": "This is a dated snapshot. The United Kingdom and candidate countries are outside the set. The bank includes English long forms and common local names in Latin script. A leading article is optional, including in “the Netherlands”."
+}

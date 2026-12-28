@@ -1,0 +1,1028 @@
+{
+  "id": "chemical-elements",
+  "version": 2,
+  "prompt": "Name a chemical element.",
+  "scope": "Any of the 118 chemical elements with IUPAC-approved names, from hydrogen (Z = 1) to oganesson (Z = 118).",
+  "normalization": { "stripLeadingArticles": false },
+  "abbreviationPolicy": "Element symbols (H, He, ... Og) are accepted as aliases: they are the standard short form and chemists use them as names. Matching is case-insensitive after normalization. No other abbreviations.",
+  "ambiguityPolicy": "No genuinely ambiguous terms are expected. If one appears (a word that is a name or symbol of two elements), list it under ambiguousAliases.",
+  "expectedAnswerCount": 118,
+  "sources": [
+    {
+      "title": "IUPAC Periodic Table of the Elements",
+      "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "accessed": "2026-12-10",
+      "note": "Latest release dated 4 May 2022. The table itself is published as an image/PDF; element names and spellings were confirmed from IUPAC's text sources listed below."
+    },
+    {
+      "title": "Royal Society of Chemistry Periodic Table",
+      "url": "https://www.rsc.org/periodic-table",
+      "accessed": "2026-12-10",
+      "note": "This URL returned HTTP 403 to the authoring tools on the access date; the RSC periodic table was consulted at its own host, https://periodic-table.rsc.org/ (all 118 names and symbols; spellings aluminium, caesium, sulfur). Individual element pages checked for alternative names (mercury: 'quick silver')."
+    },
+    {
+      "title": "IUPAC announces the names of the elements 113, 115, 117, and 118",
+      "url": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
+      "accessed": "2026-12-10",
+      "note": "Nihonium (Nh), moscovium (Mc), tennessine (Ts), oganesson (Og); names approved 28 November 2016."
+    },
+    {
+      "title": "IUPAC CIAAW, Standard Atomic Weights (table of the 118 elements)",
+      "url": "https://www.ciaaw.org/atomic-weights.htm",
+      "accessed": "2026-12-10",
+      "note": "IUPAC commission text table: confirms all 118 names and the IUPAC spellings aluminium, caesium, sulfur."
+    },
+    {
+      "title": "Wikipedia: List of chemical elements",
+      "url": "https://en.wikipedia.org/wiki/List_of_chemical_elements",
+      "accessed": "2026-12-10",
+      "note": "Independent cross-check of names, symbols and atomic numbers."
+    },
+    {
+      "title": "Wikipedia: Systematic element name",
+      "url": "https://en.wikipedia.org/wiki/Systematic_element_name",
+      "accessed": "2026-12-10",
+      "note": "Former IUPAC systematic placeholder names of elements 104-118 (unnilquadium ... ununoctium)."
+    },
+    {
+      "title": "Wikipedia: Chemical symbol (symbols and names no longer used)",
+      "url": "https://en.wikipedia.org/wiki/Chemical_symbol",
+      "accessed": "2026-12-10",
+      "note": "Former names: columbium (niobium), wolfram (tungsten), glucinium (beryllium), niton (radon); and the disputed names hahnium, kurchatovium, joliotium, nielsbohrium that were deliberately excluded."
+    },
+    {
+      "title": "Wikipedia: Protactinium",
+      "url": "https://en.wikipedia.org/wiki/Protactinium",
+      "accessed": "2026-12-10",
+      "note": "The alternate form 'protoactinium' was used until IUPAC confirmed 'protactinium' in 1949."
+    },
+    {
+      "title": "Wikipedia: Lutetium",
+      "url": "https://en.wikipedia.org/wiki/Lutetium",
+      "accessed": "2026-12-10",
+      "note": "Urbain's original spelling 'lutecium' was used until IUPAC recommended 'lutetium' in 1949 (the French name, lutecium with an acute accent, normalizes to the same key)."
+    },
+    {
+      "title": "PubChem Periodic Table (machine-readable table)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "accessed": "2026-12-10",
+      "note": "Used programmatically to cross-check every atomic number and symbol in this file."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-10",
+    "reviewedBy": "Offbeat content pipeline (model author + independent fact-check and alias/tier reviews); human spot-check pending",
+    "notes": "Both reviews applied on 2026-12-10: aliases phosphorous, lutecium and rontgenium added; boron and argon returned to uncommon and zinc to less-obvious as the brief places them; vanadium moved to obscure and curium to uncommon (tiers now 13/20/29/35/21, every band met except exceptional, which the brief's own text forces to 21). Membership (all 118 IUPAC-named elements, symbols and atomic numbers) was confirmed independently by both reviewers against IUPAC, RSC, CIAAW, Wikipedia and PubChem. A human should spot-check first the judgment-call tiers: chromium and cobalt at less-obvious, the weak-hook uncommon placements (rhodium, osmium, francium, neptunium, americium, californium, curium), and whether the project wants frequent typos such as flourine accepted."
+  },
+  "typoExclusions": ["hahnium", "silicone", "chloride", "iodide", "fluoride", "bromide", "fluorite", "chlorite", "California", "Tennessee"],
+  "answers": [
+    {
+      "id": "hydrogen",
+      "displayName": "Hydrogen",
+      "aliases": ["H"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 1, symbol H"
+    },
+    {
+      "id": "helium",
+      "displayName": "Helium",
+      "aliases": ["He"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 2, symbol He"
+    },
+    {
+      "id": "lithium",
+      "displayName": "Lithium",
+      "aliases": ["Li"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 3, symbol Li"
+    },
+    {
+      "id": "beryllium",
+      "displayName": "Beryllium",
+      "aliases": ["glucinium", "glucinum", "Be"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 4, symbol Be"
+    },
+    {
+      "id": "boron",
+      "displayName": "Boron",
+      "aliases": ["B"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 5, symbol B"
+    },
+    {
+      "id": "carbon",
+      "displayName": "Carbon",
+      "aliases": ["C"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 6, symbol C"
+    },
+    {
+      "id": "nitrogen",
+      "displayName": "Nitrogen",
+      "aliases": ["N"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 7, symbol N"
+    },
+    {
+      "id": "oxygen",
+      "displayName": "Oxygen",
+      "aliases": ["O"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 8, symbol O"
+    },
+    {
+      "id": "fluorine",
+      "displayName": "Fluorine",
+      "aliases": ["F"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 9, symbol F"
+    },
+    {
+      "id": "neon",
+      "displayName": "Neon",
+      "aliases": ["Ne"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 10, symbol Ne"
+    },
+    {
+      "id": "sodium",
+      "displayName": "Sodium",
+      "aliases": ["Na"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 11, symbol Na"
+    },
+    {
+      "id": "magnesium",
+      "displayName": "Magnesium",
+      "aliases": ["Mg"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 12, symbol Mg"
+    },
+    {
+      "id": "aluminium",
+      "displayName": "Aluminium",
+      "aliases": ["aluminum", "Al"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 13, symbol Al"
+    },
+    {
+      "id": "silicon",
+      "displayName": "Silicon",
+      "aliases": ["Si"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 14, symbol Si"
+    },
+    {
+      "id": "phosphorus",
+      "displayName": "Phosphorus",
+      "aliases": ["phosphorous", "P"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 15, symbol P"
+    },
+    {
+      "id": "sulfur",
+      "displayName": "Sulfur",
+      "aliases": ["sulphur", "brimstone", "S"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 16, symbol S"
+    },
+    {
+      "id": "chlorine",
+      "displayName": "Chlorine",
+      "aliases": ["Cl"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 17, symbol Cl"
+    },
+    {
+      "id": "argon",
+      "displayName": "Argon",
+      "aliases": ["Ar"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 18, symbol Ar"
+    },
+    {
+      "id": "potassium",
+      "displayName": "Potassium",
+      "aliases": ["K"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 19, symbol K"
+    },
+    {
+      "id": "calcium",
+      "displayName": "Calcium",
+      "aliases": ["Ca"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 20, symbol Ca"
+    },
+    {
+      "id": "scandium",
+      "displayName": "Scandium",
+      "aliases": ["Sc"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 21, symbol Sc"
+    },
+    {
+      "id": "titanium",
+      "displayName": "Titanium",
+      "aliases": ["Ti"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 22, symbol Ti"
+    },
+    {
+      "id": "vanadium",
+      "displayName": "Vanadium",
+      "aliases": ["V"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 23, symbol V"
+    },
+    {
+      "id": "chromium",
+      "displayName": "Chromium",
+      "aliases": ["Cr"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 24, symbol Cr"
+    },
+    {
+      "id": "manganese",
+      "displayName": "Manganese",
+      "aliases": ["Mn"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 25, symbol Mn"
+    },
+    {
+      "id": "iron",
+      "displayName": "Iron",
+      "aliases": ["Fe"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 26, symbol Fe"
+    },
+    {
+      "id": "cobalt",
+      "displayName": "Cobalt",
+      "aliases": ["Co"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 27, symbol Co"
+    },
+    {
+      "id": "nickel",
+      "displayName": "Nickel",
+      "aliases": ["Ni"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 28, symbol Ni"
+    },
+    {
+      "id": "copper",
+      "displayName": "Copper",
+      "aliases": ["Cu"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 29, symbol Cu"
+    },
+    {
+      "id": "zinc",
+      "displayName": "Zinc",
+      "aliases": ["Zn"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 30, symbol Zn"
+    },
+    {
+      "id": "gallium",
+      "displayName": "Gallium",
+      "aliases": ["Ga"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 31, symbol Ga"
+    },
+    {
+      "id": "germanium",
+      "displayName": "Germanium",
+      "aliases": ["Ge"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 32, symbol Ge"
+    },
+    {
+      "id": "arsenic",
+      "displayName": "Arsenic",
+      "aliases": ["As"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 33, symbol As"
+    },
+    {
+      "id": "selenium",
+      "displayName": "Selenium",
+      "aliases": ["Se"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 34, symbol Se"
+    },
+    {
+      "id": "bromine",
+      "displayName": "Bromine",
+      "aliases": ["Br"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 35, symbol Br"
+    },
+    {
+      "id": "krypton",
+      "displayName": "Krypton",
+      "aliases": ["Kr"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 36, symbol Kr"
+    },
+    {
+      "id": "rubidium",
+      "displayName": "Rubidium",
+      "aliases": ["Rb"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 37, symbol Rb"
+    },
+    {
+      "id": "strontium",
+      "displayName": "Strontium",
+      "aliases": ["Sr"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 38, symbol Sr"
+    },
+    {
+      "id": "yttrium",
+      "displayName": "Yttrium",
+      "aliases": ["Y"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 39, symbol Y"
+    },
+    {
+      "id": "zirconium",
+      "displayName": "Zirconium",
+      "aliases": ["Zr"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 40, symbol Zr"
+    },
+    {
+      "id": "niobium",
+      "displayName": "Niobium",
+      "aliases": ["columbium", "Nb"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 41, symbol Nb"
+    },
+    {
+      "id": "molybdenum",
+      "displayName": "Molybdenum",
+      "aliases": ["Mo"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 42, symbol Mo"
+    },
+    {
+      "id": "technetium",
+      "displayName": "Technetium",
+      "aliases": ["Tc"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 43, symbol Tc"
+    },
+    {
+      "id": "ruthenium",
+      "displayName": "Ruthenium",
+      "aliases": ["Ru"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 44, symbol Ru"
+    },
+    {
+      "id": "rhodium",
+      "displayName": "Rhodium",
+      "aliases": ["Rh"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 45, symbol Rh"
+    },
+    {
+      "id": "palladium",
+      "displayName": "Palladium",
+      "aliases": ["Pd"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 46, symbol Pd"
+    },
+    {
+      "id": "silver",
+      "displayName": "Silver",
+      "aliases": ["Ag"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 47, symbol Ag"
+    },
+    {
+      "id": "cadmium",
+      "displayName": "Cadmium",
+      "aliases": ["Cd"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 48, symbol Cd"
+    },
+    {
+      "id": "indium",
+      "displayName": "Indium",
+      "aliases": ["In"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 49, symbol In"
+    },
+    {
+      "id": "tin",
+      "displayName": "Tin",
+      "aliases": ["Sn"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 50, symbol Sn"
+    },
+    {
+      "id": "antimony",
+      "displayName": "Antimony",
+      "aliases": ["Sb"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 51, symbol Sb"
+    },
+    {
+      "id": "tellurium",
+      "displayName": "Tellurium",
+      "aliases": ["Te"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 52, symbol Te"
+    },
+    {
+      "id": "iodine",
+      "displayName": "Iodine",
+      "aliases": ["I"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 53, symbol I"
+    },
+    {
+      "id": "xenon",
+      "displayName": "Xenon",
+      "aliases": ["Xe"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 54, symbol Xe"
+    },
+    {
+      "id": "caesium",
+      "displayName": "Caesium",
+      "aliases": ["cesium", "Cs"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 55, symbol Cs"
+    },
+    {
+      "id": "barium",
+      "displayName": "Barium",
+      "aliases": ["Ba"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 56, symbol Ba"
+    },
+    {
+      "id": "lanthanum",
+      "displayName": "Lanthanum",
+      "aliases": ["La"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 57, symbol La"
+    },
+    {
+      "id": "cerium",
+      "displayName": "Cerium",
+      "aliases": ["Ce"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 58, symbol Ce"
+    },
+    {
+      "id": "praseodymium",
+      "displayName": "Praseodymium",
+      "aliases": ["Pr"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 59, symbol Pr"
+    },
+    {
+      "id": "neodymium",
+      "displayName": "Neodymium",
+      "aliases": ["Nd"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 60, symbol Nd"
+    },
+    {
+      "id": "promethium",
+      "displayName": "Promethium",
+      "aliases": ["Pm"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 61, symbol Pm"
+    },
+    {
+      "id": "samarium",
+      "displayName": "Samarium",
+      "aliases": ["Sm"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 62, symbol Sm"
+    },
+    {
+      "id": "europium",
+      "displayName": "Europium",
+      "aliases": ["Eu"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 63, symbol Eu"
+    },
+    {
+      "id": "gadolinium",
+      "displayName": "Gadolinium",
+      "aliases": ["Gd"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 64, symbol Gd"
+    },
+    {
+      "id": "terbium",
+      "displayName": "Terbium",
+      "aliases": ["Tb"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 65, symbol Tb"
+    },
+    {
+      "id": "dysprosium",
+      "displayName": "Dysprosium",
+      "aliases": ["Dy"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 66, symbol Dy"
+    },
+    {
+      "id": "holmium",
+      "displayName": "Holmium",
+      "aliases": ["Ho"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 67, symbol Ho"
+    },
+    {
+      "id": "erbium",
+      "displayName": "Erbium",
+      "aliases": ["Er"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 68, symbol Er"
+    },
+    {
+      "id": "thulium",
+      "displayName": "Thulium",
+      "aliases": ["Tm"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 69, symbol Tm"
+    },
+    {
+      "id": "ytterbium",
+      "displayName": "Ytterbium",
+      "aliases": ["Yb"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 70, symbol Yb"
+    },
+    {
+      "id": "lutetium",
+      "displayName": "Lutetium",
+      "aliases": ["lutecium", "Lu"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 71, symbol Lu"
+    },
+    {
+      "id": "hafnium",
+      "displayName": "Hafnium",
+      "aliases": ["Hf"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 72, symbol Hf"
+    },
+    {
+      "id": "tantalum",
+      "displayName": "Tantalum",
+      "aliases": ["Ta"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 73, symbol Ta"
+    },
+    {
+      "id": "tungsten",
+      "displayName": "Tungsten",
+      "aliases": ["wolfram", "W"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 74, symbol W"
+    },
+    {
+      "id": "rhenium",
+      "displayName": "Rhenium",
+      "aliases": ["Re"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 75, symbol Re"
+    },
+    {
+      "id": "osmium",
+      "displayName": "Osmium",
+      "aliases": ["Os"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 76, symbol Os"
+    },
+    {
+      "id": "iridium",
+      "displayName": "Iridium",
+      "aliases": ["Ir"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 77, symbol Ir"
+    },
+    {
+      "id": "platinum",
+      "displayName": "Platinum",
+      "aliases": ["Pt"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 78, symbol Pt"
+    },
+    {
+      "id": "gold",
+      "displayName": "Gold",
+      "aliases": ["Au"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 79, symbol Au"
+    },
+    {
+      "id": "mercury",
+      "displayName": "Mercury",
+      "aliases": ["quicksilver", "quick silver", "Hg"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 80, symbol Hg"
+    },
+    {
+      "id": "thallium",
+      "displayName": "Thallium",
+      "aliases": ["Tl"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 81, symbol Tl"
+    },
+    {
+      "id": "lead",
+      "displayName": "Lead",
+      "aliases": ["Pb"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "Z = 82, symbol Pb"
+    },
+    {
+      "id": "bismuth",
+      "displayName": "Bismuth",
+      "aliases": ["Bi"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 83, symbol Bi"
+    },
+    {
+      "id": "polonium",
+      "displayName": "Polonium",
+      "aliases": ["Po"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 84, symbol Po"
+    },
+    {
+      "id": "astatine",
+      "displayName": "Astatine",
+      "aliases": ["At"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 85, symbol At"
+    },
+    {
+      "id": "radon",
+      "displayName": "Radon",
+      "aliases": ["niton", "Rn"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 86, symbol Rn"
+    },
+    {
+      "id": "francium",
+      "displayName": "Francium",
+      "aliases": ["Fr"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 87, symbol Fr"
+    },
+    {
+      "id": "radium",
+      "displayName": "Radium",
+      "aliases": ["Ra"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 88, symbol Ra"
+    },
+    {
+      "id": "actinium",
+      "displayName": "Actinium",
+      "aliases": ["Ac"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 89, symbol Ac"
+    },
+    {
+      "id": "thorium",
+      "displayName": "Thorium",
+      "aliases": ["Th"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 90, symbol Th"
+    },
+    {
+      "id": "protactinium",
+      "displayName": "Protactinium",
+      "aliases": ["protoactinium", "Pa"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 91, symbol Pa"
+    },
+    {
+      "id": "uranium",
+      "displayName": "Uranium",
+      "aliases": ["U"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 92, symbol U"
+    },
+    {
+      "id": "neptunium",
+      "displayName": "Neptunium",
+      "aliases": ["Np"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 93, symbol Np"
+    },
+    {
+      "id": "plutonium",
+      "displayName": "Plutonium",
+      "aliases": ["Pu"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "Z = 94, symbol Pu"
+    },
+    {
+      "id": "americium",
+      "displayName": "Americium",
+      "aliases": ["Am"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 95, symbol Am"
+    },
+    {
+      "id": "curium",
+      "displayName": "Curium",
+      "aliases": ["Cm"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 96, symbol Cm"
+    },
+    {
+      "id": "berkelium",
+      "displayName": "Berkelium",
+      "aliases": ["Bk"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 97, symbol Bk"
+    },
+    {
+      "id": "californium",
+      "displayName": "Californium",
+      "aliases": ["Cf"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 98, symbol Cf"
+    },
+    {
+      "id": "einsteinium",
+      "displayName": "Einsteinium",
+      "aliases": ["Es"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "Z = 99, symbol Es"
+    },
+    {
+      "id": "fermium",
+      "displayName": "Fermium",
+      "aliases": ["Fm"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 100, symbol Fm"
+    },
+    {
+      "id": "mendelevium",
+      "displayName": "Mendelevium",
+      "aliases": ["Md"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 101, symbol Md"
+    },
+    {
+      "id": "nobelium",
+      "displayName": "Nobelium",
+      "aliases": ["No"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 102, symbol No"
+    },
+    {
+      "id": "lawrencium",
+      "displayName": "Lawrencium",
+      "aliases": ["Lr"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "Z = 103, symbol Lr"
+    },
+    {
+      "id": "rutherfordium",
+      "displayName": "Rutherfordium",
+      "aliases": ["unnilquadium", "Rf"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 104, symbol Rf"
+    },
+    {
+      "id": "dubnium",
+      "displayName": "Dubnium",
+      "aliases": ["unnilpentium", "Db"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 105, symbol Db"
+    },
+    {
+      "id": "seaborgium",
+      "displayName": "Seaborgium",
+      "aliases": ["unnilhexium", "Sg"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 106, symbol Sg"
+    },
+    {
+      "id": "bohrium",
+      "displayName": "Bohrium",
+      "aliases": ["unnilseptium", "Bh"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 107, symbol Bh"
+    },
+    {
+      "id": "hassium",
+      "displayName": "Hassium",
+      "aliases": ["unniloctium", "Hs"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 108, symbol Hs"
+    },
+    {
+      "id": "meitnerium",
+      "displayName": "Meitnerium",
+      "aliases": ["unnilennium", "Mt"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 109, symbol Mt"
+    },
+    {
+      "id": "darmstadtium",
+      "displayName": "Darmstadtium",
+      "aliases": ["ununnilium", "Ds"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 110, symbol Ds"
+    },
+    {
+      "id": "roentgenium",
+      "displayName": "Roentgenium",
+      "aliases": ["unununium", "rontgenium", "Rg"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 111, symbol Rg"
+    },
+    {
+      "id": "copernicium",
+      "displayName": "Copernicium",
+      "aliases": ["ununbium", "Cn"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 112, symbol Cn"
+    },
+    {
+      "id": "nihonium",
+      "displayName": "Nihonium",
+      "aliases": ["ununtrium", "Nh"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 113, symbol Nh"
+    },
+    {
+      "id": "flerovium",
+      "displayName": "Flerovium",
+      "aliases": ["ununquadium", "Fl"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 114, symbol Fl"
+    },
+    {
+      "id": "moscovium",
+      "displayName": "Moscovium",
+      "aliases": ["ununpentium", "Mc"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 115, symbol Mc"
+    },
+    {
+      "id": "livermorium",
+      "displayName": "Livermorium",
+      "aliases": ["ununhexium", "Lv"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 116, symbol Lv"
+    },
+    {
+      "id": "tennessine",
+      "displayName": "Tennessine",
+      "aliases": ["ununseptium", "Ts"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 117, symbol Ts"
+    },
+    {
+      "id": "oganesson",
+      "displayName": "Oganesson",
+      "aliases": ["ununoctium", "Og"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "Z = 118, symbol Og"
+    }
+  ],
+  "ambiguousAliases": [],
+  "notes": "SCOPE: exactly the 118 elements with IUPAC-approved names (Z = 1 to 118), ordered by atomic number; ids are the lower-cased IUPAC English names and displayNames use IUPAC spellings (aluminium, caesium, sulfur) with the American spellings as aliases. ALIASES: every element has its IUPAC symbol (the abbreviationPolicy allows these and nothing else). Well-known alternative names are included: wolfram (tungsten), quicksilver and 'quick silver' (mercury; the RSC writes it as two words and normalization keeps the space), columbium (niobium), brimstone (sulfur), glucinium/glucinum (beryllium, former name until IUPAC settled on beryllium in 1949), niton (radon, name used c. 1912-1923), protoactinium (protactinium, spelling used until 1949), lutecium (lutetium, Urbain's original spelling, used until IUPAC recommended lutetium in 1949; also the French form). The alias rontgenium is not a separate name: it covers a player who writes roentgenium with the umlaut of Roentgen's surname (o-umlaut), which normalization maps to 'o' rather than 'oe', so that spelling needs its own alias. The former IUPAC systematic placeholder names are included for all of 104-118 (unnilquadium ... ununoctium), not only the 113-118 set the brief names, because they are the same class of former official name and collide with nothing; a reviewer who wants only 113-118 can delete the 104-112 ones. NOT INCLUDED: Latin names that survive only in symbols (natrium, kalium, ferrum, stannum, plumbum, argentum, aurum, cuprum, hydrargyrum, stibium); the three-letter placeholder symbols (Uut, Uuq, ...), which are abbreviations outside the policy; the disputed Transfermium-era proposals kurchatovium (104), hahnium (105 and later 108), joliotium (102 and 105) and nielsbohrium (105 and 107), none of which was ever a final IUPAC name (hahnium, joliotium and nielsbohrium each referred to two elements and would have to go under ambiguousAliases if ever added); names from discredited discovery claims (masurium, celtium, alabamine, illinium, virginium); the German-language former name cassiopeium (lutetium); allotropes and isotopes (graphite, diamond, ozone, deuterium, tritium), which are not element names; and compounds that resemble an element, such as fluoride and chloride (typoExclusions). Small misspellings such as 'flourine' are not listed: typo correction accepts them. Exception: 'phosphorous' is accepted because it is a dictionary word (the adjective form, as in phosphorous acid) that a large share of writers use as the noun, so it is a spelling variant rather than a typo, and it collides with nothing. SYMBOLS: symbols that are also English words (As, At, Be, He, I, In, No, Am) and the single-letter symbols (B, C, F, H, I, K, N, O, P, S, U, V, W, Y) are accepted deliberately because the category policy accepts every IUPAC symbol; a stray 'no' or 'in' therefore scores an element. AMBIGUITY: no current name or symbol refers to two elements, so ambiguousAliases is empty. TIERS: the brief's bands (familiar 12-16, less-obvious 20-25, uncommon 25-30, obscure 30-35, exceptional 12-20) cannot all be met at once for 118 answers, because the brief's own text (all fifteen superheavy elements 104-118 plus six named f-block elements) puts at least 21 answers in exceptional; the split is familiar 13, less-obvious 20, uncommon 29, obscure 35, exceptional 21, so every band is met except exceptional, which is one over. Promotions relative to the brief's examples, made to fill the bands: sodium, calcium, lead and aluminium to familiar; fluorine, silicon, iodine, plutonium, chromium and cobalt to less-obvious (chromium and cobalt are the two a human should spot-check first; demoting either would take less-obvious below its band). Uncommon beyond the brief's examples: beryllium, strontium, rhodium, palladium, cadmium, caesium, neodymium, osmium, iridium, thallium, polonium, francium, thorium, neptunium, americium, curium, californium, einsteinium; rhodium, osmium, francium, neptunium, americium and californium have the weakest public hooks and sit here only because the uncommon band needs 25-30 answers, so they are the first candidates to move down once recorded answer frequencies exist. Exceptional = the brief's six f-block examples plus all fifteen superheavy elements 104-118; the remaining lanthanides and actinides (samarium, europium, gadolinium, terbium, erbium, ytterbium, lutetium, actinium, berkelium, fermium, mendelevium, nobelium, lawrencium) are obscure only to keep the exceptional tier near its band. REVIEW 2026-12-10 (two independent reviews applied): boron and argon returned to uncommon and zinc to less-obvious, as the brief places them; vanadium moved to obscure (no household or pop-culture hook; on a par with molybdenum, zirconium and niobium) and curium moved to uncommon (namesake recognition comparable to einsteinium) so that obscure stays at its band maximum of 35; aliases phosphorous, lutecium and rontgenium added. Not applied: demoting rutherfordium to reach exceptional = 20 (the brief says the superheavy elements are exceptional); promoting terbium, erbium, ytterbium and lutetium to exceptional (would take that tier to 25); demoting chromium or cobalt (less-obvious would drop below 20); demoting francium, osmium and rhodium (obscure would reach 38) or swapping them with selenium, zirconium and bismuth (the brief lists those three as obscure); and the typo alias flourine."
+}

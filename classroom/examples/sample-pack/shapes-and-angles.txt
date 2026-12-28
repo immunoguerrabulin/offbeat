@@ -1,0 +1,11 @@
+# Title: Shapes and Angles
+[easy] How many sides does a triangle have? | 3 | three
+[medium] What is a five-sided polygon called? | pentagon
+[easy] What shape is each face of a cube? | square
+# Some students write only "right", so both spellings are accepted.
+[medium] What kind of angle measures 90°? | right angle | right
+# "Corner" is the everyday word for this.
+# Decide whether to accept it before sharing the game.
+[hard] What do we call a corner of a polygon? | vertex
+[medium] What is the distance around a shape called? | perimeter
+[hard] What do we measure in square units? | area

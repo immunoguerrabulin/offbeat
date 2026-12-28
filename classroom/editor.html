@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offbeat Teacher Kit</title>
+  <link rel="icon" href="{{icon}}">
+  <style>{{style}}</style>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand"><img src="{{icon}}" width="38" height="38" alt="">Offbeat <span>Teacher kit</span></div>
+      <button id="help" class="text-btn">
+        <svg viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1zm0 0v14"/></svg>
+        Teacher guide
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1 id="heading">Make a class game</h1>
+      <p id="lede">Turn a lesson into seven rounds of Offbeat. Everything stays in your browser.</p>
+    </div>
+    <section class="banks" id="banks" aria-labelledby="banks-title" hidden>
+      <div class="row banks-bar">
+        <h2 id="banks-title">Question banks</h2>
+        <button id="review" class="secondary" hidden>
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          Download review game
+        </button>
+      </div>
+      <p class="instruction" id="bank-note"></p>
+      <ul id="bank-list"></ul>
+    </section>
+    <div class="desk">
+      <section class="editor" aria-label="Lesson editor">
+        <div class="row">
+          <label for="title">Lesson title</label>
+          <button id="open" class="text-btn">
+            <svg viewBox="0 0 24 24"><path d="M3 19V5h7l2 3h8v4M3 19l3-7h16l-3 7H3z"/></svg>
+            Open lesson
+          </button>
+          <input type="file" id="file" accept=".txt,.tsv,text/plain,text/tab-separated-values" hidden>
+        </div>
+        <input type="text" id="title" maxlength="60" placeholder="Give your lesson a name" autocomplete="off">
+        <div class="row lesson-label">
+          <label for="lesson">Lesson</label>
+          <div class="row small-gap">
+            <button class="text-btn" id="sample">Use example</button>
+            <button class="text-btn" id="clear">Clear</button>
+          </div>
+        </div>
+        <p class="instruction" id="format">Paste two columns or type one question per line. Extra answers are optional.</p>
+        <div class="paper">
+          <div class="syntax"><code id="syntax">Question | Answer | Another accepted answer</code></div>
+          <textarea id="lesson" aria-describedby="format syntax" placeholder="Enter at least seven questions with answers" spellcheck="false" wrap="soft"></textarea>
+        </div>
+        <div class="row below">
+          <label class="check"><input type="checkbox" id="reverse"> Term first</label>
+          <button id="back" class="text-btn" hidden>
+            <svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3"/></svg>
+            <span></span>
+          </button>
+          <span id="count"></span>
+        </div>
+        <p class="instruction" id="extras">Optional: <code>[easy]</code>, <code>[medium]</code> or <code>[hard]</code> at the start of a row rates it. <code>!word</code> is never credited. A <code>#</code> line above a row is a note for you.</p>
+        <div role="status" id="feedback"></div>
+        <div class="actions">
+          <button id="download" class="primary">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            Download game
+          </button>
+          <button id="save" class="secondary">
+            <svg viewBox="0 0 24 24"><path d="M4 3h13l4 4v14H4zM8 3v6h8V3m-8 18v-8h9v8"/></svg>
+            Save lesson
+          </button>
+        </div>
+        <p id="notice" role="status">Share the game file with students. Keep the editable lesson for yourself.</p>
+      </section>
+      <section class="preview" aria-label="Preview and review">
+        <div class="row toolbar">
+          <div class="modes" role="group" aria-label="View">
+            <button id="play" aria-pressed="true">Student preview</button>
+            <button id="answers" aria-pressed="false">Answer key</button>
+          </div>
+          <button class="text-btn restart" id="restart" aria-label="Restart preview" title="Restart preview">
+            <svg viewBox="0 0 24 24"><path d="M3 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></svg>
+          </button>
+        </div>
+        <div class="stage">
+          <iframe title="Play the student game" sandbox="allow-scripts allow-forms" hidden></iframe>
+          <div id="empty" hidden>
+            <img src="{{icon}}" width="64" height="64" alt="">
+            <h2>Build your first dive</h2>
+            <p id="needed"></p>
+          </div>
+          <div id="audit" hidden>
+            <div id="audit-head">
+              <div class="row" id="stepper" hidden>
+                <h2 id="bank-name" tabindex="-1"></h2>
+                <div class="row steps">
+                  <button id="previous" class="text-btn" aria-label="Previous bank" title="Previous bank">
+                    <svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>
+                  </button>
+                  <button id="next" class="text-btn" aria-label="Next bank" title="Next bank">
+                    <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+                  </button>
+                </div>
+              </div>
+              <p id="summary"></p>
+              <p id="problems" hidden>
+                <span id="problem"></span>
+                <button id="fix" class="text-btn"></button>
+              </p>
+              <div id="filter-bar">
+                <div id="filters" role="group" aria-label="Show questions by difficulty"></div>
+                <p id="filter-hint">Rate a question to show one difficulty at a time.</p>
+              </div>
+              <p id="none" hidden></p>
+            </div>
+            <ol id="key" aria-label="All lesson answers" tabindex="0"></ol>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <dialog aria-label="Teacher guide" id="guide">
+    <div class="row guide-bar"><strong>Teacher guide</strong>
+      <form method="dialog"><button class="secondary">Close</button></form>
+    </div>
+    <article>{{guide}}</article>
+  </dialog>
+  <script type="application/json" id="bundle">{{bundle}}</script>
+  <script>{{script}}</script>
+</body>
+</html>

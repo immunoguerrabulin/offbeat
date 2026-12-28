@@ -1,0 +1,512 @@
+{
+  "id": "african-countries",
+  "version": 1,
+  "prompt": "Name a country in Africa.",
+  "scope": "The 54 member states of the United Nations located in Africa (the UN Statistics Division M49 'Africa' region). Western Sahara, Somaliland and other non-member territories, and dependent islands (Reunion, Mayotte, Saint Helena, the Canary Islands) are not accepted.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Only established abbreviations in wide English use: DRC and DR Congo for the Democratic Republic of the Congo (also written D.R.C., D.R. Congo, Congo DR, Congo DRC and DRC Congo), CAR for the Central African Republic (also C.A.R.) and RSA for South Africa (also R.S.A.). No ISO codes and no other initialisms (SA, UAR, ROC, EG are not accepted).",
+  "ambiguityPolicy": "'Congo' alone is ambiguous (Republic of the Congo vs Democratic Republic of the Congo) and is listed under ambiguousAliases with a hint. 'Guinea' alone is the exact name of Guinea (Conakry) and is accepted as that country; 'Guinea-Bissau' and 'Equatorial Guinea' are distinct exact names. 'Sudan' and the informal 'North Sudan' are Sudan; South Sudan requires 'South'. 'Niger' and 'Nigeria' are distinct exact names. 'Rhodesia' alone is Zimbabwe (the state named simply Rhodesia, 1965-1979); Zambia is matched only by 'Northern Rhodesia'.",
+  "expectedAnswerCount": 54,
+  "sources": [
+    {
+      "title": "United Nations: Member States",
+      "url": "https://www.un.org/en/about-us/member-states",
+      "accessed": "2026-12-10",
+      "note": "The page refused the automated fetch (HTTP 403) on the access date; membership was cross-checked against the M49 listing below, whose 60 Africa entries are exactly these 54 member states plus six non-member territories (Western Sahara, British Indian Ocean Territory, French Southern Territories, Mayotte, Reunion, Saint Helena). A reviewer should open the page in a browser."
+    },
+    {
+      "title": "UN Statistics Division: Standard country or area codes (M49), Africa",
+      "url": "https://unstats.un.org/unsd/methodology/m49/",
+      "accessed": "2026-12-10",
+      "note": "Geographic Regions table: Northern Africa (7 entries), Eastern Africa (22), Middle Africa (9), Southern Africa (5), Western Africa (17). Display names follow the M49 short names (Cabo Verde, Cote d'Ivoire, Eswatini) except where noted in the file notes."
+    },
+    {
+      "title": "Africanews: Equatorial Guinea relocates capital (5 January 2026)",
+      "url": "https://www.africanews.com/2026/01/05/equatorial-guinea-relocates-capital/",
+      "accessed": "2026-12-10",
+      "note": "Confirms the presidential decree making Ciudad de la Paz the capital in place of Malabo, with government bodies to move within one year."
+    },
+    {
+      "title": "Al Jazeera: Sudan announces government's return to Khartoum from wartime capital (11 January 2026)",
+      "url": "https://www.aljazeera.com/news/2026/1/11/sudan-announces-governments-return-to-khartoum-from-wartime-capital",
+      "accessed": "2026-12-10",
+      "note": "Supports the Sudan note: the government returned to Khartoum from Port Sudan in January 2026."
+    },
+    {
+      "title": "Al-Ahram Weekly: Special status for the New Capital?",
+      "url": "https://english.ahram.org.eg/NewsContent/50/1201/562928/AlAhram-Weekly/Egypt/Special-status-for-the-New-Capital.aspx",
+      "accessed": "2026-12-10",
+      "note": "Supports the Egypt note: the New Capital is the de facto seat of government while Cairo remains the constitutional capital (Article 222 of the 2014 constitution). The February 2026 draft law giving the New Capital special status had not been reported as passed by December 2026."
+    },
+    {
+      "title": "Wikipedia: List of sovereign states and dependent territories in Africa",
+      "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_in_Africa",
+      "accessed": "2026-12-10",
+      "note": "Independent cross-check used in review: 54 UN member states with official names and capitals; the Sahrawi Arab Democratic Republic and Somaliland are listed as limited-recognition states, not members. The linked articles on former names supplied the dates used in the notes (Congo Free State 1885-1908, Belgian Congo 1908-1960, People's Republic of the Congo proclaimed 31 December 1969 and renamed 1991, Malagasy Republic 1958-1975, Democratic Republic of Madagascar 1975-1992, Somali Republic 1960-1969, French Sudan renamed the Sudanese Republic in 1958, German Togoland 1884-1914, Ruanda-Urundi until 1962)."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-10",
+    "reviewedBy": "Offbeat content pipeline (model author + independent fact-check and alias/tier reviews); human spot-check pending",
+    "notes": "Both reviews applied on 2026-12-10: eleven aliases added (Cote d Ivoire, Burkina, Comoros Islands, DRC Congo, People's Republic of the Congo, North Sudan, Southwest Africa, Moçambique, Urundi, Republic of Gambia, Seychelles Islands), Djibouti returned to uncommon as the brief lists it (tiers now 7/20/19/6/2), every former-name alias is now marked in its note, and the abbreviation and ambiguity policies were expanded; the misspellings Lybia and 'Sao Tome and Principle' and the archaic spelling Jibouti were deliberately not added. A human should first open the UN member-states page in a browser (it returns HTTP 403 to automated fetches) to confirm the 54 members, then spot-check the three 2026 capital notes: Equatorial Guinea (Ciudad de la Paz by decree of 2 January 2026, transfer of offices still in progress), Sudan (government back in Khartoum since January 2026) and Egypt (New Capital de facto seat, Cairo constitutional capital; the special-status bill was not confirmed passed)."
+  },
+  "answers": [
+    {
+      "id": "algeria",
+      "displayName": "Algeria",
+      "aliases": ["People's Democratic Republic of Algeria"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Algiers"
+    },
+    {
+      "id": "angola",
+      "displayName": "Angola",
+      "aliases": ["Republic of Angola", "Portuguese West Africa"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Luanda; formerly Portuguese West Africa (Portuguese colony until 1975)"
+    },
+    {
+      "id": "benin",
+      "displayName": "Benin",
+      "aliases": ["Republic of Benin", "Dahomey", "Republic of Dahomey"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Porto-Novo (official; Cotonou is the seat of government); formerly Dahomey (renamed 1975)"
+    },
+    {
+      "id": "botswana",
+      "displayName": "Botswana",
+      "aliases": ["Republic of Botswana", "Bechuanaland"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Gaborone; formerly the Bechuanaland Protectorate (until independence in 1966)"
+    },
+    {
+      "id": "burkina-faso",
+      "displayName": "Burkina Faso",
+      "aliases": ["Upper Volta", "Republic of Upper Volta", "Burkina"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Ouagadougou; formerly Upper Volta (renamed 1984); often shortened to Burkina"
+    },
+    {
+      "id": "burundi",
+      "displayName": "Burundi",
+      "aliases": ["Republic of Burundi", "Urundi"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Gitega (political capital since 2019; Bujumbura is the economic capital and the former capital); formerly Urundi, the southern part of Belgian-administered Ruanda-Urundi until independence in 1962"
+    },
+    {
+      "id": "cabo-verde",
+      "displayName": "Cabo Verde",
+      "aliases": ["Cape Verde", "Republic of Cabo Verde", "Republic of Cape Verde", "Cape Verde Islands"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "capital Praia; island nation; long known in English as Cape Verde (the government asked for the Portuguese form Cabo Verde in 2013)"
+    },
+    {
+      "id": "cameroon",
+      "displayName": "Cameroon",
+      "aliases": ["Republic of Cameroon", "Cameroun"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Yaoundé; French spelling Cameroun"
+    },
+    {
+      "id": "central-african-republic",
+      "displayName": "Central African Republic",
+      "aliases": ["CAR", "C.A.R.", "Centrafrique", "Ubangi-Shari", "Oubangui-Chari"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "capital Bangui; formerly the French colony of Ubangi-Shari (Oubangui-Chari); French short name Centrafrique"
+    },
+    {
+      "id": "chad",
+      "displayName": "Chad",
+      "aliases": ["Republic of Chad", "Tchad"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital N'Djamena (formerly Fort-Lamy, renamed 1973); French spelling Tchad"
+    },
+    {
+      "id": "comoros",
+      "displayName": "Comoros",
+      "aliases": ["Comoro Islands", "Comoros Islands", "Union of the Comoros", "Comores"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "capital Moroni; island nation; also called the Comoro Islands or Comoros Islands; French spelling Comores"
+    },
+    {
+      "id": "cote-divoire",
+      "displayName": "Côte d'Ivoire",
+      "aliases": ["Ivory Coast", "Republic of Côte d'Ivoire", "Cote d Ivoire"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Yamoussoukro (official since 1983; Abidjan is the economic capital and de facto seat of government); known in English as Ivory Coast"
+    },
+    {
+      "id": "democratic-republic-of-the-congo",
+      "displayName": "Democratic Republic of the Congo",
+      "aliases": [
+        "DRC",
+        "D.R.C.",
+        "DR Congo",
+        "D.R. Congo",
+        "Congo DR",
+        "Congo DRC",
+        "DRC Congo",
+        "Congo-Kinshasa",
+        "Democratic Republic of Congo",
+        "Zaire",
+        "Republic of Zaire",
+        "Belgian Congo",
+        "Congo-Léopoldville",
+        "Congo Free State"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Kinshasa (formerly Léopoldville); formerly the Congo Free State (1885-1908), the Belgian Congo (1908-1960), then Congo-Léopoldville / Congo-Kinshasa, then Zaire (1971-1997)"
+    },
+    {
+      "id": "djibouti",
+      "displayName": "Djibouti",
+      "aliases": ["Republic of Djibouti", "French Somaliland", "French Territory of the Afars and the Issas", "Afars and Issas"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Djibouti; formerly French Somaliland, then the French Territory of the Afars and the Issas (until independence in 1977)"
+    },
+    {
+      "id": "egypt",
+      "displayName": "Egypt",
+      "aliases": ["Arab Republic of Egypt", "United Arab Republic"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "capital Cairo (the New Capital east of Cairo has become the de facto seat of government; Cairo remains the constitutional capital); officially the Arab Republic of Egypt, called the United Arab Republic 1958-1971"
+    },
+    {
+      "id": "equatorial-guinea",
+      "displayName": "Equatorial Guinea",
+      "aliases": ["Republic of Equatorial Guinea", "Spanish Guinea"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "capital Ciudad de la Paz (declared capital by presidential decree in January 2026, replacing Malabo; the transfer of government offices is in progress); formerly Spanish Guinea (until 1968)"
+    },
+    {
+      "id": "eritrea",
+      "displayName": "Eritrea",
+      "aliases": ["State of Eritrea"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Asmara; independent from Ethiopia since 1993"
+    },
+    {
+      "id": "eswatini",
+      "displayName": "Eswatini",
+      "aliases": ["Swaziland", "Kingdom of Eswatini", "Kingdom of Swaziland"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "capital Mbabane (administrative; Lobamba is the royal and legislative capital); formerly Swaziland (renamed 2018)"
+    },
+    {
+      "id": "ethiopia",
+      "displayName": "Ethiopia",
+      "aliases": ["Abyssinia", "Federal Democratic Republic of Ethiopia"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "capital Addis Ababa; historically Abyssinia"
+    },
+    {
+      "id": "gabon",
+      "displayName": "Gabon",
+      "aliases": ["Gabonese Republic", "Republic of Gabon"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Libreville"
+    },
+    {
+      "id": "gambia",
+      "displayName": "The Gambia",
+      "aliases": ["Republic of the Gambia", "Republic of Gambia"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Banjul (formerly Bathurst, renamed 1973)"
+    },
+    {
+      "id": "ghana",
+      "displayName": "Ghana",
+      "aliases": ["Republic of Ghana", "Gold Coast"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "capital Accra; formerly the Gold Coast (until independence in 1957)"
+    },
+    {
+      "id": "guinea",
+      "displayName": "Guinea",
+      "aliases": ["Republic of Guinea", "Guinea-Conakry", "French Guinea"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Conakry; formerly French Guinea (until 1958); often called Guinea-Conakry to distinguish it from Guinea-Bissau and Equatorial Guinea"
+    },
+    {
+      "id": "guinea-bissau",
+      "displayName": "Guinea-Bissau",
+      "aliases": ["Republic of Guinea-Bissau", "Portuguese Guinea"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "capital Bissau; formerly Portuguese Guinea (until 1974)"
+    },
+    {
+      "id": "kenya",
+      "displayName": "Kenya",
+      "aliases": ["Republic of Kenya"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "capital Nairobi"
+    },
+    {
+      "id": "lesotho",
+      "displayName": "Lesotho",
+      "aliases": ["Kingdom of Lesotho", "Basutoland"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Maseru; formerly Basutoland (until independence in 1966)"
+    },
+    {
+      "id": "liberia",
+      "displayName": "Liberia",
+      "aliases": ["Republic of Liberia"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Monrovia"
+    },
+    {
+      "id": "libya",
+      "displayName": "Libya",
+      "aliases": ["State of Libya", "Libyan Arab Republic", "Libyan Arab Jamahiriya"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Tripoli; officially the State of Libya; formerly the Libyan Arab Republic (1969-1977) and the Libyan Arab Jamahiriya (1977-2011)"
+    },
+    {
+      "id": "madagascar",
+      "displayName": "Madagascar",
+      "aliases": ["Republic of Madagascar", "Malagasy Republic", "Democratic Republic of Madagascar"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Antananarivo; island nation; formerly the Malagasy Republic (1958-1975) and the Democratic Republic of Madagascar (1975-1992)"
+    },
+    {
+      "id": "malawi",
+      "displayName": "Malawi",
+      "aliases": ["Republic of Malawi", "Nyasaland"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Lilongwe; formerly Nyasaland (until independence in 1964)"
+    },
+    {
+      "id": "mali",
+      "displayName": "Mali",
+      "aliases": ["Republic of Mali", "French Sudan"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Bamako; formerly French Sudan (renamed the Sudanese Republic in 1958; independent as Mali in 1960)"
+    },
+    {
+      "id": "mauritania",
+      "displayName": "Mauritania",
+      "aliases": ["Islamic Republic of Mauritania"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Nouakchott"
+    },
+    {
+      "id": "mauritius",
+      "displayName": "Mauritius",
+      "aliases": ["Republic of Mauritius"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Port Louis; island nation"
+    },
+    {
+      "id": "morocco",
+      "displayName": "Morocco",
+      "aliases": ["Kingdom of Morocco"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "capital Rabat"
+    },
+    {
+      "id": "mozambique",
+      "displayName": "Mozambique",
+      "aliases": ["Republic of Mozambique", "Portuguese East Africa", "Moçambique"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Maputo (formerly Lourenço Marques); formerly Portuguese East Africa (Portuguese colony until 1975); Portuguese spelling Moçambique"
+    },
+    {
+      "id": "namibia",
+      "displayName": "Namibia",
+      "aliases": ["Republic of Namibia", "South West Africa", "Southwest Africa"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Windhoek; formerly South West Africa (until independence in 1990)"
+    },
+    {
+      "id": "niger",
+      "displayName": "Niger",
+      "aliases": ["Republic of the Niger", "Republic of Niger"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Niamey; distinct from Nigeria"
+    },
+    {
+      "id": "nigeria",
+      "displayName": "Nigeria",
+      "aliases": ["Federal Republic of Nigeria"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "capital Abuja (since 1991; formerly Lagos)"
+    },
+    {
+      "id": "republic-of-the-congo",
+      "displayName": "Republic of the Congo",
+      "aliases": ["Congo-Brazzaville", "Congo Republic", "Republic of Congo", "People's Republic of the Congo", "French Congo", "Middle Congo"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Brazzaville; often called Congo-Brazzaville; formerly the French colony of Middle Congo (also called French Congo); the People's Republic of the Congo from its proclamation on 31 December 1969 until 1991"
+    },
+    {
+      "id": "rwanda",
+      "displayName": "Rwanda",
+      "aliases": ["Republic of Rwanda", "Ruanda"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Kigali; part of Belgian-administered Ruanda-Urundi until independence in 1962"
+    },
+    {
+      "id": "sao-tome-and-principe",
+      "displayName": "São Tomé and Príncipe",
+      "aliases": ["São Tomé", "São Tomé e Príncipe", "Democratic Republic of São Tomé and Príncipe"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "capital São Tomé; island nation; Portuguese colony until 1975"
+    },
+    {
+      "id": "senegal",
+      "displayName": "Senegal",
+      "aliases": ["Republic of Senegal"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Dakar"
+    },
+    {
+      "id": "seychelles",
+      "displayName": "Seychelles",
+      "aliases": ["Republic of Seychelles", "Seychelles Islands"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "capital Victoria; island nation; also called the Seychelles Islands"
+    },
+    {
+      "id": "sierra-leone",
+      "displayName": "Sierra Leone",
+      "aliases": ["Republic of Sierra Leone"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Freetown"
+    },
+    {
+      "id": "somalia",
+      "displayName": "Somalia",
+      "aliases": ["Federal Republic of Somalia", "Somali Republic", "Somali Democratic Republic"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Mogadishu; formed in 1960 from British Somaliland and Italian Somaliland as the Somali Republic (1960-1969); the Somali Democratic Republic 1969-1991"
+    },
+    {
+      "id": "south-africa",
+      "displayName": "South Africa",
+      "aliases": ["RSA", "R.S.A.", "Republic of South Africa", "Union of South Africa"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "capital Pretoria (executive; Cape Town is the legislative and Bloemfontein the judicial capital); the Union of South Africa until 1961"
+    },
+    {
+      "id": "south-sudan",
+      "displayName": "South Sudan",
+      "aliases": ["Republic of South Sudan"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Juba; independent from Sudan since 2011"
+    },
+    {
+      "id": "sudan",
+      "displayName": "Sudan",
+      "aliases": ["Republic of the Sudan", "Republic of Sudan", "North Sudan", "Anglo-Egyptian Sudan"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Khartoum (the government returned there from its wartime seat in Port Sudan in January 2026); formerly Anglo-Egyptian Sudan (until independence in 1956); informally North Sudan since South Sudan's independence in 2011"
+    },
+    {
+      "id": "tanzania",
+      "displayName": "Tanzania",
+      "aliases": ["United Republic of Tanzania", "Tanganyika"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Dodoma (Dar es Salaam is the largest city and the former capital); formed in 1964 as the union of Tanganyika and Zanzibar"
+    },
+    {
+      "id": "togo",
+      "displayName": "Togo",
+      "aliases": ["Togolese Republic", "Republic of Togo", "Togoland", "French Togoland"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "capital Lomé; formerly French Togoland (until independence in 1960); the earlier German Togoland (1884-1914) also covered what is now Ghana's Volta Region"
+    },
+    {
+      "id": "tunisia",
+      "displayName": "Tunisia",
+      "aliases": ["Republic of Tunisia", "Tunisian Republic"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Tunis"
+    },
+    {
+      "id": "uganda",
+      "displayName": "Uganda",
+      "aliases": ["Republic of Uganda"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Kampala"
+    },
+    {
+      "id": "zambia",
+      "displayName": "Zambia",
+      "aliases": ["Republic of Zambia", "Northern Rhodesia"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Lusaka; formerly Northern Rhodesia (until independence in 1964)"
+    },
+    {
+      "id": "zimbabwe",
+      "displayName": "Zimbabwe",
+      "aliases": ["Republic of Zimbabwe", "Rhodesia", "Southern Rhodesia", "Zimbabwe Rhodesia"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "capital Harare (formerly Salisbury); formerly Southern Rhodesia, then Rhodesia (1965-1979) and Zimbabwe Rhodesia (1979); independent as Zimbabwe in 1980"
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Congo",
+      "answerIds": ["republic-of-the-congo", "democratic-republic-of-the-congo"],
+      "hint": "Which Congo? Try 'Republic of the Congo' (Congo-Brazzaville) or 'Democratic Republic of the Congo' (DRC, Congo-Kinshasa)."
+    }
+  ],
+  "notes": "Scope: the 54 UN member states in the M49 Africa region. The M49 table lists 60 entries; the six excluded are non-member territories: Western Sahara, British Indian Ocean Territory, French Southern Territories, Mayotte, Reunion and Saint Helena. Also excluded (not UN members or not in the M49 Africa region): Somaliland, the Canary Islands, Madeira, Ceuta and Melilla, Socotra, the Sahrawi Arab Democratic Republic. Display names follow the UN short names (Cabo Verde, Cote d'Ivoire, Eswatini) with these choices: 'Republic of the Congo' rather than the UN's bare 'Congo' so the display name is never the ambiguous term; 'The Gambia' (the article is stripped by normalization, so 'Gambia' also matches); 'Tanzania' rather than 'United Republic of Tanzania'; accented 'Sao Tome and Principe' and 'Cote d'Ivoire' (normalization removes accents, so unaccented input matches). Ambiguity: only 'Congo' is ambiguous; 'the Congo' normalizes to the same key. Per the brief, 'Guinea' is attached to Guinea (Conakry), 'Sudan' to Sudan, and 'Rhodesia' to Zimbabwe (the state named simply Rhodesia, 1965-1979, became Zimbabwe; Zambia takes only 'Northern Rhodesia'). 'Ruanda-Urundi' (Rwanda plus Burundi) is deliberately not an alias of either. Abbreviations: DRC, DR Congo, CAR and RSA per the policy, plus their dotted spellings (D.R.C., D.R. Congo, C.A.R., R.S.A.) because the normalizer turns inter-letter periods into spaces, so the dotted forms would otherwise not match; 'Congo DR', 'Congo DRC' and 'DRC Congo' are included as variants of DR Congo. No ISO codes. Former names are aliases and are marked in notes (Dahomey, Upper Volta, Zaire, Swaziland, Bechuanaland, Basutoland, Nyasaland, Gold Coast, Northern/Southern Rhodesia, South West Africa, Tanganyika, Malagasy Republic, Abyssinia, Spanish/Portuguese/French Guinea, etc.). Tiers follow the brief's lists with three moves to fit its bands and reach 54: Niger less-obvious -> uncommon (players reach for Nigeria instead), Seychelles uncommon -> obscure (rarely filed under Africa by players), Comoros obscure -> exceptional (the brief names it as a candidate); the author's move of Djibouti to obscure was reversed in review because the brief lists it under uncommon, so the bands are 7/20/19/6/2 (uncommon one above the brief's 'about 14-18'). Review additions (2026-12-10): 'Cote d Ivoire' covers input with a space in place of the apostrophe, which the normalizer cannot fold into 'cote divoire'; 'Burkina', 'Comoros Islands', 'DRC Congo', 'North Sudan', 'Southwest Africa', 'Seychelles Islands', 'Republic of Gambia', the Portuguese spelling 'Moçambique', 'Urundi' and 'People's Republic of the Congo' were added. Not added, by the stricter reading of the brief (common English variants and official or former names only): the misspellings 'Lybia' and 'Sao Tome and Principle', and the archaic spelling 'Jibouti'. Typo correction handles small misspellings. Capital facts checked on 2026-12-10: Equatorial Guinea's capital became Ciudad de la Paz by decree in January 2026 (Malabo until then); Sudan's government returned to Khartoum from Port Sudan in January 2026; Egypt's New Capital is the de facto seat of government but Cairo remains the constitutional capital; Burundi's political capital is Gitega (since 2019). The UN member-states page could not be fetched by the automated tool (HTTP 403), so membership rests on the M49 listing and general knowledge; a reviewer should confirm against the UN page in a browser."
+}

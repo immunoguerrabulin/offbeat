@@ -1,0 +1,216 @@
+{
+  "id": "crayola-24",
+  "version": 2,
+  "prompt": "Name a Crayola 24-pack crayon color.",
+  "scope": "The colors of Crayola’s standard US 24-count crayon box. Dandelion has returned to the box in place of Bluetiful; both count, because boxes with either color are in use, so the set has 25 names. Specialty packs and other retired colors fall outside it.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Accept joined spellings, Pink for Carnation Pink and Purple for Violet.",
+  "ambiguityPolicy": "Order matters. Green Yellow and Yellow Green are distinct, as are Violet Red and Red Violet.",
+  "expectedAnswerCount": 25,
+  "sources": [
+    {
+      "title": "Crayola 24 Count Crayons, 6 Box Set",
+      "url": "https://www.crayola.com/products/classpacks-and-bulk-supplies/6-box-classpack-of-24-count-crayons-522024",
+      "accessed": "2026-12-11",
+      "note": "The product description names all 24 colors and identifies Violet as Purple."
+    },
+    {
+      "title": "Crayola 12 Box Classpack of 24 Count Crayons",
+      "url": "https://www.crayola.com/products/classpacks-and-bulk/12-Box-Classpack-of-24-Count-Crayons-524607",
+      "accessed": "2026-12-11",
+      "note": "Second listing for the standard assortment."
+    },
+    {
+      "title": "Crayola, The Return of Dandelion",
+      "url": "https://www.crayola.com/faqs/the-return-of-dandelion-faq",
+      "accessed": "2026-12-27",
+      "note": "States that Dandelion replaced Bluetiful in the 24-count box (52-3024)."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Both product lists agree on the 24 colors with Bluetiful; the Dandelion FAQ gives the replacement. Check the shorthand Pink and Purple, the order of compound colors and the Dandelion tier."
+  },
+  "answers": [
+    {
+      "id": "apricot",
+      "displayName": "Apricot",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "black",
+      "displayName": "Black",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "blue",
+      "displayName": "Blue",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "bluetiful",
+      "displayName": "Bluetiful",
+      "aliases": ["blue tiful"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "blue-green",
+      "displayName": "Blue Green",
+      "aliases": ["bluegreen"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "blue-violet",
+      "displayName": "Blue Violet",
+      "aliases": ["blueviolet"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "brown",
+      "displayName": "Brown",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "carnation-pink",
+      "displayName": "Carnation Pink",
+      "aliases": ["pink", "carnationpink"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "cerulean",
+      "displayName": "Cerulean",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "dandelion",
+      "displayName": "Dandelion",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "gray",
+      "displayName": "Gray",
+      "aliases": ["grey"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "green",
+      "displayName": "Green",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "green-yellow",
+      "displayName": "Green Yellow",
+      "aliases": ["greenyellow"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "indigo",
+      "displayName": "Indigo",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "orange",
+      "displayName": "Orange",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "red",
+      "displayName": "Red",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "red-orange",
+      "displayName": "Red Orange",
+      "aliases": ["redorange"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "red-violet",
+      "displayName": "Red Violet",
+      "aliases": ["redviolet"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "scarlet",
+      "displayName": "Scarlet",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "violet",
+      "displayName": "Violet",
+      "aliases": ["purple", "violet purple"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "violet-red",
+      "displayName": "Violet Red",
+      "aliases": ["violetred"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "white",
+      "displayName": "White",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "yellow",
+      "displayName": "Yellow",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "yellow-green",
+      "displayName": "Yellow Green",
+      "aliases": ["yellowgreen"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "yellow-orange",
+      "displayName": "Yellow Orange",
+      "aliases": ["yelloworange"],
+      "tier": "uncommon",
+      "points": 50
+    }
+  ],
+  "ambiguousAliases": [],
+  "notes": "The prompt refers to the ordinary box sold in the US. Refresh the list if the standard assortment changes. A color’s points reflect the easiest accepted name, including Pink."
+}

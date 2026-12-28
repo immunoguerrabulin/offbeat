@@ -1,0 +1,219 @@
+{
+  "id": "summer-olympic-hosts",
+  "version": 1,
+  "prompt": "Name a past Summer Olympics host city.",
+  "scope": "The main host city of a modern Summer Olympics held from Athens 1896 through Paris 2024. Each city appears once, regardless of how many editions it hosted. Cities that only staged individual events are outside the set.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Accept LA, L.A., St. Louis, CDMX and Rio. Some cities also allow a state or country code.",
+  "ambiguityPolicy": "Accept Mexico City and Ciudad de México. Mexico alone can mean the country. Years alone do not count.",
+  "expectedAnswerCount": 23,
+  "sources": [
+    {
+      "title": "International Olympic Committee, Over 125 years of Olympic venues: post-Games use, executive summary",
+      "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Olympic-legacy/Executive-summary-venues-post-games-use.pdf#page=3",
+      "accessed": "2026-12-11",
+      "note": "The timeline on page 3 gives the host cities by edition. The bank uses Summer Games through 2024."
+    },
+    {
+      "title": "Canadian Olympic Committee, Games",
+      "url": "https://olympic.ca/games/",
+      "accessed": "2026-12-11",
+      "note": "Confirms the most recent Summer Games in Paris, Tokyo, Rio de Janeiro and London."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Verified 23 main host cities across 30 editions through 2024. Check shorthand and local names."
+  },
+  "answers": [
+    {
+      "id": "amsterdam",
+      "displayName": "Amsterdam",
+      "aliases": ["Amsterdam Netherlands", "Amsterdam Holland"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "1928"
+    },
+    {
+      "id": "antwerp",
+      "displayName": "Antwerp",
+      "aliases": ["Antwerpen", "Anvers", "Antwerp Belgium"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "1920"
+    },
+    {
+      "id": "athens",
+      "displayName": "Athens",
+      "aliases": ["Athina", "Athens Greece"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1896 and 2004"
+    },
+    {
+      "id": "atlanta",
+      "displayName": "Atlanta",
+      "aliases": ["Atlanta Georgia", "Atlanta GA"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "1996"
+    },
+    {
+      "id": "barcelona",
+      "displayName": "Barcelona",
+      "aliases": ["Barcelona Spain"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "1992"
+    },
+    {
+      "id": "beijing",
+      "displayName": "Beijing",
+      "aliases": ["Peking", "Beijing China"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2008"
+    },
+    {
+      "id": "berlin",
+      "displayName": "Berlin",
+      "aliases": ["Berlin Germany"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "1936"
+    },
+    {
+      "id": "helsinki",
+      "displayName": "Helsinki",
+      "aliases": ["Helsingfors", "Helsinki Finland"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "1952"
+    },
+    {
+      "id": "london",
+      "displayName": "London",
+      "aliases": ["London England", "London UK", "London U.K.", "London United Kingdom"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1908, 1948 and 2012"
+    },
+    {
+      "id": "los-angeles",
+      "displayName": "Los Angeles",
+      "aliases": ["LA", "L.A.", "Los Angeles California", "Los Angeles CA"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1932 and 1984"
+    },
+    {
+      "id": "melbourne",
+      "displayName": "Melbourne",
+      "aliases": ["Melbourne Australia", "Melbourne Victoria"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "1956"
+    },
+    {
+      "id": "mexico-city",
+      "displayName": "Mexico City",
+      "aliases": ["Ciudad de México", "CDMX", "Mexico City Mexico", "Mexico DF", "México D.F."],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1968"
+    },
+    {
+      "id": "montreal",
+      "displayName": "Montreal",
+      "aliases": ["Montreal Canada", "Montréal Québec", "Montreal QC"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1976"
+    },
+    {
+      "id": "moscow",
+      "displayName": "Moscow",
+      "aliases": ["Moskva", "Moscow Russia", "Moscow USSR", "Moscow Soviet Union"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1980"
+    },
+    {
+      "id": "munich",
+      "displayName": "Munich",
+      "aliases": ["München", "Muenchen", "Munich Germany", "Munich West Germany"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1972"
+    },
+    {
+      "id": "paris",
+      "displayName": "Paris",
+      "aliases": ["Paris France"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1900, 1924 and 2024"
+    },
+    {
+      "id": "rio-de-janeiro",
+      "displayName": "Rio de Janeiro",
+      "aliases": ["Rio", "Rio Brazil", "Rio de Janeiro Brazil", "Rio de Janeiro Brasil"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2016"
+    },
+    {
+      "id": "rome",
+      "displayName": "Rome",
+      "aliases": ["Roma", "Rome Italy"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1960"
+    },
+    {
+      "id": "seoul",
+      "displayName": "Seoul",
+      "aliases": ["Seoul South Korea", "Seoul Korea"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1988"
+    },
+    {
+      "id": "st-louis",
+      "displayName": "St. Louis",
+      "aliases": ["Saint Louis", "St Louis Missouri", "St Louis MO", "Saint Louis Missouri", "Saint Louis MO", "StLouis"],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "1904"
+    },
+    {
+      "id": "stockholm",
+      "displayName": "Stockholm",
+      "aliases": ["Stockholm Sweden"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "1912"
+    },
+    {
+      "id": "sydney",
+      "displayName": "Sydney",
+      "aliases": ["Sydney Australia", "Sydney NSW"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2000"
+    },
+    {
+      "id": "tokyo",
+      "displayName": "Tokyo",
+      "aliases": ["Tokyo Japan"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1964 and 2020"
+    }
+  ],
+  "ambiguousAliases": [],
+  "notes": "Thirty editions were held through 2024. The year labels use the official edition names. Repeat hosts have one score each. Stockholm qualifies for 1912 independently of the equestrian events it staged in 1956. Future hosts and cancelled editions do not count."
+}

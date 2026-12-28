@@ -1,0 +1,1034 @@
+{
+  "id": "shakespeare-plays",
+  "version": 1,
+  "prompt": "Name a play by William Shakespeare.",
+  "scope": "The 36 plays of the 1623 First Folio plus Pericles, Prince of Tyre and The Two Noble Kinsmen (38 plays), plus the two collaborative plays printed in full in the Oxford Complete Works (2nd ed., 2005), the Arden Third Series Complete Works (2020) and the RSC's Collaborative Plays volume (2013): Edward III and Sir Thomas More. 40 plays in total. Lost plays (Cardenio, Love's Labour's Won), Double Falsehood, the poems and other apocrypha are not accepted.",
+  "normalization": {
+    "stripLeadingArticles": true
+  },
+  "abbreviationPolicy": "No abbreviations are accepted: no initialisms or sigla (\"R3\", \"1H4\", \"MND\", \"LLL\") and no clipped words (\"Pt\" for Part, \"Two Gents\" for The Two Gentlemen of Verona). Numerals are not abbreviations: numbered parts accept arabic, roman and spelled-out forms (\"Henry IV Part 1\", \"Henry IV Part I\", \"Henry IV, Part One\", \"1 Henry IV\", \"Henry 4 Part 1\", \"Henry the Fourth Part 1\", \"Henry the 4th Part 1\", \"Henry the IV Part 1\"); regnal numbers accept roman, arabic, ordinal and spelled-out forms (\"Richard III\", \"Richard 3\", \"Richard 3rd\", \"Richard the 3rd\", \"Richard the Third\", \"Richard the III\"); and \"12th Night\" is accepted for Twelfth Night.",
+  "ambiguityPolicy": "\"Henry IV\" (two parts), \"Henry VI\" (three parts), \"Henry\" (seven plays) and \"Richard\" (two plays), together with their numeral variants (arabic \"Henry 4\", ordinal \"Henry 4th\", spelled-out \"Henry the Fourth\", \"Henry the 4th\", \"Henry the IV\") and their \"King ...\" variants, are listed under ambiguousAliases with hints and are not attached to any single answer. Every ambiguous Henry IV / Henry VI form followed by \"Part 1\", \"Part One\" or \"Part I\" (and the equivalents for Parts 2 and 3) is an alias of the corresponding part, so a player who follows the hint is always recognized. \"Henry V\", \"Henry VIII\", \"Richard II\" and \"Richard III\" are complete titles and are accepted directly.",
+  "expectedAnswerCount": 40,
+  "sources": [
+    {
+      "title": "Folger Shakespeare Library: Shakespeare's Works",
+      "url": "https://www.folger.edu/explore/shakespeares-works/",
+      "accessed": "2026-12-10",
+      "note": "Lists 38 plays (the 36 First Folio plays plus Pericles and The Two Noble Kinsmen). Used for titles and for the American spelling Love's Labor's Lost."
+    },
+    {
+      "title": "Royal Shakespeare Company: Shakespeare's Plays",
+      "url": "https://www.rsc.org.uk/shakespeares-plays",
+      "accessed": "2026-12-10",
+      "note": "Lists the same 38 plays, with numbered parts styled \"Henry IV Part I\". Confirms Pericles and The Two Noble Kinsmen; Edward III and Sir Thomas More are not on this list."
+    },
+    {
+      "title": "The Oxford Shakespeare: The Complete Works, 2nd edition (2005), contents",
+      "url": "https://global.oup.com/academic/product/william-shakespeare-the-complete-works-9780199267187",
+      "accessed": "2026-12-10",
+      "note": "The 2005 second edition (general editors Stanley Wells and Gary Taylor) adds full texts of The Reign of King Edward the Third and Sir Thomas More. The publisher page returned no readable content when fetched; the contents were confirmed through library and retailer listings and the Wikipedia article \"The Oxford Shakespeare\"."
+    },
+    {
+      "title": "Chronology of Shakespeare's plays (Wikipedia), summarizing the Oxford Shakespeare chronology",
+      "url": "https://en.wikipedia.org/wiki/Chronology_of_Shakespeare%27s_plays",
+      "accessed": "2026-12-10",
+      "note": "Used for the approximate composition dates in the notes and for first-publication facts: the 1609 Pericles quarto and its addition to the 1664 Third Folio, the 1634 Two Noble Kinsmen quarto, the anonymous 1596 Edward III quarto, and the Sir Thomas More manuscript."
+    },
+    {
+      "title": "Jonathan Bate, preface to the RSC Shakespeare Complete Works, 2nd edition (Modern Library, 2022)",
+      "url": "https://www.randomhousebooks.com/wp-content/uploads/2022/03/Modern-Library-William-Shakespeare-Complete-Works-Second-Edition-Bate_preface.pdf",
+      "accessed": "2026-12-10",
+      "note": "States that the RSC Complete Works prints only the Hand D scene of Sir Thomas More (not the whole play) and moved the attributed scenes of Edward III to its website, and that the companion volume William Shakespeare and Others: Collaborative Plays (RSC Shakespeare, Palgrave Macmillan, 2013) includes Sir Thomas More, Edward III, Arden of Faversham and Double Falsehood among others. Used for the scope wording."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-10",
+    "reviewedBy": "Offbeat content pipeline (model author + independent fact-check and alias/tier reviews); human spot-check pending",
+    "notes": "Membership (40 plays) and tiers were confirmed unchanged against the Folger and RSC lists plus the Oxford 2005 and Arden 2020 complete works; the review regenerated the numbered-part aliases so that every ambiguous Henry IV / Henry VI form followed by a part is recognized, added 'the + roman numeral', ordinal and misspelling aliases, removed the 'Pt' and 'Two Gents' abbreviations and the apocryphal title 'Taming of a Shrew', and redated Sir Thomas More to Shakespeare's share (c. 1603-04). A human should spot-check first the tiers (editorial estimates that follow the brief; Troilus and Cressida is the borderline uncommon/obscure case) and the decision to accept common misspellings (Julius Ceasar, Twelvth Night, Romeo and Juliette) as aliases."
+  },
+  "typoAliases": [
+    "Two Gentleman of Verona",
+    "Romeo and Juliette",
+    "Julius Ceasar",
+    "Julius Caeser",
+    "Twelth Night",
+    "Twelvth Night",
+    "Henry the Eight",
+    "King Henry the Eight",
+    "Two Noble Kinsman"
+  ],
+  "answers": [
+    {
+      "id": "two-gentlemen-of-verona",
+      "displayName": "The Two Gentlemen of Verona",
+      "aliases": [
+        "Two Gentlemen",
+        "2 Gentlemen of Verona",
+        "Two Gentleman of Verona",
+        "Gentlemen of Verona"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "comedy, c. 1589-91"
+    },
+    {
+      "id": "taming-of-the-shrew",
+      "displayName": "The Taming of the Shrew",
+      "aliases": [
+        "Shrew",
+        "Taming the Shrew"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "comedy, c. 1590-92"
+    },
+    {
+      "id": "henry-vi-part-1",
+      "displayName": "Henry VI, Part 1",
+      "aliases": [
+        "Henry VI, Part One",
+        "Henry VI, Part I",
+        "Henry 6, Part 1",
+        "Henry 6, Part One",
+        "Henry 6, Part I",
+        "Henry 6th, Part 1",
+        "Henry 6th, Part One",
+        "Henry 6th, Part I",
+        "Henry the Sixth, Part 1",
+        "Henry the Sixth, Part One",
+        "Henry the Sixth, Part I",
+        "Henry the 6th, Part 1",
+        "Henry the 6th, Part One",
+        "Henry the 6th, Part I",
+        "Henry the VI, Part 1",
+        "Henry the VI, Part One",
+        "Henry the VI, Part I",
+        "King Henry VI, Part 1",
+        "King Henry VI, Part One",
+        "King Henry VI, Part I",
+        "King Henry 6, Part 1",
+        "King Henry 6, Part One",
+        "King Henry 6, Part I",
+        "King Henry 6th, Part 1",
+        "King Henry 6th, Part One",
+        "King Henry 6th, Part I",
+        "King Henry the Sixth, Part 1",
+        "King Henry the Sixth, Part One",
+        "King Henry the Sixth, Part I",
+        "King Henry the 6th, Part 1",
+        "King Henry the 6th, Part One",
+        "King Henry the 6th, Part I",
+        "King Henry the VI, Part 1",
+        "King Henry the VI, Part One",
+        "King Henry the VI, Part I",
+        "1 Henry VI",
+        "1 Henry 6",
+        "Henry VI 1",
+        "Henry VI I",
+        "Part 1 of Henry VI",
+        "Part One of Henry VI",
+        "The First Part of King Henry the Sixth",
+        "The First Part of Henry the Sixth",
+        "The First Part of Henry VI",
+        "The First Part of King Henry VI",
+        "Henry VI, First Part"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "history, c. 1591-92"
+    },
+    {
+      "id": "henry-vi-part-2",
+      "displayName": "Henry VI, Part 2",
+      "aliases": [
+        "Henry VI, Part Two",
+        "Henry VI, Part II",
+        "Henry 6, Part 2",
+        "Henry 6, Part Two",
+        "Henry 6, Part II",
+        "Henry 6th, Part 2",
+        "Henry 6th, Part Two",
+        "Henry 6th, Part II",
+        "Henry the Sixth, Part 2",
+        "Henry the Sixth, Part Two",
+        "Henry the Sixth, Part II",
+        "Henry the 6th, Part 2",
+        "Henry the 6th, Part Two",
+        "Henry the 6th, Part II",
+        "Henry the VI, Part 2",
+        "Henry the VI, Part Two",
+        "Henry the VI, Part II",
+        "King Henry VI, Part 2",
+        "King Henry VI, Part Two",
+        "King Henry VI, Part II",
+        "King Henry 6, Part 2",
+        "King Henry 6, Part Two",
+        "King Henry 6, Part II",
+        "King Henry 6th, Part 2",
+        "King Henry 6th, Part Two",
+        "King Henry 6th, Part II",
+        "King Henry the Sixth, Part 2",
+        "King Henry the Sixth, Part Two",
+        "King Henry the Sixth, Part II",
+        "King Henry the 6th, Part 2",
+        "King Henry the 6th, Part Two",
+        "King Henry the 6th, Part II",
+        "King Henry the VI, Part 2",
+        "King Henry the VI, Part Two",
+        "King Henry the VI, Part II",
+        "2 Henry VI",
+        "2 Henry 6",
+        "Henry VI 2",
+        "Henry VI II",
+        "Part 2 of Henry VI",
+        "Part Two of Henry VI",
+        "The Second Part of King Henry the Sixth",
+        "The Second Part of Henry the Sixth",
+        "The Second Part of Henry VI",
+        "The Second Part of King Henry VI",
+        "Henry VI, Second Part"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "history, c. 1590-91"
+    },
+    {
+      "id": "henry-vi-part-3",
+      "displayName": "Henry VI, Part 3",
+      "aliases": [
+        "Henry VI, Part Three",
+        "Henry VI, Part III",
+        "Henry 6, Part 3",
+        "Henry 6, Part Three",
+        "Henry 6, Part III",
+        "Henry 6th, Part 3",
+        "Henry 6th, Part Three",
+        "Henry 6th, Part III",
+        "Henry the Sixth, Part 3",
+        "Henry the Sixth, Part Three",
+        "Henry the Sixth, Part III",
+        "Henry the 6th, Part 3",
+        "Henry the 6th, Part Three",
+        "Henry the 6th, Part III",
+        "Henry the VI, Part 3",
+        "Henry the VI, Part Three",
+        "Henry the VI, Part III",
+        "King Henry VI, Part 3",
+        "King Henry VI, Part Three",
+        "King Henry VI, Part III",
+        "King Henry 6, Part 3",
+        "King Henry 6, Part Three",
+        "King Henry 6, Part III",
+        "King Henry 6th, Part 3",
+        "King Henry 6th, Part Three",
+        "King Henry 6th, Part III",
+        "King Henry the Sixth, Part 3",
+        "King Henry the Sixth, Part Three",
+        "King Henry the Sixth, Part III",
+        "King Henry the 6th, Part 3",
+        "King Henry the 6th, Part Three",
+        "King Henry the 6th, Part III",
+        "King Henry the VI, Part 3",
+        "King Henry the VI, Part Three",
+        "King Henry the VI, Part III",
+        "3 Henry VI",
+        "3 Henry 6",
+        "Henry VI 3",
+        "Henry VI III",
+        "Part 3 of Henry VI",
+        "Part Three of Henry VI",
+        "The Third Part of King Henry the Sixth",
+        "The Third Part of Henry the Sixth",
+        "The Third Part of Henry VI",
+        "The Third Part of King Henry VI",
+        "Henry VI, Third Part"
+      ],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "history, c. 1591"
+    },
+    {
+      "id": "titus-andronicus",
+      "displayName": "Titus Andronicus",
+      "aliases": [
+        "Titus"
+      ],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "tragedy, c. 1592"
+    },
+    {
+      "id": "richard-iii",
+      "displayName": "Richard III",
+      "aliases": [
+        "Richard the Third",
+        "Richard 3",
+        "Richard 3rd",
+        "Richard the 3rd",
+        "King Richard III",
+        "King Richard the Third",
+        "King Richard 3",
+        "The Tragedy of Richard III",
+        "The Tragedy of Richard the Third",
+        "The Tragedy of King Richard the Third",
+        "Richard the III",
+        "King Richard the III",
+        "The Tragedy of King Richard III"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "history, c. 1592-93"
+    },
+    {
+      "id": "edward-iii",
+      "displayName": "Edward III",
+      "aliases": [
+        "King Edward III",
+        "Edward the Third",
+        "King Edward the Third",
+        "Edward 3",
+        "Edward 3rd",
+        "Edward the 3rd",
+        "King Edward 3",
+        "The Reign of King Edward the Third",
+        "The Reign of King Edward III",
+        "The Raigne of King Edward the Third",
+        "Edward the III",
+        "King Edward the III"
+      ],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "history, c. 1592-93; not in the First Folio: printed anonymously in a 1596 quarto, now attributed in part to Shakespeare and included in the Oxford Complete Works (2nd ed., 2005), the RSC Collaborative Plays volume (2013) and the Arden Third Series Complete Works (2020)"
+    },
+    {
+      "id": "comedy-of-errors",
+      "displayName": "The Comedy of Errors",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "comedy, c. 1594"
+    },
+    {
+      "id": "loves-labours-lost",
+      "displayName": "Love's Labour's Lost",
+      "aliases": [
+        "Love's Labor's Lost",
+        "Love's Labour Lost",
+        "Love's Labor Lost",
+        "Love Labour's Lost",
+        "Love Labour Lost",
+        "Love Labor Lost"
+      ],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "comedy, c. 1594-95"
+    },
+    {
+      "id": "richard-ii",
+      "displayName": "Richard II",
+      "aliases": [
+        "Richard the Second",
+        "Richard 2",
+        "Richard 2nd",
+        "Richard the 2nd",
+        "King Richard II",
+        "King Richard the Second",
+        "King Richard 2",
+        "The Tragedy of Richard II",
+        "The Tragedy of King Richard the Second",
+        "The Life and Death of King Richard the Second",
+        "Richard the II",
+        "King Richard the II",
+        "The Tragedy of King Richard II"
+      ],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "history, c. 1595"
+    },
+    {
+      "id": "romeo-and-juliet",
+      "displayName": "Romeo and Juliet",
+      "aliases": [
+        "Romeo Juliet",
+        "The Tragedy of Romeo and Juliet",
+        "The Most Excellent and Lamentable Tragedy of Romeo and Juliet",
+        "Romeo and Juliette"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "tragedy, c. 1595"
+    },
+    {
+      "id": "midsummer-nights-dream",
+      "displayName": "A Midsummer Night's Dream",
+      "aliases": [
+        "Midsummer",
+        "Midsummer Dream",
+        "A Midsummer Night Dream",
+        "A Midsummer's Night Dream",
+        "A Midsummer's Night's Dream",
+        "Mid Summer Night's Dream",
+        "Midsummer Night"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "comedy, c. 1595-96"
+    },
+    {
+      "id": "king-john",
+      "displayName": "King John",
+      "aliases": [
+        "The Life and Death of King John"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "history, c. 1596"
+    },
+    {
+      "id": "merchant-of-venice",
+      "displayName": "The Merchant of Venice",
+      "aliases": [
+        "Merchant"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "comedy, c. 1596-97"
+    },
+    {
+      "id": "henry-iv-part-1",
+      "displayName": "Henry IV, Part 1",
+      "aliases": [
+        "Henry IV, Part One",
+        "Henry IV, Part I",
+        "Henry 4, Part 1",
+        "Henry 4, Part One",
+        "Henry 4, Part I",
+        "Henry 4th, Part 1",
+        "Henry 4th, Part One",
+        "Henry 4th, Part I",
+        "Henry the Fourth, Part 1",
+        "Henry the Fourth, Part One",
+        "Henry the Fourth, Part I",
+        "Henry the 4th, Part 1",
+        "Henry the 4th, Part One",
+        "Henry the 4th, Part I",
+        "Henry the IV, Part 1",
+        "Henry the IV, Part One",
+        "Henry the IV, Part I",
+        "King Henry IV, Part 1",
+        "King Henry IV, Part One",
+        "King Henry IV, Part I",
+        "King Henry 4, Part 1",
+        "King Henry 4, Part One",
+        "King Henry 4, Part I",
+        "King Henry 4th, Part 1",
+        "King Henry 4th, Part One",
+        "King Henry 4th, Part I",
+        "King Henry the Fourth, Part 1",
+        "King Henry the Fourth, Part One",
+        "King Henry the Fourth, Part I",
+        "King Henry the 4th, Part 1",
+        "King Henry the 4th, Part One",
+        "King Henry the 4th, Part I",
+        "King Henry the IV, Part 1",
+        "King Henry the IV, Part One",
+        "King Henry the IV, Part I",
+        "1 Henry IV",
+        "1 Henry 4",
+        "Henry IV 1",
+        "Henry IV I",
+        "Part 1 of Henry IV",
+        "Part One of Henry IV",
+        "The First Part of King Henry the Fourth",
+        "The First Part of Henry the Fourth",
+        "The First Part of Henry IV",
+        "The First Part of King Henry IV",
+        "Henry IV, First Part"
+      ],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "history, c. 1596-97"
+    },
+    {
+      "id": "merry-wives-of-windsor",
+      "displayName": "The Merry Wives of Windsor",
+      "aliases": [
+        "Merry Wives"
+      ],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "comedy, c. 1597-98"
+    },
+    {
+      "id": "henry-iv-part-2",
+      "displayName": "Henry IV, Part 2",
+      "aliases": [
+        "Henry IV, Part Two",
+        "Henry IV, Part II",
+        "Henry 4, Part 2",
+        "Henry 4, Part Two",
+        "Henry 4, Part II",
+        "Henry 4th, Part 2",
+        "Henry 4th, Part Two",
+        "Henry 4th, Part II",
+        "Henry the Fourth, Part 2",
+        "Henry the Fourth, Part Two",
+        "Henry the Fourth, Part II",
+        "Henry the 4th, Part 2",
+        "Henry the 4th, Part Two",
+        "Henry the 4th, Part II",
+        "Henry the IV, Part 2",
+        "Henry the IV, Part Two",
+        "Henry the IV, Part II",
+        "King Henry IV, Part 2",
+        "King Henry IV, Part Two",
+        "King Henry IV, Part II",
+        "King Henry 4, Part 2",
+        "King Henry 4, Part Two",
+        "King Henry 4, Part II",
+        "King Henry 4th, Part 2",
+        "King Henry 4th, Part Two",
+        "King Henry 4th, Part II",
+        "King Henry the Fourth, Part 2",
+        "King Henry the Fourth, Part Two",
+        "King Henry the Fourth, Part II",
+        "King Henry the 4th, Part 2",
+        "King Henry the 4th, Part Two",
+        "King Henry the 4th, Part II",
+        "King Henry the IV, Part 2",
+        "King Henry the IV, Part Two",
+        "King Henry the IV, Part II",
+        "2 Henry IV",
+        "2 Henry 4",
+        "Henry IV 2",
+        "Henry IV II",
+        "Part 2 of Henry IV",
+        "Part Two of Henry IV",
+        "The Second Part of King Henry the Fourth",
+        "The Second Part of Henry the Fourth",
+        "The Second Part of Henry IV",
+        "The Second Part of King Henry IV",
+        "Henry IV, Second Part"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "history, c. 1597-98"
+    },
+    {
+      "id": "much-ado-about-nothing",
+      "displayName": "Much Ado About Nothing",
+      "aliases": [
+        "Much Ado"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "comedy, c. 1598-99"
+    },
+    {
+      "id": "henry-v",
+      "displayName": "Henry V",
+      "aliases": [
+        "Henry the Fifth",
+        "Henry 5",
+        "Henry 5th",
+        "Henry the 5th",
+        "King Henry V",
+        "King Henry the Fifth",
+        "King Henry 5",
+        "The Life of King Henry the Fifth",
+        "The Life of Henry the Fifth",
+        "The Chronicle History of Henry the Fifth",
+        "Henry the V",
+        "King Henry the V"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "history, c. 1599"
+    },
+    {
+      "id": "julius-caesar",
+      "displayName": "Julius Caesar",
+      "aliases": [
+        "Caesar",
+        "The Tragedy of Julius Caesar",
+        "Julius Ceasar",
+        "Julius Caeser"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "tragedy, c. 1599"
+    },
+    {
+      "id": "as-you-like-it",
+      "displayName": "As You Like It",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "comedy, c. 1599-1600"
+    },
+    {
+      "id": "hamlet",
+      "displayName": "Hamlet",
+      "aliases": [
+        "Hamlet, Prince of Denmark",
+        "The Tragedy of Hamlet",
+        "The Tragedy of Hamlet, Prince of Denmark",
+        "The Tragical History of Hamlet, Prince of Denmark",
+        "Prince of Denmark"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "tragedy, c. 1600-01"
+    },
+    {
+      "id": "twelfth-night",
+      "displayName": "Twelfth Night",
+      "aliases": [
+        "Twelfth Night, or What You Will",
+        "What You Will",
+        "12th Night",
+        "Twelth Night",
+        "Twelvth Night"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "comedy, c. 1601-02"
+    },
+    {
+      "id": "troilus-and-cressida",
+      "displayName": "Troilus and Cressida",
+      "aliases": [
+        "Troilus"
+      ],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "tragedy (problem play), c. 1602"
+    },
+    {
+      "id": "sir-thomas-more",
+      "displayName": "Sir Thomas More",
+      "aliases": [
+        "Thomas More",
+        "The Book of Sir Thomas More",
+        "The Booke of Sir Thomas Moore",
+        "Sir Thomas Moore",
+        "Thomas Moore"
+      ],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "history, c. 1603-04; not in the First Folio: survives only in manuscript (British Library Harley MS 7368, with three pages in Shakespeare's hand), first printed 1844; Shakespeare's share is a set of additions, dated c. 1603-04 in the Oxford chronology (some scholars prefer c. 1596), to a play written in the early 1590s by Anthony Munday and Henry Chettle and revised by Chettle, Thomas Dekker, Thomas Heywood and Shakespeare; included in the Oxford Complete Works (2nd ed., 2005), the RSC Collaborative Plays volume (2013) and the Arden Third Series Complete Works (2020)"
+    },
+    {
+      "id": "measure-for-measure",
+      "displayName": "Measure for Measure",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "comedy (problem play), c. 1603-04"
+    },
+    {
+      "id": "othello",
+      "displayName": "Othello",
+      "aliases": [
+        "Othello, the Moor of Venice",
+        "The Moor of Venice",
+        "The Tragedy of Othello",
+        "The Tragedy of Othello, the Moor of Venice"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "tragedy, c. 1603-04"
+    },
+    {
+      "id": "alls-well-that-ends-well",
+      "displayName": "All's Well That Ends Well",
+      "aliases": [
+        "All's Well",
+        "All Well That Ends Well"
+      ],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "comedy (problem play), c. 1604-05"
+    },
+    {
+      "id": "timon-of-athens",
+      "displayName": "Timon of Athens",
+      "aliases": [
+        "Timon",
+        "The Life of Timon of Athens"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "tragedy, c. 1605-06"
+    },
+    {
+      "id": "king-lear",
+      "displayName": "King Lear",
+      "aliases": [
+        "Lear",
+        "The Tragedy of King Lear",
+        "The History of King Lear"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "tragedy, c. 1605-06"
+    },
+    {
+      "id": "macbeth",
+      "displayName": "Macbeth",
+      "aliases": [
+        "The Scottish Play",
+        "The Tragedy of Macbeth"
+      ],
+      "tier": "familiar",
+      "points": 10,
+      "note": "tragedy, c. 1606"
+    },
+    {
+      "id": "antony-and-cleopatra",
+      "displayName": "Antony and Cleopatra",
+      "aliases": [
+        "Anthony and Cleopatra",
+        "The Tragedy of Antony and Cleopatra",
+        "Cleopatra"
+      ],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "tragedy, c. 1606-07"
+    },
+    {
+      "id": "pericles-prince-of-tyre",
+      "displayName": "Pericles, Prince of Tyre",
+      "aliases": [
+        "Pericles",
+        "Prince of Tyre"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "romance, c. 1607-08; not in the First Folio: printed in a 1609 quarto and added to the second issue of the Third Folio (1664); co-written with George Wilkins"
+    },
+    {
+      "id": "coriolanus",
+      "displayName": "Coriolanus",
+      "aliases": [
+        "The Tragedy of Coriolanus"
+      ],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "tragedy, c. 1608"
+    },
+    {
+      "id": "winters-tale",
+      "displayName": "The Winter's Tale",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "romance (grouped with the comedies in the First Folio), c. 1609-11"
+    },
+    {
+      "id": "cymbeline",
+      "displayName": "Cymbeline",
+      "aliases": [
+        "Cymbeline, King of Britain",
+        "The Tragedy of Cymbeline"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "romance (grouped with the tragedies in the First Folio), c. 1610"
+    },
+    {
+      "id": "tempest",
+      "displayName": "The Tempest",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "romance (grouped with the comedies in the First Folio), c. 1610-11"
+    },
+    {
+      "id": "henry-viii",
+      "displayName": "Henry VIII",
+      "aliases": [
+        "Henry the Eighth",
+        "Henry 8",
+        "Henry 8th",
+        "Henry the 8th",
+        "King Henry VIII",
+        "King Henry the Eighth",
+        "King Henry 8",
+        "All Is True",
+        "The Life of King Henry the Eighth",
+        "The Famous History of the Life of King Henry the Eighth",
+        "Henry the VIII",
+        "King Henry the VIII",
+        "Henry the Eight",
+        "King Henry the Eight"
+      ],
+      "tier": "obscure",
+      "points": 75,
+      "note": "history, c. 1613"
+    },
+    {
+      "id": "two-noble-kinsmen",
+      "displayName": "The Two Noble Kinsmen",
+      "aliases": [
+        "Noble Kinsmen",
+        "2 Noble Kinsmen",
+        "Two Noble Kinsman"
+      ],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "romance (tragicomedy), c. 1613-14; not in the First Folio: printed in a 1634 quarto attributed to Shakespeare and John Fletcher"
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Henry IV",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "Henry 4",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "Henry 4th",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "Henry the Fourth",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "Henry the 4th",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "Henry the IV",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "King Henry IV",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "King Henry 4",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "King Henry 4th",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "King Henry the Fourth",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "King Henry the 4th",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "King Henry the IV",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2"
+      ],
+      "hint": "Two plays share this title: add Part 1 or Part 2."
+    },
+    {
+      "alias": "Henry VI",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "Henry 6",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "Henry 6th",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "Henry the Sixth",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "Henry the 6th",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "Henry the VI",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "King Henry VI",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "King Henry 6",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "King Henry 6th",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "King Henry the Sixth",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "King Henry the 6th",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "King Henry the VI",
+      "answerIds": [
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3"
+      ],
+      "hint": "Three plays share this title: add Part 1, Part 2 or Part 3."
+    },
+    {
+      "alias": "Henry",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2",
+        "henry-v",
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3",
+        "henry-viii"
+      ],
+      "hint": "Which Henry? Henry IV (Part 1 or 2), Henry V, Henry VI (Part 1, 2 or 3) or Henry VIII."
+    },
+    {
+      "alias": "King Henry",
+      "answerIds": [
+        "henry-iv-part-1",
+        "henry-iv-part-2",
+        "henry-v",
+        "henry-vi-part-1",
+        "henry-vi-part-2",
+        "henry-vi-part-3",
+        "henry-viii"
+      ],
+      "hint": "Which Henry? Henry IV (Part 1 or 2), Henry V, Henry VI (Part 1, 2 or 3) or Henry VIII."
+    },
+    {
+      "alias": "Richard",
+      "answerIds": [
+        "richard-ii",
+        "richard-iii"
+      ],
+      "hint": "Which Richard? Richard II or Richard III."
+    },
+    {
+      "alias": "King Richard",
+      "answerIds": [
+        "richard-ii",
+        "richard-iii"
+      ],
+      "hint": "Which Richard? Richard II or Richard III."
+    }
+  ],
+  "notes": "Scope: the 36 First Folio plays plus Pericles, The Two Noble Kinsmen, Edward III and Sir Thomas More (40). Excluded on purpose: the lost plays Cardenio and Love's Labour's Won, Double Falsehood, Arden of Faversham, The Spanish Tragedy additions, the rest of the apocrypha, and the poems; \"Taming of a Shrew\" (the title of the anonymous 1594 play, not Shakespeare's) is deliberately not an alias. Answers are ordered by approximate date of composition (Oxford Shakespeare chronology), except that the three parts of Henry VI are kept in numerical order (Oxford places Part 1 after Parts 2 and 3) and Sir Thomas More is placed by Shakespeare's additions (c. 1603-04), not by the original play (c. 1592-95). Dates in the notes are approximate and scholars differ by a year or two, so treat them as \"c.\". Genre labels use the modern grouping: the late plays are called romances with their First Folio section noted; Measure for Measure, All's Well and Troilus and Cressida are marked as problem plays. Co-authorship (not repeated in the per-answer notes for First Folio plays): Henry VI Part 1 (probably with Thomas Nashe and others), Titus Andronicus (probably with George Peele), Timon of Athens (with Thomas Middleton), Henry VIII (with John Fletcher), Pericles (with George Wilkins), The Two Noble Kinsmen (with John Fletcher), Edward III (authorship shares disputed), Sir Thomas More (Munday, Chettle, Dekker, Heywood and Shakespeare). Edition note: the RSC Complete Works (2007; 2nd ed. 2022) prints only the Hand D scene of Sir Thomas More and no Edward III; the full texts of both appear in the RSC companion volume William Shakespeare and Others: Collaborative Plays (2013), in the Oxford Complete Works 2nd edition (2005) and in the Arden Third Series Complete Works (2020), which also prints Double Falsehood (excluded here). Display names follow Folger style for numbered parts (\"Henry IV, Part 1\"). Aliases: leading articles are stripped automatically, so \"Comedy of Errors\", \"Winter's Tale\", \"Merry Wives of Windsor\" and \"Two Noble Kinsmen\" need no alias. The numbered-part aliases are generated by rule: every ambiguous prefix (Henry IV, Henry 4, Henry 4th, Henry the Fourth, Henry the 4th, Henry the IV and their \"King ...\" twins; likewise for Henry VI) combined with \"Part 1\", \"Part One\" and \"Part I\", plus \"1 Henry IV\", \"1 Henry 4\", \"Henry IV 1\", \"Henry IV I\", \"Part 1 of Henry IV\", \"Part One of Henry IV\", the four \"The First Part of ...\" forms and \"Henry IV, First Part\" (46 aliases per part); the invariant is that any ambiguous term followed by any part form is recognized, so the hints can always be followed. \"Pt\" and \"Two Gents\" were removed under the no-abbreviations policy. Short forms were added only where they fit exactly one play (Lear, Shrew, Taming the Shrew, Merchant, Much Ado, Midsummer, Midsummer Night, Midsummer Dream, Caesar, Cleopatra, Timon, Titus, Troilus, Pericles, Prince of Tyre, Prince of Denmark, Gentlemen of Verona, Noble Kinsmen, Scottish Play); \"Dream\", \"John\", \"Antony\", \"Juliet\", \"Romeo\", \"Edward\" and \"Falstaff\" were deliberately left out. \"Romeo Juliet\" normalizes to \"romeo juliet\" and so also covers the film-style \"Romeo + Juliet\" and \"Romeo/Juliet\". Common misspellings accepted as aliases (typo correction covers other small slips): Twelth Night, Twelvth Night, Love's Labour Lost, Love's Labor Lost, Love Labour's Lost, Love Labour Lost, Love Labor Lost, A Midsummer Night Dream, A Midsummer's Night Dream, A Midsummer's Night's Dream, Mid Summer Night's Dream, Julius Ceasar, Julius Caeser, Romeo and Juliette, Two Gentleman of Verona, Two Noble Kinsman, Henry the Eight, Sir Thomas Moore, Thomas Moore and The Booke of Sir Thomas Moore (the manuscript's own spelling). Tiers follow the brief: 8 familiar, 8 less-obvious, 11 uncommon, 9 obscure, 4 exceptional; the uncommon band is one above the suggested 8-10 because the brief names eleven plays for it (Troilus and Cressida would be the candidate to move to obscure)."
+}

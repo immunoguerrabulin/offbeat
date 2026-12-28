@@ -1,0 +1,16 @@
+node_modules/
+dist/
+teacher-kit/
+dist-ssr/
+*.local
+.DS_Store
+Thumbs.db
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/e2e/screenshots/
+*.tsbuildinfo
+# scratch Playwright harnesses written during review sessions (not part of the suite)
+/e2e/review/
+/e2e/**/test-results/

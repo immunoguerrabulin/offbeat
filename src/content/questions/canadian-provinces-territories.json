@@ -1,0 +1,132 @@
+{
+  "id": "canadian-provinces-territories",
+  "version": 2,
+  "prompt": "Name a Canadian province or territory.",
+  "scope": "Any of Canada’s ten provinces or three territories. Each counts once under its current name.",
+  "normalization": { "stripLeadingArticles": false },
+  "abbreviationPolicy": "Accept Canada Post codes and traditional English abbreviations such as PEI and NWT. Include dotted variants where punctuation adds spaces.",
+  "ambiguityPolicy": "Newfoundland is the province’s former name. Labrador alone names only a region.",
+  "expectedAnswerCount": 13,
+  "sources": [
+    {
+      "title": "Canada Post, Addressing guidelines — Symbols and abbreviations",
+      "url": "https://www.canadapost-postescanada.ca/cpc/en/support/articles/addressing-guidelines/symbols-and-abbreviations.page",
+      "accessed": "2026-12-11",
+      "note": "The Canadian provinces and territories table lists all 13 names and postal symbols."
+    },
+    {
+      "title": "Government of Canada, Abbreviations: Canadian provinces and territories",
+      "url": "https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories",
+      "accessed": "2026-12-11",
+      "note": "English names and traditional abbreviations."
+    },
+    {
+      "title": "Canada Revenue Agency, Codes des provinces et territoires",
+      "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/remplir-feuillets-sommaires/feuillets-sommaires-financiers/declaration-revenus-placements-t5/codes-provinces-territoires.html",
+      "accessed": "2026-12-11",
+      "note": "French names and postal symbols."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "All 13 names checked. Spot-check the postal codes and traditional abbreviations."
+  },
+  "answers": [
+    {
+      "id": "alberta",
+      "displayName": "Alberta",
+      "aliases": ["AB", "A.B.", "Alta."],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "british-columbia",
+      "displayName": "British Columbia",
+      "aliases": ["BC", "B.C.", "Colombie-Britannique"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "manitoba",
+      "displayName": "Manitoba",
+      "aliases": ["MB", "M.B.", "Man."],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "new-brunswick",
+      "displayName": "New Brunswick",
+      "aliases": ["NB", "N.B.", "Nouveau-Brunswick"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "newfoundland-and-labrador",
+      "displayName": "Newfoundland and Labrador",
+      "aliases": ["NL", "N.L.", "Newfoundland", "Newfoundland Labrador", "Nfld", "Terre-Neuve-et-Labrador", "Terre-Neuve"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "northwest-territories",
+      "displayName": "Northwest Territories",
+      "aliases": ["NT", "N.T.", "NWT", "N.W.T.", "North West Territories", "Northwest Territory", "North West Territory", "The Northwest Territories", "Territoires du Nord-Ouest"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "nova-scotia",
+      "displayName": "Nova Scotia",
+      "aliases": ["NS", "N.S.", "Nouvelle-Écosse"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "nunavut",
+      "displayName": "Nunavut",
+      "aliases": ["NU", "N.U."],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "ontario",
+      "displayName": "Ontario",
+      "aliases": ["ON", "O.N.", "Ont."],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "prince-edward-island",
+      "displayName": "Prince Edward Island",
+      "aliases": ["PE", "P.E.", "PEI", "P.E.I.", "Île-du-Prince-Édouard"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "quebec",
+      "displayName": "Quebec",
+      "aliases": ["QC", "Q.C.", "Que."],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "saskatchewan",
+      "displayName": "Saskatchewan",
+      "aliases": ["SK", "S.K.", "Sask."],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "yukon",
+      "displayName": "Yukon",
+      "aliases": ["YT", "Y.T.", "Yk.", "Yukon Territory", "The Yukon", "The Yukon Territory"],
+      "tier": "uncommon",
+      "points": 50
+    }
+  ],
+  "ambiguousAliases": [],
+  "notes": "Quebec also matches Québec through accent folding. Leading articles are handled explicitly so A.B. stays a two-letter key. Some published abbreviations, including ON and Man., are ordinary words in other contexts."
+}

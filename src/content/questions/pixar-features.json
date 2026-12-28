@@ -1,0 +1,289 @@
+{
+  "id": "pixar-features",
+  "version": 1,
+  "prompt": "Name a Pixar feature film.",
+  "scope": "The 31 Pixar features released from Toy Story (1995) through Toy Story 5 (2026), including streaming releases. Shorts, specials and features from other animation studios are excluded.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Accept Inc., Incorporated, Monsters U, Nemo, Dory and sequel numbers as digits, words or Roman numerals. Exclude initials.",
+  "ambiguityPolicy": "Clarify Monsters. Toy Story, Cars, The Incredibles and Inside Out each name the first film in a series.",
+  "expectedAnswerCount": 31,
+  "sources": [
+    {
+      "title": "Feature Films — Pixar Animation Studios",
+      "url": "https://www.pixar.com/feature-films/",
+      "accessed": "2026-12-11",
+      "note": "Checked all 31 titles and years through Toy Story 5."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Matched the official feature list through 2026. Spot-check scores for recent films and numbered sequels."
+  },
+  "typoAliases": [
+    "Ratatouile",
+    "Ratatoullie",
+    "Ratatouilli",
+    "Ratatoille",
+    "Ratatooie"
+  ],
+  "answers": [
+    {
+      "id": "toy-story",
+      "displayName": "Toy Story",
+      "aliases": ["ToyStory", "Toy Story 1", "Toy Story One", "Toy Story I", "Toy Story1", "ToyStory 1", "ToyStory1"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "1995"
+    },
+    {
+      "id": "bugs-life",
+      "displayName": "A Bug's Life",
+      "aliases": ["A Bug Life", "BugsLife"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "1998"
+    },
+    {
+      "id": "toy-story-2",
+      "displayName": "Toy Story 2",
+      "aliases": ["Toy Story Two", "Toy Story II", "Toy Story2", "ToyStory 2", "ToyStory2"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "1999"
+    },
+    {
+      "id": "monsters-inc",
+      "displayName": "Monsters, Inc.",
+      "aliases": ["Monsters Incorporated", "Monster Inc", "Monster Incorporated", "MonstersInc"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "2001"
+    },
+    {
+      "id": "finding-nemo",
+      "displayName": "Finding Nemo",
+      "aliases": ["Nemo", "FindingNemo"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "2003"
+    },
+    {
+      "id": "incredibles",
+      "displayName": "The Incredibles",
+      "aliases": ["Incredibles 1", "Incredibles One", "Incredibles I", "Incredibles1"],
+      "tier": "familiar",
+      "points": 10,
+      "note": "2004"
+    },
+    {
+      "id": "cars",
+      "displayName": "Cars",
+      "aliases": ["Cars 1", "Cars One", "Cars I", "Cars1"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2006"
+    },
+    {
+      "id": "ratatouille",
+      "displayName": "Ratatouille",
+      "aliases": ["Ratatouile", "Ratatoullie", "Ratatouilli", "Ratatoille", "Ratatooie"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2007"
+    },
+    {
+      "id": "wall-e",
+      "displayName": "WALL-E",
+      "aliases": ["WALLE"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2008"
+    },
+    {
+      "id": "up",
+      "displayName": "Up",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10,
+      "note": "2009"
+    },
+    {
+      "id": "toy-story-3",
+      "displayName": "Toy Story 3",
+      "aliases": ["Toy Story Three", "Toy Story III", "Toy Story3", "ToyStory 3", "ToyStory3"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2010"
+    },
+    {
+      "id": "cars-2",
+      "displayName": "Cars 2",
+      "aliases": ["Cars Two", "Cars II", "Cars2"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2011"
+    },
+    {
+      "id": "brave",
+      "displayName": "Brave",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2012"
+    },
+    {
+      "id": "monsters-university",
+      "displayName": "Monsters University",
+      "aliases": ["Monsters U", "Monster University", "Monster U", "MonstersUniversity"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2013"
+    },
+    {
+      "id": "inside-out",
+      "displayName": "Inside Out",
+      "aliases": ["InsideOut", "Inside Out 1", "Inside Out One", "Inside Out I", "Inside Out1", "InsideOut 1", "InsideOut1"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2015"
+    },
+    {
+      "id": "good-dinosaur",
+      "displayName": "The Good Dinosaur",
+      "aliases": [],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "2015"
+    },
+    {
+      "id": "finding-dory",
+      "displayName": "Finding Dory",
+      "aliases": ["Dory", "FindingDory"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2016"
+    },
+    {
+      "id": "cars-3",
+      "displayName": "Cars 3",
+      "aliases": ["Cars Three", "Cars III", "Cars3"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2017"
+    },
+    {
+      "id": "coco",
+      "displayName": "Coco",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2017"
+    },
+    {
+      "id": "incredibles-2",
+      "displayName": "Incredibles 2",
+      "aliases": ["Incredibles Two", "Incredibles II", "Incredibles2"],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2018"
+    },
+    {
+      "id": "toy-story-4",
+      "displayName": "Toy Story 4",
+      "aliases": ["Toy Story Four", "Toy Story IV", "Toy Story4", "ToyStory 4", "ToyStory4"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2019"
+    },
+    {
+      "id": "onward",
+      "displayName": "Onward",
+      "aliases": [],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "2020"
+    },
+    {
+      "id": "soul",
+      "displayName": "Soul",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2020"
+    },
+    {
+      "id": "luca",
+      "displayName": "Luca",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2021"
+    },
+    {
+      "id": "turning-red",
+      "displayName": "Turning Red",
+      "aliases": ["TurningRed"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2022"
+    },
+    {
+      "id": "lightyear",
+      "displayName": "Lightyear",
+      "aliases": ["Light Year"],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2022"
+    },
+    {
+      "id": "elemental",
+      "displayName": "Elemental",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50,
+      "note": "2023"
+    },
+    {
+      "id": "inside-out-2",
+      "displayName": "Inside Out 2",
+      "aliases": ["Inside Out Two", "Inside Out II", "Inside Out2", "InsideOut 2", "InsideOut2"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2024"
+    },
+    {
+      "id": "elio",
+      "displayName": "Elio",
+      "aliases": [],
+      "tier": "exceptional",
+      "points": 100,
+      "note": "2025"
+    },
+    {
+      "id": "hoppers",
+      "displayName": "Hoppers",
+      "aliases": [],
+      "tier": "obscure",
+      "points": 75,
+      "note": "2026"
+    },
+    {
+      "id": "toy-story-5",
+      "displayName": "Toy Story 5",
+      "aliases": ["Toy Story Five", "Toy Story V", "Toy Story5", "ToyStory 5", "ToyStory5"],
+      "tier": "less-obvious",
+      "points": 30,
+      "note": "2026"
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "Monsters",
+      "answerIds": ["monsters-inc", "monsters-university"],
+      "hint": "Which Monsters film? Give the full title."
+    }
+  ]
+}

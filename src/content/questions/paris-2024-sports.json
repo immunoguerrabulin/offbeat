@@ -1,0 +1,546 @@
+{
+  "id": "paris-2024-sports",
+  "version": 2,
+  "prompt": "Name a sport at the Paris 2024 Olympics.",
+  "scope": "All 32 sports and 48 disciplines on the Paris 2024 Olympic programme, with six umbrella names counted separately where they differ from the disciplines. Familiar event names can also match a parent discipline.",
+  "normalization": { "stripLeadingArticles": true },
+  "abbreviationPolicy": "Accept MTB, TKD, Soccer for Football and Rugby for Rugby Sevens.",
+  "ambiguityPolicy": "Ask which sport when an event, distance or style fits several. Umbrella sports like Cycling and Gymnastics count.",
+  "expectedAnswerCount": 54,
+  "sources": [
+    {
+      "title": "IOC official programme of the Olympic Games Paris 2024",
+      "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Paris-2024/Paris-2024-Event-Programme.pdf",
+      "accessed": "2026-12-11",
+      "note": "Sport and discipline rows on all four pages, including the four additional sports."
+    },
+    {
+      "title": "IOC Paris 2024 Games in numbers",
+      "url": "https://www.olympics.com/ioc/news/paris-2024-record-breaking-olympic-games-on-and-off-the-field?displayAsWebViewlight=true",
+      "accessed": "2026-12-11",
+      "note": "The final count was 32 sports and 48 disciplines."
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "complete": true,
+    "reviewedOn": "2026-12-11",
+    "reviewedBy": "Offbeat model author and independent model reviewer, human spot-check pending",
+    "notes": "Checked the full sport and discipline list. Spot-check umbrella scores and hints for shared events."
+  },
+  "typoAliases": ["triathalon"],
+  "typoExclusions": ["baseball", "hurling"],
+  "answers": [
+    {
+      "id": "aquatics",
+      "displayName": "Aquatics",
+      "aliases": ["aquatic sports"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "swimming",
+      "displayName": "Swimming",
+      "aliases": ["pool swimming", "freestyle swimming", "backstroke", "breaststroke", "butterfly", "swim"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "marathon-swimming",
+      "displayName": "Marathon Swimming",
+      "aliases": ["open water swimming", "open water swim", "10km swimming", "open water marathon swimming"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "diving",
+      "displayName": "Diving",
+      "aliases": ["platform diving", "springboard diving", "synchronized diving", "synchronised diving"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "water-polo",
+      "displayName": "Water Polo",
+      "aliases": ["waterpolo"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "artistic-swimming",
+      "displayName": "Artistic Swimming",
+      "aliases": ["synchronized swimming", "synchronised swimming", "synchro swimming", "synchro"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "archery",
+      "displayName": "Archery",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "athletics",
+      "displayName": "Athletics",
+      "aliases": ["track and field", "field events", "running", "sprinting", "sprints", "100m dash", "hurdles", "hurdling", "high jump", "long jump", "triple jump", "pole vault", "pole vaulting", "steeplechase", "race walking", "race walk", "speed walking", "marathon", "marathon running", "shot put", "shotput", "hammer throw", "discus", "discus throw", "javelin", "javelin throw", "decathlon", "heptathlon", "100 meter dash", "100 metre dash", "track and field athletics", "track running"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "badminton",
+      "displayName": "Badminton",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "basketball",
+      "displayName": "Basketball",
+      "aliases": ["5x5 basketball", "5 on 5 basketball", "basket ball"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "3x3-basketball",
+      "displayName": "3x3 Basketball",
+      "aliases": ["3x3", "3 x 3", "3 x 3 basketball", "3 on 3 basketball", "basketball 3x3", "three on three basketball", "3×3", "3×3 basketball", "basketball 3×3"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "boxing",
+      "displayName": "Boxing",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "canoeing",
+      "displayName": "Canoeing",
+      "aliases": ["canoe", "kayaking", "kayak", "canoe kayak"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "canoe-sprint",
+      "displayName": "Canoe Sprint",
+      "aliases": ["sprint canoe", "sprint canoeing", "canoeing sprint", "kayak sprint", "sprint kayaking", "flatwater canoeing"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "canoe-slalom",
+      "displayName": "Canoe Slalom",
+      "aliases": ["slalom canoeing", "canoeing slalom", "slalom kayak", "kayak slalom", "kayak cross", "kayaking slalom"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "cycling",
+      "displayName": "Cycling",
+      "aliases": ["biking", "bike racing", "bicycle racing"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "bmx-freestyle",
+      "displayName": "BMX Freestyle",
+      "aliases": ["freestyle bmx", "cycling bmx freestyle"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "bmx-racing",
+      "displayName": "BMX Racing",
+      "aliases": ["bmx race", "cycling bmx racing"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "mountain-biking",
+      "displayName": "Mountain Biking",
+      "aliases": ["mountain bike", "mtb", "cycling mountain bike", "cross country mountain biking"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "road-cycling",
+      "displayName": "Road Cycling",
+      "aliases": ["cycling road", "road race", "road bike racing", "road racing"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "track-cycling",
+      "displayName": "Track Cycling",
+      "aliases": ["cycling track", "velodrome cycling", "keirin", "omnium", "madison"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "equestrian",
+      "displayName": "Equestrian",
+      "aliases": ["horseback riding", "horse riding", "equestrian sports", "equestrianism"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "dressage",
+      "displayName": "Dressage",
+      "aliases": ["equestrian dressage"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "eventing",
+      "displayName": "Eventing",
+      "aliases": ["equestrian eventing", "three day eventing", "3 day eventing"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "show-jumping",
+      "displayName": "Show Jumping",
+      "aliases": ["equestrian jumping", "horse jumping", "showjumping"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "fencing",
+      "displayName": "Fencing",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "football",
+      "displayName": "Football",
+      "aliases": ["soccer", "association football"],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "golf",
+      "displayName": "Golf",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "gymnastics",
+      "displayName": "Gymnastics",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "artistic-gymnastics",
+      "displayName": "Artistic Gymnastics",
+      "aliases": ["gymnastics artistic", "floor exercise", "balance beam", "vault", "pommel horse", "parallel bars", "uneven bars", "horizontal bar", "rings", "still rings"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "rhythmic-gymnastics",
+      "displayName": "Rhythmic Gymnastics",
+      "aliases": ["gymnastics rhythmic", "rhythmic gym"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "trampoline",
+      "displayName": "Trampoline",
+      "aliases": ["trampolining", "trampoline gymnastics", "gymnastics trampoline"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "handball",
+      "displayName": "Handball",
+      "aliases": ["team handball", "indoor handball", "hand ball"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "field-hockey",
+      "displayName": "Field Hockey",
+      "aliases": ["hockey"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "judo",
+      "displayName": "Judo",
+      "aliases": [],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "modern-pentathlon",
+      "displayName": "Modern Pentathlon",
+      "aliases": ["pentathlon"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "rowing",
+      "displayName": "Rowing",
+      "aliases": ["sculling"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "rugby-sevens",
+      "displayName": "Rugby Sevens",
+      "aliases": ["rugby", "rugby 7s", "rugby sevens football", "rugby 7"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "sailing",
+      "displayName": "Sailing",
+      "aliases": ["yachting", "windsurfing", "kiteboarding", "kitesurfing"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "shooting",
+      "displayName": "Shooting",
+      "aliases": ["sport shooting", "sports shooting"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "table-tennis",
+      "displayName": "Table Tennis",
+      "aliases": ["ping pong", "pingpong", "tabletennis"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "taekwondo",
+      "displayName": "Taekwondo",
+      "aliases": ["tae kwon do", "tae kwondo", "taekwon do", "tkd"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "tennis",
+      "displayName": "Tennis",
+      "aliases": [],
+      "tier": "familiar",
+      "points": 10
+    },
+    {
+      "id": "triathlon",
+      "displayName": "Triathlon",
+      "aliases": ["triathalon"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "volleyball",
+      "displayName": "Volleyball",
+      "aliases": ["indoor volleyball", "volley ball"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "beach-volleyball",
+      "displayName": "Beach Volleyball",
+      "aliases": ["beach volley", "beach volley ball"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "weightlifting",
+      "displayName": "Weightlifting",
+      "aliases": ["weight lifting", "olympic weightlifting", "olympic weight lifting"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "wrestling",
+      "displayName": "Wrestling",
+      "aliases": [],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "greco-roman-wrestling",
+      "displayName": "Greco-Roman Wrestling",
+      "aliases": ["greco roman", "grecoroman wrestling", "grecoroman", "wrestling greco roman"],
+      "tier": "exceptional",
+      "points": 100
+    },
+    {
+      "id": "freestyle-wrestling",
+      "displayName": "Freestyle Wrestling",
+      "aliases": ["wrestling freestyle"],
+      "tier": "obscure",
+      "points": 75
+    },
+    {
+      "id": "breaking",
+      "displayName": "Breaking",
+      "aliases": ["breakdancing", "breakdance", "break dancing", "break dance", "b boying", "b girl", "b boy"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "skateboarding",
+      "displayName": "Skateboarding",
+      "aliases": ["skateboard", "street skateboarding", "park skateboarding"],
+      "tier": "less-obvious",
+      "points": 30
+    },
+    {
+      "id": "sport-climbing",
+      "displayName": "Sport Climbing",
+      "aliases": ["climbing", "sports climbing", "rock climbing", "speed climbing", "bouldering", "lead climbing", "boulder and lead"],
+      "tier": "uncommon",
+      "points": 50
+    },
+    {
+      "id": "surfing",
+      "displayName": "Surfing",
+      "aliases": ["shortboard surfing"],
+      "tier": "uncommon",
+      "points": 50
+    }
+  ],
+  "ambiguousAliases": [
+    {
+      "alias": "BMX",
+      "answerIds": ["bmx-freestyle", "bmx-racing"],
+      "hint": "Which BMX discipline? Add a style."
+    },
+    {
+      "alias": "relay",
+      "answerIds": ["athletics", "swimming", "triathlon"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "sprint",
+      "answerIds": ["athletics", "canoe-sprint", "track-cycling"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "track",
+      "answerIds": ["athletics", "track-cycling"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "freestyle",
+      "answerIds": ["swimming", "bmx-freestyle", "freestyle-wrestling"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "jumping",
+      "answerIds": ["athletics", "show-jumping"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "100m",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "100 m",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "100 meters",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "100 metres",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "200m",
+      "answerIds": ["athletics", "swimming", "canoe-sprint"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "200 m",
+      "answerIds": ["athletics", "swimming", "canoe-sprint"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "200 meters",
+      "answerIds": ["athletics", "swimming", "canoe-sprint"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "200 metres",
+      "answerIds": ["athletics", "swimming", "canoe-sprint"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "400m",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "400 m",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "400 meters",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "400 metres",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "800m",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "800 m",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "800 meters",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "800 metres",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "1500m",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "1500 m",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "1500 meters",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    },
+    {
+      "alias": "1500 metres",
+      "answerIds": ["athletics", "swimming"],
+      "hint": "Which sport? Give its name."
+    }
+  ],
+  "notes": "A named discipline can earn more than its umbrella sport. Olympic hockey is played on a field. Baseball, softball and karate were absent in Paris. Single event names are optional shortcuts rather than an exhaustive event list."
+}
