@@ -45,8 +45,14 @@ is `docs/UI_BRIEF.md`.
 
 ## Make a game for a class
 
-Unzip the teacher kit from a release, or build it with `npm run build:teacher`,
-and open `Offbeat Teacher Kit.html`. It works offline.
+Open the [Teacher Kit](https://immunoguerrabulin.github.io/offbeat/teacher-kit/)
+to make a game in your browser, or
+[download the offline ZIP](https://immunoguerrabulin.github.io/offbeat/teacher-kit/offbeat-teacher-kit.zip),
+unzip it and open `Offbeat Teacher Kit.html`. You can also
+[try the sample game](https://immunoguerrabulin.github.io/offbeat/teacher-kit/sample.html).
+The public kit starts with a generic Shapes and Angles example. It does not
+include class lesson plans; lessons you enter stay in your browser.
+To build the offline kit yourself, run `npm run build:teacher`.
 Replace the sample with questions and answers or paste a vocabulary table.
 Use **Answer key** to review the full list, then **Download game** to create a
 standalone HTML file for students. **Save lesson** keeps an editable text copy.
@@ -193,6 +199,7 @@ desktop.
 | `npm run dev` | Development server with hot reload |
 | `npm run build` | Type-check and build the production site into `dist/` |
 | `npm run build:teacher` | Create the offline teacher kit, editable example, sample game and HTML guide in `teacher-kit/` |
+| `npm run build:teacher-site` | After the site build, add the public Teacher Kit, generic sample, guide and audited offline ZIP under `dist/teacher-kit/` |
 | `npm run build:pack -- <dir> --out <dir>` | Build a lesson pack (student index, games, cumulative review, teacher kit with the question banks, answer key page and spreadsheet) from a folder of lessons |
 | `npm run test:teacher` | Rebuild the kit, import, rate, export and play a class game offline in Playwright Chromium, then build, audit and play the sample lesson pack |
 | `npm run audit:release -- <dir>` | Scan an unpacked release for local paths, e-mail addresses and private markers |
@@ -323,13 +330,16 @@ in [docs/DEVELOPER_NOTES.md](docs/DEVELOPER_NOTES.md).
 ## Deploy
 
 On GitHub, open **Settings > Pages** once and set **Source** to **GitHub
-Actions**. Every push to `main` then checks, builds and deploys the site through
+Actions**. Every push to `main` then checks, builds and deploys the game and public Teacher Kit through
 `.github/workflows/pages.yml`. If the first push came before that setting, change
 it and run the workflow again.
 
-For any other host, run `npm run build -- --base=./` and publish the contents of
+For any other host, run `npm run build -- --base=./`, then
+`npm run build:teacher-site`, and publish the contents of
 `dist/`. The build copies `LICENSE.txt` and `THIRD_PARTY_NOTICES.txt` from
-`public/` into the site. For a class site, a teacher can rename a downloaded
+`public/` into the site. The Teacher Kit build uses only the public generic
+example and never copies saved lessons or existing `teacher-kit/` exports.
+For a class site, a teacher can rename a downloaded
 student game to `index.html` and host that file alone, or host a lesson pack's
 `student/` folder. Anyone with access to a student game can inspect its
 questions and answers. Keep lesson drafts, answer keys and curriculum sources

@@ -12,6 +12,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "build:teacher": "tsx scripts/build-teacher-kit.ts",
+    "build:teacher-site": "tsx scripts/build-teacher-site.ts",
     "build:pack": "tsx scripts/build-lesson-pack.ts",
     "test:teacher": "npm run build:teacher && tsx scripts/check-teacher-kit.ts && tsx scripts/check-lesson-pack.ts",
     "audit:release": "tsx scripts/audit-release.ts",

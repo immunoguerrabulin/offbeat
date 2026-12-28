@@ -629,6 +629,23 @@ h2 {
   margin-top: 16px;
 }
 
+.start__resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  max-width: 568px;
+  margin-top: 12px;
+  font-size: 0.875rem;
+}
+
+.start__resources a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent-ink);
+  text-underline-offset: 3px;
+}
+
 /* "How scoring works": a native disclosure, closed on every visit. display: list-item keeps the
    native marker; the padding makes the 44 px target real. */
 .rules {

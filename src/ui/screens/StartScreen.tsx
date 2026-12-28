@@ -146,6 +146,12 @@ export function StartScreen({ attempt, round, notice, actions }: StartScreenProp
           <DiveWindow mode="start" baseM={startM} depthM={startM} stops={startStops} stopsM={startStopsM} landing="none" tier={null} glance={0} />
         </div>
       </main>
+      {!LESSON && (
+        <footer className="start__resources">
+          <a href="./teacher-kit/">Make a class game</a>
+          <a href="./teacher-kit/offbeat-teacher-kit.zip" download>Download Teacher Kit (ZIP)</a>
+        </footer>
+      )}
     </>
   )
 }
