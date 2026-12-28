@@ -4,6 +4,10 @@ Working title: **Offbeat**. An open-ended trivia game: each round shows a
 category prompt ("Name a chemical element."), the player has 25 seconds to type
 one answer, and less obvious accepted answers earn more points.
 
+**Review update (2026):** Jose Guerra states that he reviewed all published code
+and content in 2026. References below to pending human review describe an earlier
+development status; the review queue remains guidance for future updates.
+
 ## Layout
 
 | Path | What lives there | Rules |

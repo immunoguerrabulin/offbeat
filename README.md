@@ -319,8 +319,10 @@ desktop.
   in a five-minute run. The engine has no browser or Node dependencies.
 
 Model reviewers checked the answer banks against the sources in each file.
-The tiers are estimates of rarity. Human review is still pending. See the
-[review queue](docs/DEVELOPER_NOTES.md#human-review-queue-what-to-look-at-first).
+Jose Guerra reviewed the published project and its content in 2026. The tiers
+remain estimates of rarity. See the
+[review suggestions](docs/DEVELOPER_NOTES.md#human-review-queue-what-to-look-at-first)
+when updating the banks.
 
 ## Edit questions and scores
 
@@ -364,6 +366,20 @@ private. `docs/RELEASE.md` is the release checklist.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, the checks every change must
 pass and the rules for question data and lessons.
 
+## AI acknowledgment
+
+This acknowledgment uses the [AI Attribution Toolkit](https://aiattribution.github.io/)
+framework developed by IBM Research.
+
+**AIA Stylistic edits, Content edits, New content, Human-initiated, Reviewed v1.0**
+
+AI assistance supported development, testing, documentation and the drafting of
+Earth and Space Science practice questions. Jose Guerra directed the work,
+reviewed all published code and content, and is responsible for the published
+project.
+
+**Reviewed by Jose Guerra, 2026.**
+
 ## Attribution and license
 
 - **Code, art and text.** The game, the teacher kit and their drawings (Bobbin,
@@ -376,6 +392,7 @@ pass and the rules for question data and lessons.
   redistributed.
 - **Question data.** Each bank in `src/content/questions/` lists the sources its
   facts were checked against. Prompts, aliases and rarity tiers are original
-  editorial work. Model reviewers checked the banks; a human review is pending.
+  editorial work. Model reviewers checked the banks, and Jose Guerra reviewed
+  the published content in 2026.
 - **License.** Offbeat's code, art, text and question data are open source under
   the [MIT License](LICENSE).

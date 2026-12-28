@@ -83,8 +83,9 @@ The release candidate was reviewed in four separate parts.
   Development tools in `package-lock.json` are not redistributed.
 - **Question data.** Each of the 21 banks lists the sources its facts were checked
   against. Prompts, aliases and rarity tiers are original editorial work. Model
-  reviewers checked every bank; human review is still pending (see the review
-  queue in `docs/DEVELOPER_NOTES.md`).
+  reviewers checked every bank. Jose Guerra states that he reviewed all published
+  code and content in 2026; the review queue in `docs/DEVELOPER_NOTES.md` remains
+  guidance for future updates.
 
 Left out of every public artifact:
 
@@ -113,5 +114,4 @@ in a comment.
 
 ## Waiting for the owner
 
-- **Human review** of the 21 practice banks.
 - **Share text.** Whether shared results should keep the title "Offbeat - Practice".
