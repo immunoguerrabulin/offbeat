@@ -377,6 +377,35 @@ h2 {
 
 /* -------------------------------------------------------------- topbar */
 
+.game-nav {
+  max-width: 568px;
+  margin-bottom: 4px;
+}
+
+.home-button {
+  padding-inline: 8px;
+  color: var(--accent-ink);
+  font-size: 0.875rem;
+}
+
+/* Use the desktop's existing top space so navigation does not lower the answer controls. */
+@media (min-width: 900px) and (height > 640px) {
+  .app:has(> .game-nav) {
+    padding-top: calc(44px + env(safe-area-inset-top, 0px));
+  }
+
+  .game-nav {
+    position: absolute;
+    top: env(safe-area-inset-top, 0px);
+    left: calc(16px + env(safe-area-inset-left, 0px));
+    margin: 0;
+  }
+
+  .app:has(> .game-nav) > .round > .prompt {
+    margin-top: 20px;
+  }
+}
+
 .topbar {
   display: flex;
   align-items: center;
@@ -737,6 +766,12 @@ h2 {
   margin: 2px 0 12px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
+}
+
+.saved__timer {
+  margin: 0 0 12px;
+  font-size: 0.875rem;
+  color: var(--muted);
 }
 
 .saved__actions,
@@ -1563,6 +1598,22 @@ form.answer {
    The points sit beside the depth when they fit. Both can wrap onto their own row. The same
    phones as the 240 px profile below: with a two-line goal the full layout needs up to 793 px. */
 @media (max-width: 899px) and (max-height: 799px) {
+  /* Let Home share the header and heading rows without lowering the results. */
+  .topbar:has(> .home-button) {
+    position: relative;
+    padding-inline-end: 6rem;
+  }
+
+  .topbar > .home-button {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  .topbar:has(> .home-button) + .summary > .summary__title {
+    padding-inline-end: 6rem;
+  }
+
   .summary {
     --summary-gap: clamp(8px, 10dvh - 49px, 16px);
   }
@@ -2927,6 +2978,34 @@ svg.bobbin .bobbin__pupils.bobbin__pupils--glance {
    118 px stage row. Comes after the narrow block, so a 320 px phone with its keyboard open
    gets the 66 px row. */
 @media (max-height: 640px) and (max-width: 899px) {
+  /* Keep the 44 px Home target beside the instruments on short screens. */
+  .game-nav {
+    position: relative;
+    height: 0;
+    margin: 0;
+  }
+
+  .game-nav > .home-button {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 44px;
+    padding-inline: 0;
+    font-size: 14px;
+  }
+
+  .game-nav > .home-button > span {
+    display: none;
+  }
+
+  .app:has(> .game-nav) > .hud {
+    padding-inline-start: 56px;
+  }
+
+  .app:has(> .game-nav) > .hud .divelog {
+    width: clamp(44px, calc(100% - 4.5rem), 108px);
+  }
+
   :root {
     --timer-h: 3.5rem;
     --hint-h: 0px;

@@ -24,6 +24,10 @@ Skipping, running out of time or giving an unrecognized answer earns zero.
 After seven rounds you get a total, a recap including any corrections and
 a spoiler-free result you can copy and share.
 
+Use **Home** during play or on the results screen to return to the welcome page.
+Your game stays saved: choose **Resume game** or **View last results** to return.
+An active round keeps its original timer while you are on the welcome page.
+
 ### The dive
 
 The interface is a dive. Bobbin, a small brass bathysphere, hangs on a cable
@@ -228,9 +232,9 @@ desktop.
 
 - All 21 banks pass `npm run validate:content` with 826 answers, 1,847 aliases,
   88 ambiguous terms and no warnings.
-- `npm test` runs 1239 unit tests in 24 files (457 engine tests including three
+- `npm test` runs 1249 unit tests in 25 files (457 engine tests including three
   independent adversarial suites, 83 content tests, 430 classroom tests, 66 tests
-  of the release audit, 21 of the release zips and 182 interface tests,
+  of the release audit, 21 of the release zips and 192 interface tests,
   among them the depth and carry helpers, the dive window's 220-node cap with
   every motion child mounted, and a check that a clock tick never re-renders
   the window). The classroom tests cover the lesson format, including ratings
@@ -301,13 +305,14 @@ desktop.
   the kit wraps one long word at 390 and 320 px. In a
   kit with twelve banks it checks that choosing a bank brings its questions
   into view and that a filter goes along from bank to bank.
-- `npm run test:e2e` runs 54 Playwright tests against the production build on
-  desktop Chromium and Pixel 7 emulation. Across both projects, 100 pass and
-  8 phone-only tests are skipped on desktop. A full game checks the HUD score
+- `npm run test:e2e` runs 57 Playwright tests against the production build on
+  desktop Chromium and Pixel 7 emulation. Across both projects, 105 pass and
+  9 phone-only tests are skipped on desktop. A full game checks the HUD score
   and depth against the engine after every result, then checks the summary's
   depth and zone. Other tests cover typos, aliases, unknown and ambiguous answers,
   timeouts, the submit-versus-timeout race, double submission, skipping,
-  refreshing mid-round, resuming a finished game, sharing and manual copying
+  refreshing mid-round, returning Home and resuming, reopening saved results,
+  resuming a finished game, sharing and manual copying
   after a failed retry. Layout checks cover zone labels at the frame edge,
   results at keyboard height, landscape controls and a 320×568 summary with
   both actions in view. On the Pixel 7, Next lands where Submit was with

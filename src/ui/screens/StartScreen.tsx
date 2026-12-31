@@ -19,14 +19,18 @@ interface StartScreenProps {
  * The start screen (docs/UI_BRIEF.md 4.1): the title, the tagline, one line of rules and Play,
  * then the closed "How scoring works" details, then the dive window with Bobbin bobbing at the
  * surface. A saved game whose current round has never been displayed (so its clock has not
- * started) is offered through the "Game in progress" card in Play's place, and the window shows
- * Bobbin at that game's depth; a round already under way reopens directly, so this screen never
- * shows a running clock.
+ * started), or a game left through Home, is offered through the "Game in progress" card
+ * in Play's place. Returning Home preserves the original round deadline.
  */
 export function StartScreen({ attempt, round, notice, actions }: StartScreenProps) {
   const [confirming, setConfirming] = useState(false)
   const seconds = Math.round(ROUND_MS / 1000)
   const tiers = LESSON ? (['exceptional'] as const) : TIERS
+  const headingRef = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    // A Teacher Kit preview must never take focus away from its lesson editor.
+    if (!LESSON) headingRef.current?.focus({ preventScroll: true })
+  }, [])
 
   // The inline confirmation replaces the Start over button under the keyboard user's
   // focus: focus follows it onto "Yes, start over" and comes back on "Keep my game".
@@ -40,6 +44,7 @@ export function StartScreen({ attempt, round, notice, actions }: StartScreenProp
   }, [confirming])
 
   const inProgress = attempt !== null && round !== null && attempt.status === 'in-progress' ? { attempt, round } : null
+  const completed = attempt?.status === 'complete' ? attempt : null
   // The window shows Bobbin at the saved game's depth, with its stops, while the saved card is shown (4.1).
   const savedPoints = inProgress !== null ? totalPoints(inProgress.attempt) : 0
   const startM = depthFor(savedPoints)
@@ -49,7 +54,7 @@ export function StartScreen({ attempt, round, notice, actions }: StartScreenProp
   return (
     <>
       <header className="start__head">
-        <h1 className="title no-ring" tabIndex={-1}>
+        <h1 ref={headingRef} className="title no-ring" tabIndex={-1}>
           Offbeat
         </h1>
         <p className="tagline">{LESSON ? <bdi>{LESSON.title}</bdi> : 'Trivia that rewards the less obvious answer.'}</p>
@@ -72,6 +77,9 @@ export function StartScreen({ attempt, round, notice, actions }: StartScreenProp
             <p className="saved__score">
               {savedPoints} pts · {formatMetres(startM)} m
             </p>
+            {inProgress.round.status === 'active' && (
+              <p className="saved__timer">Your game is saved. The current round&apos;s timer keeps running.</p>
+            )}
             <div className="saved__actions">
               <button type="button" className="btn btn--primary" data-testid="resume" onClick={actions.resume}>
                 Resume game
@@ -105,6 +113,19 @@ export function StartScreen({ attempt, round, notice, actions }: StartScreenProp
                   Start over
                 </button>
               )}
+            </div>
+          </div>
+        ) : completed !== null ? (
+          <div className="saved" role="group" aria-labelledby="saved-title">
+            <p id="saved-title" className="saved__title">Last game</p>
+            <p className="saved__score">{totalPoints(completed)} pts · {formatMetres(depthFor(totalPoints(completed)))} m</p>
+            <div className="saved__actions">
+              <button type="button" className="btn btn--primary" data-testid="start" onClick={actions.start}>
+                Play a new game
+              </button>
+              <button type="button" className="btn btn--text" data-testid="view-results" onClick={actions.resume}>
+                View last results
+              </button>
             </div>
           </div>
         ) : (

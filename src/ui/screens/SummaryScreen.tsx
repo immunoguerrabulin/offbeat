@@ -5,6 +5,7 @@ import type { AttemptState } from '../../engine'
 import { LESSON, QUESTIONS_BY_ID } from '../../content'
 import { CountUp } from '../components/CountUp'
 import { DiveProfile, REVEAL_MS } from '../components/dive/DiveProfile'
+import { HomeButton } from '../components/HomeButton'
 import { ShareButton } from '../components/ShareButton'
 import { ShareTicket } from '../components/ShareTicket'
 import { TierBadge } from '../components/TierBadge'
@@ -57,7 +58,7 @@ export function SummaryScreen({ attempt, notice, actions }: SummaryScreenProps) 
   return (
     <>
       <header className="topbar">
-        <p className="wordmark">Offbeat</p>
+        {LESSON ? <p className="wordmark">Offbeat</p> : <HomeButton onHome={actions.home} />}
         <p className="topbar__sub">{LESSON ? <>Classroom · <bdi>{LESSON.title}</bdi></> : 'Practice game'}</p>
       </header>
       <main className="summary">

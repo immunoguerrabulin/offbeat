@@ -92,6 +92,30 @@ export function writeRevealed(attemptId: string): void {
   }
 }
 
+/** Explicit home navigation belongs to this tab, independently of the shared attempt. */
+export const AT_HOME_KEY = `offbeat.at-home.v1${lessonSuffix}`
+
+export function readAtHome(): boolean {
+  const area = sessionArea()
+  if (area === null) return false
+  try {
+    return area.getItem(AT_HOME_KEY) === '1'
+  } catch {
+    return false
+  }
+}
+
+export function writeAtHome(atHome: boolean): void {
+  const area = sessionArea()
+  if (area === null) return
+  try {
+    if (atHome) area.setItem(AT_HOME_KEY, '1')
+    else area.removeItem(AT_HOME_KEY)
+  } catch {
+    // Navigation still works in memory when session storage is unavailable.
+  }
+}
+
 /** A fresh attempt id: crypto.randomUUID when available, otherwise a random string. */
 export function newAttemptId(): string {
   try {

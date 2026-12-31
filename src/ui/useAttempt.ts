@@ -22,9 +22,11 @@ import {
   clearAttempt,
   isAhead,
   newAttemptId,
+  readAtHome,
   readSavedElsewhere,
   restoreSession,
   saveAttempt,
+  writeAtHome,
 } from './storage'
 
 /** How often the clock is read while a round is active. */
@@ -49,6 +51,8 @@ export interface GameModel {
 export interface GameActions {
   start: () => void
   resume: () => void
+  /** Return to the start screen without discarding the game or pausing its clock. */
+  home: () => void
   startOver: () => void
   submit: (text: string) => void
   skip: () => void
@@ -85,14 +89,17 @@ function initialView(attempt: AttemptState | null): View {
   return currentRound(attempt).status === 'pending' ? 'start' : 'game'
 }
 
-function initialModel(): GameModel {
+function initialModel(atHome: boolean): GameModel {
   const now = Date.now()
   const { attempt, notice } = restoreSession(now)
-  return { attempt, view: initialView(attempt), now, retry: null, notice }
+  return { attempt, view: atHome ? 'start' : initialView(attempt), now, retry: null, notice }
 }
 
 export function useAttempt(): Game {
-  const [model, setModel] = useState<GameModel>(initialModel)
+  // Read once per mount: clock ticks must not repeatedly consult session storage.
+  const atHome = useRef<boolean | null>(null)
+  if (atHome.current === null) atHome.current = readAtHome()
+  const [model, setModel] = useState<GameModel>(() => initialModel(atHome.current === true))
   const { attempt, view } = model
   const round = attempt === null ? null : currentRound(attempt)
 
@@ -124,7 +131,8 @@ export function useAttempt(): Game {
       if (saved === null) return
       followed.current.add(saved)
       const now = Date.now()
-      setModel((m) => (isAhead(saved, m.attempt) ? { ...m, attempt: saved, view: 'game', now, retry: null } : m))
+      // Follow shared progress without undoing this tab's explicit choice to go home.
+      setModel((m) => (isAhead(saved, m.attempt) ? { ...m, attempt: saved, view: atHome.current ? 'start' : 'game', now, retry: null } : m))
     }
     window.addEventListener('storage', onStorage)
     return () => window.removeEventListener('storage', onStorage)
@@ -190,12 +198,24 @@ export function useAttempt(): Game {
       })
       return
     }
+    atHome.current = false
+    writeAtHome(false)
     setModel((m) => ({ ...m, attempt: next, view: 'game', now, retry: null, notice: null }))
   }, [])
 
   const resume = useCallback(() => {
+    atHome.current = false
+    writeAtHome(false)
     const now = Date.now()
     setModel((m) => (m.attempt === null ? m : { ...m, attempt: reconcile(m.attempt, now), view: 'game', now, retry: null }))
+  }, [])
+
+  const home = useCallback(() => {
+    atHome.current = true
+    writeAtHome(true)
+    // Keep the attempt untouched; an active round retains its original deadline.
+    const now = Date.now()
+    setModel((m) => ({ ...m, view: 'start', now, retry: null }))
   }, [])
 
   const submit = useCallback((text: string) => {
@@ -239,6 +259,8 @@ export function useAttempt(): Game {
   }, [])
 
   const reset = useCallback(() => {
+    atHome.current = true
+    writeAtHome(true)
     clearAttempt()
     setModel((m) => ({ ...m, attempt: null, view: 'start', retry: null, notice: null }))
   }, [])
@@ -247,6 +269,6 @@ export function useAttempt(): Game {
     ...model,
     round,
     remainingMs: round === null ? 0 : remainingMs(round, model.now),
-    actions: { start, resume, startOver: start, submit, skip, next, playAgain: start, dismissNotice, reset },
+    actions: { start, resume, home, startOver: start, submit, skip, next, playAgain: start, dismissNotice, reset },
   }
 }

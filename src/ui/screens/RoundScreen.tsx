@@ -1,10 +1,12 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { CSSProperties, ChangeEvent, FormEvent, KeyboardEvent, ReactNode } from 'react'
+import { LESSON } from '../../content'
 import { ROUND_MS, isTypoCorrection, totalPoints } from '../../engine'
 import type { AttemptState, QuestionFile, RoundState } from '../../engine'
 import { DepthReadout } from '../components/DepthReadout'
 import { DiveLog } from '../components/DiveLog'
 import { DiveWindow } from '../components/dive/DiveWindow'
+import { HomeButton } from '../components/HomeButton'
 import { ResultCard } from '../components/ResultCard'
 import { ScoreLine } from '../components/ScoreLine'
 import { Timer, bandFor } from '../components/Timer'
@@ -158,6 +160,11 @@ export function RoundScreen({ attempt, round, question, remainingMs, retry, noti
 
   return (
     <>
+      {!LESSON && (
+        <nav className="game-nav" aria-label="Game navigation">
+          <HomeButton onHome={actions.home} />
+        </nav>
+      )}
       {/* The HUD (4.2): 56 px (48 compact) at the default text size, taller with enlarged text. Plain text, no live
           region: the round, the running score, the depth with its zone word, and the dive log. */}
       <header className="hud">
