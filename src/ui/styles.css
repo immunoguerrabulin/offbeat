@@ -675,6 +675,12 @@ h2 {
   text-underline-offset: 3px;
 }
 
+.start__resources .start__study {
+  flex-basis: 100%;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
 /* "How scoring works": a native disclosure, closed on every visit. display: list-item keeps the
    native marker; the padding makes the 44 px target real. */
 .rules {

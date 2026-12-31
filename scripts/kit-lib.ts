@@ -22,6 +22,8 @@ export async function bundle(entry: string) {
     build: {
       write: false,
       lib: { entry, formats: ['iife'], name: 'Offbeat' },
+      // The public site has multiple HTML entries; each offline file bundles only its own entry.
+      rollupOptions: { input: entry },
       cssCodeSplit: false,
     },
   })

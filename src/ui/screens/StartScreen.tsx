@@ -169,6 +169,7 @@ export function StartScreen({ attempt, round, notice, actions }: StartScreenProp
       </main>
       {!LESSON && (
         <footer className="start__resources">
+          <a className="start__study" href="./study/">Study your own questions</a>
           <a href="./teacher-kit/">Make a class game</a>
           <a href="./teacher-kit/offbeat-teacher-kit.zip" download>Download Teacher Kit (ZIP)</a>
         </footer>

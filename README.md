@@ -28,7 +28,32 @@ Use **Home** during play or on the results screen to return to the welcome page.
 Your game stays saved: choose **Resume game** or **View last results** to return.
 An active round keeps its original timer while you are on the welcome page.
 
-### The dive
+## Study your own questions
+
+Open [Study](https://immunoguerrabulin.github.io/offbeat/study/) from the welcome
+page to build personal question sets and practise without a timer. Choose
+**Create a set**, add questions and answers, and **Save set**. You can also paste
+two spreadsheet columns or lines written as `Question | Answer`; a single
+complete card is enough to start. Each set can contain up to 200 questions.
+
+Choose **Study all**, try recalling an answer (typing is optional), then select
+**Show answer**. Compare it yourself and choose **Got it** or **Study again**.
+**Review difficult** revisits the cards marked Study again. Editing a question
+or its answer resets that card's review status. This mode uses self-assessment,
+with no automatic grading, timer or score.
+
+Sets and review progress stay in the current browser; questions are not uploaded.
+**Download** saves a portable JSON copy, and **Import a set** adds that copy
+without replacing existing sets. Keep downloads as backups: clearing browser
+data removes saved sets, and another browser or device has its own library.
+If browser storage is unavailable, studying still works for the current visit
+and the page asks you to download your work. **Back to my sets** leaves a
+session; **Offbeat home** returns to the welcome screen.
+
+The timed trivia game, generic Teacher Kit and separate Earth and Space Science
+games remain available. Personal study sets are independent of those games.
+
+## The dive
 
 The interface is a dive. Bobbin, a small brass bathysphere, hangs on a cable
 from a support ship, and every point you score lets him down 10 metres, so a
@@ -232,9 +257,10 @@ desktop.
 
 - All 21 banks pass `npm run validate:content` with 826 answers, 1,847 aliases,
   88 ambiguous terms and no warnings.
-- `npm test` runs 1249 unit tests in 25 files (457 engine tests including three
+- `npm test` runs 1299 unit tests in 27 files (457 engine tests including three
   independent adversarial suites, 83 content tests, 430 classroom tests, 66 tests
-  of the release audit, 21 of the release zips and 192 interface tests,
+  of the release audit, 21 of the release zips, 36 personal-study model tests
+  and 206 interface tests,
   among them the depth and carry helpers, the dive window's 220-node cap with
   every motion child mounted, and a check that a clock tick never re-renders
   the window). The classroom tests cover the lesson format, including ratings
@@ -305,9 +331,9 @@ desktop.
   the kit wraps one long word at 390 and 320 px. In a
   kit with twelve banks it checks that choosing a bank brings its questions
   into view and that a filter goes along from bank to bank.
-- `npm run test:e2e` runs 57 Playwright tests against the production build on
-  desktop Chromium and Pixel 7 emulation. Across both projects, 105 pass and
-  9 phone-only tests are skipped on desktop. A full game checks the HUD score
+- `npm run test:e2e` runs 61 Playwright tests against the production build on
+  desktop Chromium and Pixel 7 emulation. Across both projects, 112 pass and
+  10 phone-only tests are skipped on desktop. A full game checks the HUD score
   and depth against the engine after every result, then checks the summary's
   depth and zone. Other tests cover typos, aliases, unknown and ambiguous answers,
   timeouts, the submit-versus-timeout race, double submission, skipping,
@@ -317,7 +343,10 @@ desktop.
   results at keyboard height, landscape controls and a 320×568 summary with
   both actions in view. On the Pixel 7, Next lands where Submit was with
   each drawn category's longest answer. The suite also covers a descent carried
-  across Next, reduced motion on every screen and keyboard-only play.
+  across Next, reduced motion on every screen and keyboard-only play. Personal
+  study checks cover creating and editing sets, saving across reloads, answer
+  reveal and difficult-card review, JSON downloads and imports, Home navigation,
+  and 320px layouts with 44px controls.
 - Colour contrast meets WCAG AA in both colour schemes (68 pairs per scheme,
   re-measured against the shipped tokens). In the dive build with 4x CPU throttling on
   emulated Pixel 7, 2.57% of frames exceeded 32 ms over two complete games
